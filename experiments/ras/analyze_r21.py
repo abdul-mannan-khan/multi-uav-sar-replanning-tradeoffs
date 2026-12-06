@@ -55,7 +55,7 @@ def masked_ppo(out, path, ppo_path, initial_path):
     out.macro('r21:eval:M', cfg['eval_every'] / 1e6, src, '{:.1f}')
     out.macro('r21:n_val', str(cfg['n_val']), src)
     lines = [r'\begin{tabular}{llccccc}', r'\toprule',
-             r'$N$ & Policy & Seeds & Coverage (\%) & Admissible (\%) & Greedy (\%) & DE 1000 (\%)\\', r'\midrule']
+             r'$N$ & Policy & Seeds & Coverage (\%) & Admissible (\%) & Greedy (\%) & CFDE 1000 (\%)\\', r'\midrule']
     tests = []
     for n in ns:
         T = [r for r in test if r['n_uavs'] == n]
