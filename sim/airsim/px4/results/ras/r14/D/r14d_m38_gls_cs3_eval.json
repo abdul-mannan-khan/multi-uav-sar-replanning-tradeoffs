@@ -1,0 +1,6363 @@
+{
+ "log": "/workspace/r14d_logs/r14d_m38_gls_cs3.jsonl",
+ "env": "landscape",
+ "scenario": {
+  "idx": 38,
+  "n_uavs": 24,
+  "area_m": 2000.0,
+  "base_seed": 6000,
+  "min_separation_m": 24.0,
+  "terrain_env": "landscape"
+ },
+ "n_vehicles": 24,
+ "clock_speed": 3.0,
+ "horizon_s": 1800.0,
+ "evaluated_s": 1799.915,
+ "score_dt_s": 5.0,
+ "J_planned": 37534.57,
+ "J_executed": 37144.27,
+ "J_mission_loop": 37627.59575204129,
+ "verifier": {
+  "checked": 6,
+  "rejected": 3,
+  "rejections": [
+   {
+    "t": 650.0,
+    "family": "weather",
+    "reasons": [
+     "no improvement over incumbent"
+    ]
+   },
+   {
+    "t": 1150.0,
+    "family": "fault",
+    "reasons": [
+     "no improvement over incumbent"
+    ]
+   },
+   {
+    "t": 1400.0,
+    "family": "nfz",
+    "reasons": [
+     "transits cannot be deconflicted within the delay limit"
+    ]
+   }
+  ]
+ },
+ "scenario_elevation_range_m": [
+  -112.02984619140625,
+  176.6915740966797
+ ],
+ "coverage_ratio_exec_over_plan": 0.9896,
+ "coverage_final_planned": 18.606,
+ "coverage_final_executed": 18.372,
+ "constraint_violation_samples": {
+  "planned": 123,
+  "executed": 314,
+  "total": 360
+ },
+ "latency": {
+  "motion_from_dispatch_s": {
+   "n": 73,
+   "mean": 43.276,
+   "median": 24.45,
+   "p95": 120.44,
+   "max": 163.113,
+   "min": 8.049
+  },
+  "motion_from_depart_s": {
+   "n": 73,
+   "mean": 14.419,
+   "median": 9.774,
+   "p95": 43.94,
+   "max": 48.95,
+   "min": 0.443
+  },
+  "ack_from_depart_s": {
+   "n": 73,
+   "mean": 11.98,
+   "median": 7.405,
+   "p95": 38.842,
+   "max": 48.821,
+   "min": 1.193
+  },
+  "ack_lag_s": {
+   "n": 73,
+   "mean": 0.029,
+   "median": 0.032,
+   "p95": 0.111,
+   "max": 0.12,
+   "min": -0.082
+  },
+  "motion_lag_s": {
+   "n": 73,
+   "mean": -0.157,
+   "median": 0.034,
+   "p95": 0.779,
+   "max": 1.798,
+   "min": -6.883
+  }
+ },
+ "dispatches": [
+  {
+   "idx": 0,
+   "uav": 1,
+   "t": 0.0,
+   "depart": 149.0,
+   "source": "initial",
+   "leg_len_m": 632.8,
+   "leg_duration_s": 146.0,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 163.113,
+   "latency_motion_from_depart_s": 14.113,
+   "latency_ack_from_depart_s": 13.711,
+   "ack_lag_s": 0.111,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.113
+  },
+  {
+   "idx": 1,
+   "uav": 2,
+   "t": 0.0,
+   "depart": 26.0,
+   "source": "initial",
+   "leg_len_m": 631.1,
+   "leg_duration_s": 208.6,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 48.634,
+   "latency_motion_from_depart_s": 22.634,
+   "latency_ack_from_depart_s": 22.375,
+   "ack_lag_s": -0.025,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.034
+  },
+  {
+   "idx": 2,
+   "uav": 3,
+   "t": 0.0,
+   "depart": 0.0,
+   "source": "initial",
+   "leg_len_m": 710.3,
+   "leg_duration_s": 247.2,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 31.336,
+   "latency_motion_from_depart_s": 31.336,
+   "latency_ack_from_depart_s": 31.141,
+   "ack_lag_s": 0.035,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.07
+  },
+  {
+   "idx": 3,
+   "uav": 4,
+   "t": 0.0,
+   "depart": 105.0,
+   "source": "initial",
+   "leg_len_m": 466.8,
+   "leg_duration_s": 208.3,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 134.733,
+   "latency_motion_from_depart_s": 29.733,
+   "latency_ack_from_depart_s": 29.55,
+   "ack_lag_s": -0.05,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.167
+  },
+  {
+   "idx": 4,
+   "uav": 5,
+   "t": 0.0,
+   "depart": 36.0,
+   "source": "initial",
+   "leg_len_m": 615.5,
+   "leg_duration_s": 333.3,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 84.95,
+   "latency_motion_from_depart_s": 48.95,
+   "latency_ack_from_depart_s": 48.821,
+   "ack_lag_s": -0.079,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.05
+  },
+  {
+   "idx": 5,
+   "uav": 6,
+   "t": 0.0,
+   "depart": 141.0,
+   "source": "initial",
+   "leg_len_m": 728.7,
+   "leg_duration_s": 184.3,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 151.872,
+   "latency_motion_from_depart_s": 10.872,
+   "latency_ack_from_depart_s": 10.311,
+   "ack_lag_s": 0.011,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.172
+  },
+  {
+   "idx": 6,
+   "uav": 7,
+   "t": 0.0,
+   "depart": 0.0,
+   "source": "initial",
+   "leg_len_m": 489.3,
+   "leg_duration_s": 196.6,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 22.029,
+   "latency_motion_from_depart_s": 22.029,
+   "latency_ack_from_depart_s": 14.415,
+   "ack_lag_s": 0.009,
+   "bridge_delay_s": null,
+   "motion_lag_s": -1.677
+  },
+  {
+   "idx": 7,
+   "uav": 8,
+   "t": 0.0,
+   "depart": 0.0,
+   "source": "initial",
+   "leg_len_m": 651.3,
+   "leg_duration_s": 339.6,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 40.9,
+   "latency_motion_from_depart_s": 40.9,
+   "latency_ack_from_depart_s": 41.057,
+   "ack_lag_s": -0.049,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.506
+  },
+  {
+   "idx": 8,
+   "uav": 9,
+   "t": 0.0,
+   "depart": 69.5,
+   "source": "initial",
+   "leg_len_m": 512.0,
+   "leg_duration_s": 263.2,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 106.877,
+   "latency_motion_from_depart_s": 37.377,
+   "latency_ack_from_depart_s": 37.365,
+   "ack_lag_s": 0.065,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.023
+  },
+  {
+   "idx": 9,
+   "uav": 10,
+   "t": 0.0,
+   "depart": 15.5,
+   "source": "initial",
+   "leg_len_m": 648.5,
+   "leg_duration_s": 205.3,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 33.94,
+   "latency_motion_from_depart_s": 18.44,
+   "latency_ack_from_depart_s": 12.482,
+   "ack_lag_s": -0.018,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.54
+  },
+  {
+   "idx": 10,
+   "uav": 11,
+   "t": 0.0,
+   "depart": 95.5,
+   "source": "initial",
+   "leg_len_m": 517.7,
+   "leg_duration_s": 211.0,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 104.492,
+   "latency_motion_from_depart_s": 8.992,
+   "latency_ack_from_depart_s": 8.64,
+   "ack_lag_s": 0.04,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.092
+  },
+  {
+   "idx": 11,
+   "uav": 12,
+   "t": 0.0,
+   "depart": 5.5,
+   "source": "initial",
+   "leg_len_m": 619.3,
+   "leg_duration_s": 203.9,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 11.958,
+   "latency_motion_from_depart_s": 6.458,
+   "latency_ack_from_depart_s": 5.902,
+   "ack_lag_s": 0.002,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.158
+  },
+  {
+   "idx": 12,
+   "uav": 13,
+   "t": 0.0,
+   "depart": 0.0,
+   "source": "initial",
+   "leg_len_m": 778.1,
+   "leg_duration_s": 292.8,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 20.409,
+   "latency_motion_from_depart_s": 20.409,
+   "latency_ack_from_depart_s": 14.834,
+   "ack_lag_s": 0.028,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.497
+  },
+  {
+   "idx": 13,
+   "uav": 14,
+   "t": 0.0,
+   "depart": 112.0,
+   "source": "initial",
+   "leg_len_m": 364.9,
+   "leg_duration_s": 134.4,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 123.486,
+   "latency_motion_from_depart_s": 11.486,
+   "latency_ack_from_depart_s": 11.173,
+   "ack_lag_s": 0.073,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.086
+  },
+  {
+   "idx": 14,
+   "uav": 15,
+   "t": 0.0,
+   "depart": 0.0,
+   "source": "initial",
+   "leg_len_m": 750.0,
+   "leg_duration_s": 228.0,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 19.113,
+   "latency_motion_from_depart_s": 19.113,
+   "latency_ack_from_depart_s": 13.713,
+   "ack_lag_s": 0.107,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.293
+  },
+  {
+   "idx": 15,
+   "uav": 16,
+   "t": 0.0,
+   "depart": 2.0,
+   "source": "initial",
+   "leg_len_m": 340.3,
+   "leg_duration_s": 227.8,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 20.685,
+   "latency_motion_from_depart_s": 18.685,
+   "latency_ack_from_depart_s": 18.79,
+   "ack_lag_s": -0.01,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.515
+  },
+  {
+   "idx": 16,
+   "uav": 17,
+   "t": 0.0,
+   "depart": 43.0,
+   "source": "initial",
+   "leg_len_m": 573.4,
+   "leg_duration_s": 223.7,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 62.695,
+   "latency_motion_from_depart_s": 19.695,
+   "latency_ack_from_depart_s": 13.965,
+   "ack_lag_s": 0.065,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.005
+  },
+  {
+   "idx": 17,
+   "uav": 18,
+   "t": 0.0,
+   "depart": 11.0,
+   "source": "initial",
+   "leg_len_m": 606.3,
+   "leg_duration_s": 292.1,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 33.19,
+   "latency_motion_from_depart_s": 22.19,
+   "latency_ack_from_depart_s": 15.403,
+   "ack_lag_s": 0.103,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.59
+  },
+  {
+   "idx": 18,
+   "uav": 19,
+   "t": 0.0,
+   "depart": 39.5,
+   "source": "initial",
+   "leg_len_m": 480.0,
+   "leg_duration_s": 214.9,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 54.016,
+   "latency_motion_from_depart_s": 14.516,
+   "latency_ack_from_depart_s": 10.118,
+   "ack_lag_s": -0.082,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.216
+  },
+  {
+   "idx": 19,
+   "uav": 20,
+   "t": 0.0,
+   "depart": 0.0,
+   "source": "initial",
+   "leg_len_m": 512.1,
+   "leg_duration_s": 239.0,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 8.049,
+   "latency_motion_from_depart_s": 8.049,
+   "latency_ack_from_depart_s": 5.461,
+   "ack_lag_s": -0.045,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.357
+  },
+  {
+   "idx": 20,
+   "uav": 21,
+   "t": 0.0,
+   "depart": 36.5,
+   "source": "initial",
+   "leg_len_m": 617.6,
+   "leg_duration_s": 263.3,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 46.255,
+   "latency_motion_from_depart_s": 9.755,
+   "latency_ack_from_depart_s": 6.832,
+   "ack_lag_s": 0.032,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.545
+  },
+  {
+   "idx": 21,
+   "uav": 22,
+   "t": 0.0,
+   "depart": 62.5,
+   "source": "initial",
+   "leg_len_m": 487.0,
+   "leg_duration_s": 244.7,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 80.837,
+   "latency_motion_from_depart_s": 18.337,
+   "latency_ack_from_depart_s": 13.12,
+   "ack_lag_s": 0.12,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.063
+  },
+  {
+   "idx": 22,
+   "uav": 23,
+   "t": 0.0,
+   "depart": 0.0,
+   "source": "initial",
+   "leg_len_m": 535.9,
+   "leg_duration_s": 279.6,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 15.936,
+   "latency_motion_from_depart_s": 15.936,
+   "latency_ack_from_depart_s": 11.647,
+   "ack_lag_s": 0.041,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.47
+  },
+  {
+   "idx": 23,
+   "uav": 24,
+   "t": 0.0,
+   "depart": 46.0,
+   "source": "initial",
+   "leg_len_m": 696.4,
+   "leg_duration_s": 251.3,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 61.141,
+   "latency_motion_from_depart_s": 15.141,
+   "latency_ack_from_depart_s": 10.225,
+   "ack_lag_s": 0.025,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.241
+  },
+  {
+   "idx": 24,
+   "uav": 1,
+   "t": 151.55814178381115,
+   "depart": 163.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 568.4,
+   "leg_duration_s": 143.4,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 15.542,
+   "latency_motion_from_depart_s": 3.542,
+   "latency_ack_from_depart_s": 1.735,
+   "ack_lag_s": 0.109,
+   "bridge_delay_s": null,
+   "motion_lag_s": 1.216
+  },
+  {
+   "idx": 25,
+   "uav": 2,
+   "t": 151.55814178381115,
+   "depart": 163.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 197.0,
+   "leg_duration_s": 40.6,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 12.443,
+   "latency_motion_from_depart_s": 0.443,
+   "latency_ack_from_depart_s": 1.292,
+   "ack_lag_s": -0.034,
+   "bridge_delay_s": null,
+   "motion_lag_s": -1.383
+  },
+  {
+   "idx": 26,
+   "uav": 3,
+   "t": 151.55814178381115,
+   "depart": 179.05814178381115,
+   "source": "gcs",
+   "leg_len_m": 88.2,
+   "leg_duration_s": 74.7,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 32.142,
+   "latency_motion_from_depart_s": 4.642,
+   "latency_ack_from_depart_s": 3.372,
+   "ack_lag_s": 0.072,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.042
+  },
+  {
+   "idx": 27,
+   "uav": 4,
+   "t": 151.55814178381115,
+   "depart": 189.05814178381115,
+   "source": "gcs",
+   "leg_len_m": 376.5,
+   "leg_duration_s": 113.8,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 42.045,
+   "latency_motion_from_depart_s": 4.545,
+   "latency_ack_from_depart_s": 3.239,
+   "ack_lag_s": 0.039,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.055
+  },
+  {
+   "idx": 28,
+   "uav": 5,
+   "t": 151.55814178381115,
+   "depart": 163.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 164.7,
+   "leg_duration_s": 128.3,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 12.563,
+   "latency_motion_from_depart_s": 0.563,
+   "latency_ack_from_depart_s": 3.288,
+   "ack_lag_s": 0.062,
+   "bridge_delay_s": null,
+   "motion_lag_s": -3.963
+  },
+  {
+   "idx": 29,
+   "uav": 6,
+   "t": 151.55814178381115,
+   "depart": 163.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 677.3,
+   "leg_duration_s": 155.8,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 15.887,
+   "latency_motion_from_depart_s": 3.887,
+   "latency_ack_from_depart_s": 2.302,
+   "ack_lag_s": 0.076,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.761
+  },
+  {
+   "idx": 30,
+   "uav": 7,
+   "t": 151.55814178381115,
+   "depart": 266.05814178381115,
+   "source": "gcs",
+   "leg_len_m": 62.3,
+   "leg_duration_s": 17.8,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 116.504,
+   "latency_motion_from_depart_s": 2.004,
+   "latency_ack_from_depart_s": 1.259,
+   "ack_lag_s": 0.059,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.304
+  },
+  {
+   "idx": 31,
+   "uav": 8,
+   "t": 151.55814178381115,
+   "depart": 163.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 148.0,
+   "leg_duration_s": 157.2,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 19.308,
+   "latency_motion_from_depart_s": 7.308,
+   "latency_ack_from_depart_s": 4.699,
+   "ack_lag_s": -0.027,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.682
+  },
+  {
+   "idx": 32,
+   "uav": 9,
+   "t": 151.55814178381115,
+   "depart": 163.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 198.9,
+   "leg_duration_s": 155.8,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 17.003,
+   "latency_motion_from_depart_s": 5.003,
+   "latency_ack_from_depart_s": 3.011,
+   "ack_lag_s": -0.015,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.777
+  },
+  {
+   "idx": 33,
+   "uav": 10,
+   "t": 151.55814178381115,
+   "depart": 266.05814178381115,
+   "source": "gcs",
+   "leg_len_m": 284.7,
+   "leg_duration_s": 48.7,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 118.409,
+   "latency_motion_from_depart_s": 3.909,
+   "latency_ack_from_depart_s": 2.869,
+   "ack_lag_s": -0.031,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.091
+  },
+  {
+   "idx": 34,
+   "uav": 11,
+   "t": 151.55814178381115,
+   "depart": 240.05814178381115,
+   "source": "gcs",
+   "leg_len_m": 186.6,
+   "leg_duration_s": 102.7,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 91.453,
+   "latency_motion_from_depart_s": 2.953,
+   "latency_ack_from_depart_s": 2.047,
+   "ack_lag_s": 0.047,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.153
+  },
+  {
+   "idx": 35,
+   "uav": 12,
+   "t": 151.55814178381115,
+   "depart": 236.05814178381115,
+   "source": "gcs",
+   "leg_len_m": 164.9,
+   "leg_duration_s": 116.9,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": null,
+   "ack_lag_s": null,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 36,
+   "uav": 13,
+   "t": 151.55814178381115,
+   "depart": 163.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 392.3,
+   "leg_duration_s": 71.5,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 12.653,
+   "latency_motion_from_depart_s": 0.653,
+   "latency_ack_from_depart_s": 1.222,
+   "ack_lag_s": -0.004,
+   "bridge_delay_s": null,
+   "motion_lag_s": -1.073
+  },
+  {
+   "idx": 37,
+   "uav": 14,
+   "t": 151.55814178381115,
+   "depart": 163.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 136.7,
+   "leg_duration_s": 68.6,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 12.443,
+   "latency_motion_from_depart_s": 0.443,
+   "latency_ack_from_depart_s": 1.466,
+   "ack_lag_s": 0.04,
+   "bridge_delay_s": null,
+   "motion_lag_s": -1.583
+  },
+  {
+   "idx": 38,
+   "uav": 15,
+   "t": 151.55814178381115,
+   "depart": 163.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 415.0,
+   "leg_duration_s": 66.6,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 12.563,
+   "latency_motion_from_depart_s": 0.563,
+   "latency_ack_from_depart_s": 1.21,
+   "ack_lag_s": -0.016,
+   "bridge_delay_s": null,
+   "motion_lag_s": -1.163
+  },
+  {
+   "idx": 39,
+   "uav": 16,
+   "t": 151.55814178381115,
+   "depart": 249.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 0.0,
+   "leg_duration_s": 67.2,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 105.187,
+   "latency_motion_from_depart_s": 7.187,
+   "latency_ack_from_depart_s": 5.281,
+   "ack_lag_s": 0.081,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.213
+  },
+  {
+   "idx": 40,
+   "uav": 17,
+   "t": 151.55814178381115,
+   "depart": 163.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 374.2,
+   "leg_duration_s": 54.9,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 12.743,
+   "latency_motion_from_depart_s": 0.743,
+   "latency_ack_from_depart_s": 1.218,
+   "ack_lag_s": -0.008,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.983
+  },
+  {
+   "idx": 41,
+   "uav": 18,
+   "t": 151.55814178381115,
+   "depart": 163.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 560.5,
+   "leg_duration_s": 95.4,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 14.507,
+   "latency_motion_from_depart_s": 2.507,
+   "latency_ack_from_depart_s": 1.193,
+   "ack_lag_s": -0.033,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.781
+  },
+  {
+   "idx": 42,
+   "uav": 19,
+   "t": 151.55814178381115,
+   "depart": 163.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 177.0,
+   "leg_duration_s": 51.6,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 12.563,
+   "latency_motion_from_depart_s": 0.563,
+   "latency_ack_from_depart_s": 1.222,
+   "ack_lag_s": -0.004,
+   "bridge_delay_s": null,
+   "motion_lag_s": -1.163
+  },
+  {
+   "idx": 43,
+   "uav": 20,
+   "t": 151.55814178381115,
+   "depart": 163.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 56.5,
+   "leg_duration_s": 86.1,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 19.911,
+   "latency_motion_from_depart_s": 7.911,
+   "latency_ack_from_depart_s": 5.442,
+   "ack_lag_s": 0.016,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.185
+  },
+  {
+   "idx": 44,
+   "uav": 21,
+   "t": 151.55814178381115,
+   "depart": 163.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 52.6,
+   "leg_duration_s": 111.8,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 12.743,
+   "latency_motion_from_depart_s": 0.743,
+   "latency_ack_from_depart_s": 5.513,
+   "ack_lag_s": 0.087,
+   "bridge_delay_s": null,
+   "motion_lag_s": -6.883
+  },
+  {
+   "idx": 45,
+   "uav": 22,
+   "t": 151.55814178381115,
+   "depart": 191.05814178381115,
+   "source": "gcs",
+   "leg_len_m": 487.1,
+   "leg_duration_s": 117.5,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 41.535,
+   "latency_motion_from_depart_s": 2.035,
+   "latency_ack_from_depart_s": 1.254,
+   "ack_lag_s": 0.054,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.335
+  },
+  {
+   "idx": 46,
+   "uav": 23,
+   "t": 151.55814178381115,
+   "depart": 248.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 260.2,
+   "leg_duration_s": 82.2,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 99.928,
+   "latency_motion_from_depart_s": 2.928,
+   "latency_ack_from_depart_s": 2.045,
+   "ack_lag_s": 0.045,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.028
+  },
+  {
+   "idx": 47,
+   "uav": 24,
+   "t": 151.55814178381115,
+   "depart": 251.55814178381115,
+   "source": "gcs",
+   "leg_len_m": 430.7,
+   "leg_duration_s": 95.4,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 104.563,
+   "latency_motion_from_depart_s": 4.563,
+   "latency_ack_from_depart_s": 3.186,
+   "ack_lag_s": -0.014,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.063
+  },
+  {
+   "idx": 48,
+   "uav": 1,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 0.0,
+   "leg_duration_s": 113.4,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": null,
+   "ack_lag_s": null,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 49,
+   "uav": 2,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 113.1,
+   "leg_duration_s": 198.6,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 60.646,
+   "latency_motion_from_depart_s": 48.646,
+   "latency_ack_from_depart_s": 48.471,
+   "ack_lag_s": -0.059,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.084
+  },
+  {
+   "idx": 50,
+   "uav": 3,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 1019.8,
+   "leg_duration_s": 254.9,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 23.769,
+   "latency_motion_from_depart_s": 11.769,
+   "latency_ack_from_depart_s": 11.097,
+   "ack_lag_s": -0.033,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.239
+  },
+  {
+   "idx": 51,
+   "uav": 4,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 0.0,
+   "leg_duration_s": 36.9,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": null,
+   "ack_lag_s": null,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 52,
+   "uav": 5,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 0.0,
+   "leg_duration_s": 8.4,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": null,
+   "ack_lag_s": null,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 53,
+   "uav": 6,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 0.0,
+   "leg_duration_s": 80.0,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": null,
+   "ack_lag_s": null,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 54,
+   "uav": 7,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 40.0,
+   "leg_duration_s": 21.9,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 19.122,
+   "latency_motion_from_depart_s": 7.122,
+   "latency_ack_from_depart_s": 6.239,
+   "ack_lag_s": 0.009,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.392
+  },
+  {
+   "idx": 55,
+   "uav": 8,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 0.1,
+   "leg_duration_s": 50.1,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 36.897,
+   "latency_motion_from_depart_s": 24.897,
+   "latency_ack_from_depart_s": 14.273,
+   "ack_lag_s": -0.057,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.167
+  },
+  {
+   "idx": 56,
+   "uav": 9,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 0.1,
+   "leg_duration_s": 166.7,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": null,
+   "ack_lag_s": null,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 57,
+   "uav": 10,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 0.0,
+   "leg_duration_s": 140.0,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": null,
+   "ack_lag_s": null,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 58,
+   "uav": 11,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 113.1,
+   "leg_duration_s": 153.5,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 20.058,
+   "latency_motion_from_depart_s": 8.058,
+   "latency_ack_from_depart_s": 5.705,
+   "ack_lag_s": -0.025,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.028
+  },
+  {
+   "idx": 59,
+   "uav": 12,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 0.0,
+   "leg_duration_s": 8.4,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": null,
+   "ack_lag_s": null,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 60,
+   "uav": 13,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 0.0,
+   "leg_duration_s": 100.1,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 29.76,
+   "latency_motion_from_depart_s": 17.76,
+   "latency_ack_from_depart_s": 12.428,
+   "ack_lag_s": -0.002,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.03
+  },
+  {
+   "idx": 61,
+   "uav": 14,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 0.1,
+   "leg_duration_s": 116.7,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": null,
+   "ack_lag_s": null,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 62,
+   "uav": 15,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 0.0,
+   "leg_duration_s": 73.4,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": null,
+   "ack_lag_s": null,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 63,
+   "uav": 16,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 40.0,
+   "leg_duration_s": 73.2,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 56.047,
+   "latency_motion_from_depart_s": 44.047,
+   "latency_ack_from_depart_s": 43.963,
+   "ack_lag_s": 0.033,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.083
+  },
+  {
+   "idx": 64,
+   "uav": 17,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 40.0,
+   "leg_duration_s": 48.1,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 17.163,
+   "latency_motion_from_depart_s": 5.163,
+   "latency_ack_from_depart_s": 3.242,
+   "ack_lag_s": 0.012,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.167
+  },
+  {
+   "idx": 65,
+   "uav": 18,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 1106.4,
+   "leg_duration_s": 268.1,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 52.828,
+   "latency_motion_from_depart_s": 40.828,
+   "latency_ack_from_depart_s": 23.316,
+   "ack_lag_s": -0.014,
+   "bridge_delay_s": null,
+   "motion_lag_s": 1.798
+  },
+  {
+   "idx": 66,
+   "uav": 19,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 226.3,
+   "leg_duration_s": 72.9,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 22.584,
+   "latency_motion_from_depart_s": 10.584,
+   "latency_ack_from_depart_s": 10.076,
+   "ack_lag_s": 0.046,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.254
+  },
+  {
+   "idx": 67,
+   "uav": 20,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 0.1,
+   "leg_duration_s": 36.9,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": null,
+   "ack_lag_s": null,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 68,
+   "uav": 21,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 0.0,
+   "leg_duration_s": 96.7,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": null,
+   "ack_lag_s": null,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 69,
+   "uav": 22,
+   "t": 401.53551335725933,
+   "depart": 442.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 0.0,
+   "leg_duration_s": 160.9,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 44.508,
+   "latency_motion_from_depart_s": 3.508,
+   "latency_ack_from_depart_s": 2.475,
+   "ack_lag_s": -0.025,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.108
+  },
+  {
+   "idx": 70,
+   "uav": 23,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 0.0,
+   "leg_duration_s": 216.7,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": null,
+   "ack_lag_s": null,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 71,
+   "uav": 24,
+   "t": 401.53551335725933,
+   "depart": 413.53551335725933,
+   "source": "gcs",
+   "leg_len_m": 1032.3,
+   "leg_duration_s": 243.3,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 42.459,
+   "latency_motion_from_depart_s": 30.459,
+   "latency_ack_from_depart_s": 17.129,
+   "ack_lag_s": 0.099,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.629
+  },
+  {
+   "idx": 72,
+   "uav": 1,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 39.9,
+   "leg_duration_s": 83.9,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 15.26,
+   "latency_motion_from_depart_s": 3.26,
+   "latency_ack_from_depart_s": 2.311,
+   "ack_lag_s": 0.037,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.086
+  },
+  {
+   "idx": 73,
+   "uav": 2,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 89.4,
+   "leg_duration_s": 189.9,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 20.271,
+   "latency_motion_from_depart_s": 8.271,
+   "latency_ack_from_depart_s": 6.012,
+   "ack_lag_s": 0.038,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.103
+  },
+  {
+   "idx": 74,
+   "uav": 3,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 0.1,
+   "leg_duration_s": 50.1,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": 21.099,
+   "ack_lag_s": -0.075,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 75,
+   "uav": 4,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 56.5,
+   "leg_duration_s": 136.9,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 46.494,
+   "latency_motion_from_depart_s": 34.494,
+   "latency_ack_from_depart_s": 34.288,
+   "ack_lag_s": 0.114,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.02
+  },
+  {
+   "idx": 76,
+   "uav": 5,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 39.9,
+   "leg_duration_s": 90.5,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 35.346,
+   "latency_motion_from_depart_s": 23.346,
+   "latency_ack_from_depart_s": 23.101,
+   "ack_lag_s": 0.027,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.072
+  },
+  {
+   "idx": 77,
+   "uav": 6,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 80.0,
+   "leg_duration_s": 28.8,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 14.942,
+   "latency_motion_from_depart_s": 2.942,
+   "latency_ack_from_depart_s": 1.906,
+   "ack_lag_s": 0.032,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.168
+  },
+  {
+   "idx": 78,
+   "uav": 7,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 0.1,
+   "leg_duration_s": 8.4,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": null,
+   "ack_lag_s": null,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 79,
+   "uav": 8,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 160.0,
+   "leg_duration_s": 114.1,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 16.448,
+   "latency_motion_from_depart_s": 4.448,
+   "latency_ack_from_depart_s": 3.224,
+   "ack_lag_s": 0.05,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.074
+  },
+  {
+   "idx": 80,
+   "uav": 9,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 56.5,
+   "leg_duration_s": 179.4,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 18.237,
+   "latency_motion_from_depart_s": 6.237,
+   "latency_ack_from_depart_s": 4.685,
+   "ack_lag_s": 0.111,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.237
+  },
+  {
+   "idx": 81,
+   "uav": 10,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 0.1,
+   "leg_duration_s": 53.4,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": 8.66,
+   "ack_lag_s": -0.014,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 82,
+   "uav": 11,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 39.9,
+   "leg_duration_s": 177.1,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 21.774,
+   "latency_motion_from_depart_s": 9.774,
+   "latency_ack_from_depart_s": 6.697,
+   "ack_lag_s": 0.023,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.3
+  },
+  {
+   "idx": 83,
+   "uav": 12,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 164.9,
+   "leg_duration_s": 85.0,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 24.45,
+   "latency_motion_from_depart_s": 12.45,
+   "latency_ack_from_depart_s": 12.077,
+   "ack_lag_s": 0.003,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.076
+  },
+  {
+   "idx": 84,
+   "uav": 13,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 1019.9,
+   "leg_duration_s": 246.9,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 56.913,
+   "latency_motion_from_depart_s": 44.913,
+   "latency_ack_from_depart_s": 25.83,
+   "ack_lag_s": 0.056,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.939
+  },
+  {
+   "idx": 85,
+   "uav": 14,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 126.5,
+   "leg_duration_s": 92.2,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 24.183,
+   "latency_motion_from_depart_s": 12.183,
+   "latency_ack_from_depart_s": 7.153,
+   "ack_lag_s": 0.079,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.009
+  },
+  {
+   "idx": 86,
+   "uav": 15,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 961.7,
+   "leg_duration_s": 247.3,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 55.869,
+   "latency_motion_from_depart_s": 43.869,
+   "latency_ack_from_depart_s": 25.048,
+   "ack_lag_s": 0.074,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.595
+  },
+  {
+   "idx": 87,
+   "uav": 16,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 80.0,
+   "leg_duration_s": 88.4,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 25.203,
+   "latency_motion_from_depart_s": 13.203,
+   "latency_ack_from_depart_s": 13.106,
+   "ack_lag_s": 0.032,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.171
+  },
+  {
+   "idx": 88,
+   "uav": 17,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 0.1,
+   "leg_duration_s": 123.4,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 21.852,
+   "latency_motion_from_depart_s": 9.852,
+   "latency_ack_from_depart_s": 6.668,
+   "ack_lag_s": -0.006,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.322
+  },
+  {
+   "idx": 89,
+   "uav": 18,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 0.1,
+   "leg_duration_s": 80.1,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": null,
+   "latency_motion_from_depart_s": null,
+   "latency_ack_from_depart_s": null,
+   "ack_lag_s": null,
+   "bridge_delay_s": null,
+   "motion_lag_s": null
+  },
+  {
+   "idx": 90,
+   "uav": 19,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 89.4,
+   "leg_duration_s": 111.2,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 31.539,
+   "latency_motion_from_depart_s": 19.539,
+   "latency_ack_from_depart_s": 13.484,
+   "ack_lag_s": 0.11,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.165
+  },
+  {
+   "idx": 91,
+   "uav": 20,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 89.4,
+   "leg_duration_s": 38.8,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 20.172,
+   "latency_motion_from_depart_s": 8.172,
+   "latency_ack_from_depart_s": 7.61,
+   "ack_lag_s": 0.036,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.098
+  },
+  {
+   "idx": 92,
+   "uav": 21,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 56.5,
+   "leg_duration_s": 49.3,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 24.009,
+   "latency_motion_from_depart_s": 12.009,
+   "latency_ack_from_depart_s": 7.405,
+   "ack_lag_s": 0.031,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.165
+  },
+  {
+   "idx": 93,
+   "uav": 22,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 56.5,
+   "leg_duration_s": 29.6,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 18.237,
+   "latency_motion_from_depart_s": 6.237,
+   "latency_ack_from_depart_s": 3.826,
+   "ack_lag_s": 0.052,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.637
+  },
+  {
+   "idx": 94,
+   "uav": 23,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 0.1,
+   "leg_duration_s": 216.7,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 21.147,
+   "latency_motion_from_depart_s": 9.147,
+   "latency_ack_from_depart_s": 6.704,
+   "ack_lag_s": 0.13,
+   "bridge_delay_s": null,
+   "motion_lag_s": -0.127
+  },
+  {
+   "idx": 95,
+   "uav": 24,
+   "t": 901.481065183878,
+   "depart": 913.481065183878,
+   "source": "gcs",
+   "leg_len_m": 40.1,
+   "leg_duration_s": 133.8,
+   "skipped": null,
+   "latency_motion_from_dispatch_s": 44.997,
+   "latency_motion_from_depart_s": 32.997,
+   "latency_ack_from_depart_s": 32.391,
+   "ack_lag_s": 0.117,
+   "bridge_delay_s": null,
+   "motion_lag_s": 0.223
+  }
+ ],
+ "min_separation_3d_m": {
+  "value": 23.92,
+  "t_mis": 339.055,
+  "uavs": [
+   10,
+   12
+  ],
+  "phase": "mission"
+ },
+ "min_separation_ge_10m": true,
+ "min_separation_3d_m_all_phases": {
+  "value": 18.5,
+  "t_mis": 2310.778,
+  "uavs": [
+   6,
+   7
+  ],
+  "phase": "landing"
+ },
+ "min_separation_3d_m_by_phase": {
+  "takeoff": {
+   "value": 23.77,
+   "t_mis": null,
+   "uavs": [
+    2,
+    6
+   ],
+   "phase": "takeoff"
+  },
+  "mission": {
+   "value": 23.92,
+   "t_mis": 339.055,
+   "uavs": [
+    10,
+    12
+   ],
+   "phase": "mission"
+  },
+  "landing": {
+   "value": 18.5,
+   "t_mis": 2310.778,
+   "uavs": [
+    6,
+    7
+   ],
+   "phase": "landing"
+  }
+ },
+ "min_separation_3d_m_by_activity": {
+  "takeoff": {
+   "value": 23.77,
+   "at": {
+    "t_mis": null,
+    "uavs": [
+     2,
+     6
+    ],
+    "status": [
+     "takeoff",
+     "takeoff"
+    ]
+   }
+  },
+  "mission": {
+   "value": 23.92,
+   "at": {
+    "t_mis": 339.055,
+    "uavs": [
+     10,
+     12
+    ],
+    "status": [
+     "active",
+     "active"
+    ]
+   }
+  },
+  "return": {
+   "value": 18.5,
+   "at": {
+    "t_mis": 2310.778,
+    "uavs": [
+     6,
+     7
+    ],
+    "status": [
+     "rtl",
+     "rtl"
+    ]
+   }
+  },
+  "final_landing": {
+   "value": 23.82,
+   "at": {
+    "t_mis": 3337.697,
+    "uavs": [
+     17,
+     21
+    ],
+    "status": [
+     "landing",
+     "rtl-hover"
+    ]
+   }
+  }
+ },
+ "reference_separation": {
+  "all": {
+   "min_m": 24.0,
+   "at": {
+    "t": 45.0,
+    "uavs": [
+     6,
+     10
+    ]
+   },
+   "pair_s_below_27_5m": 736.0,
+   "pair_s_below_10m": 0.0
+  },
+  "excl_staging": {
+   "min_m": 24.0,
+   "at": {
+    "t": 8.5,
+    "uavs": [
+     3,
+     7
+    ]
+   },
+   "pair_s_below_27_5m": 140.5,
+   "pair_s_below_10m": 0.0
+  }
+ },
+ "reference_separation_replan_rounds": {
+  "min_m": 24.16,
+  "rounds": 3,
+  "rounds_below_threshold": 1,
+  "per_round": [
+   {
+    "t_dep": 163.558,
+    "n_active": 24,
+    "start_min_m": 37.74,
+    "threshold_m": 27.5,
+    "min_m": 24.16,
+    "below_threshold": true
+   },
+   {
+    "t_dep": 413.536,
+    "n_active": 24,
+    "start_min_m": 46.92,
+    "threshold_m": 27.5,
+    "min_m": 40.01,
+    "below_threshold": false
+   },
+   {
+    "t_dep": 913.481,
+    "n_active": 24,
+    "start_min_m": 46.92,
+    "threshold_m": 27.5,
+    "min_m": 28.47,
+    "below_threshold": false
+   }
+  ],
+  "definition": "dispatched references (planner leg model: t_dep takeover, hold at waypoints[0] until depart, stored reference), absolute altitude, all active call signs, from each re-plan round t_dep to the next; initial departure (t_dep = 0) excluded"
+ },
+ "vertical_deviation": {
+  "mission_max_below_ref_m": 2.0,
+  "mission_max_above_ref_m": 1.73,
+  "mission_max_abs_m": 2.0,
+  "mission_p95_abs_m": 0.26,
+  "all_phases_max_abs_m": 23.93,
+  "mission_min_agl_active_m": 45.86
+ },
+ "nfz_executed": {
+  "uav_s_by_phase": {
+   "takeoff": 0.0,
+   "mission": 1942.28,
+   "landing": 1197.18
+  },
+  "fraction_of_airborne_uav_time_mission": 0.04496,
+  "entered_true_nfz": true,
+  "max_penetration_m": 119.02,
+  "entries": {
+   "12": {
+    "first_t_mis": 150.027,
+    "phase": "mission",
+    "zone": [
+     760.0,
+     440.0,
+     120.0
+    ]
+   },
+   "2": {
+    "first_t_mis": 900.037,
+    "phase": "mission",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   "8": {
+    "first_t_mis": 900.037,
+    "phase": "mission",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   "11": {
+    "first_t_mis": 900.037,
+    "phase": "mission",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   "13": {
+    "first_t_mis": 900.037,
+    "phase": "mission",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   "19": {
+    "first_t_mis": 900.037,
+    "phase": "mission",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   "20": {
+    "first_t_mis": 900.037,
+    "phase": "mission",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   "21": {
+    "first_t_mis": 900.037,
+    "phase": "mission",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   "6": {
+    "first_t_mis": 1400.043,
+    "phase": "mission",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ]
+   },
+   "10": {
+    "first_t_mis": 1400.043,
+    "phase": "mission",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ]
+   }
+  },
+  "caught_by_popup": [
+   {
+    "uav": 12,
+    "t_mis": 150.027,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     440.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 2,
+    "t_mis": 900.037,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 8,
+    "t_mis": 900.037,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 11,
+    "t_mis": 900.037,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 13,
+    "t_mis": 900.037,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 19,
+    "t_mis": 900.037,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 20,
+    "t_mis": 900.037,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 21,
+    "t_mis": 900.037,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 2,
+    "t_mis": 1400.043,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 6,
+    "t_mis": 1400.043,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 8,
+    "t_mis": 1400.043,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 10,
+    "t_mis": 1400.043,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ]
+   }
+  ],
+  "entered_active_zone": [
+   {
+    "uav": 11,
+    "t_mis": 905.713,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": true
+   },
+   {
+    "uav": 11,
+    "t_mis": 923.048,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": true
+   },
+   {
+    "uav": 11,
+    "t_mis": 931.373,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": true
+   },
+   {
+    "uav": 11,
+    "t_mis": 937.145,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": true
+   },
+   {
+    "uav": 11,
+    "t_mis": 942.884,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": true
+   },
+   {
+    "uav": 11,
+    "t_mis": 953.96,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": true
+   },
+   {
+    "uav": 8,
+    "t_mis": 1402.35,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1410.252,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1415.853,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1421.661,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1428.759,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1440.943,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1448.437,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1474.561,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1480.154,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1486.664,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1500.602,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1511.267,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1521.188,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1526.07,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1529.019,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1538.571,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1546.359,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1563.396,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1570.405,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1574.098,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1583.206,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1588.822,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1597.036,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1603.282,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1607.896,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1619.504,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1624.493,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1631.321,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1649.297,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1657.913,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1666.908,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1671.516,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1680.957,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1688.742,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1701.768,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1705.854,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1735.093,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1739.254,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1751.047,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1766.912,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1785.122,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1791.296,
+    "phase": "mission",
+    "status": "active",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "execution",
+    "leg_dispatch_t": 901.481065183878,
+    "zone_known_at_dispatch": false
+   },
+   {
+    "uav": 8,
+    "t_mis": 1803.089,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1806.552,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1814.364,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1824.807,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1830.579,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1834.551,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1839.696,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1846.878,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1853.914,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1861.867,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1876.393,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1881.505,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1890.781,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1896.211,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1900.289,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1913.246,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1918.502,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1929.29,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1938.023,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1948.983,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1954.068,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1958.841,
+    "phase": "landing",
+    "status": "rtl-wait",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1980.216,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1984.587,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 1993.183,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2003.011,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2016.487,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2022.016,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2027.395,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2033.566,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2038.657,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2044.388,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2056.772,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2063.993,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2075.69,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2083.784,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2089.11,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2097.336,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2108.544,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2114.451,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2127.42,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2133.964,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   },
+   {
+    "uav": 8,
+    "t_mis": 2138.272,
+    "phase": "landing",
+    "status": "rtl",
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ],
+    "cause": "harness_return"
+   }
+  ],
+  "entered_active_zone_by_phase": {
+   "takeoff": 0,
+   "mission": 48,
+   "landing": 43
+  },
+  "mission_loop_nfz_violation_fraction": 0.04043126684636118,
+  "planned_uav_s_mission": 1695.0,
+  "planned_entered_active_zone": [],
+  "entered_by_cause": {
+   "planned_leg": 0,
+   "popup_boundary": 0,
+   "execution": 48,
+   "harness_return": 43
+  },
+  "planned_caught_by_popup": [
+   {
+    "uav": 12,
+    "t": 150.0,
+    "zone": [
+     760.0,
+     440.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 2,
+    "t": 900.0,
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 8,
+    "t": 900.0,
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 13,
+    "t": 900.0,
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 19,
+    "t": 900.0,
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 20,
+    "t": 900.0,
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 21,
+    "t": 900.0,
+    "zone": [
+     600.0,
+     680.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 2,
+    "t": 1400.0,
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 6,
+    "t": 1400.0,
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ]
+   },
+   {
+    "uav": 10,
+    "t": 1400.0,
+    "zone": [
+     760.0,
+     560.0,
+     120.0
+    ]
+   }
+  ],
+  "categories": {
+   "a_popup": 12,
+   "b_known_crossing": 0,
+   "c_unknown_zone": 42,
+   "d_return": 43,
+   "e_execution": 6
+  },
+  "category_entries": {
+   "a_popup": [
+    {
+     "uav": 12,
+     "t_mis": 150.027,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      440.0,
+      120.0
+     ]
+    },
+    {
+     "uav": 2,
+     "t_mis": 900.037,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      600.0,
+      680.0,
+      120.0
+     ]
+    },
+    {
+     "uav": 8,
+     "t_mis": 900.037,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      600.0,
+      680.0,
+      120.0
+     ]
+    },
+    {
+     "uav": 11,
+     "t_mis": 900.037,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      600.0,
+      680.0,
+      120.0
+     ]
+    },
+    {
+     "uav": 13,
+     "t_mis": 900.037,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      600.0,
+      680.0,
+      120.0
+     ]
+    },
+    {
+     "uav": 19,
+     "t_mis": 900.037,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      600.0,
+      680.0,
+      120.0
+     ]
+    },
+    {
+     "uav": 20,
+     "t_mis": 900.037,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      600.0,
+      680.0,
+      120.0
+     ]
+    },
+    {
+     "uav": 21,
+     "t_mis": 900.037,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      600.0,
+      680.0,
+      120.0
+     ]
+    },
+    {
+     "uav": 2,
+     "t_mis": 1400.043,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ]
+    },
+    {
+     "uav": 6,
+     "t_mis": 1400.043,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ]
+    },
+    {
+     "uav": 8,
+     "t_mis": 1400.043,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ]
+    },
+    {
+     "uav": 10,
+     "t_mis": 1400.043,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ]
+    }
+   ],
+   "b_known_crossing": [],
+   "c_unknown_zone": [
+    {
+     "uav": 8,
+     "t_mis": 1402.35,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1410.252,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1415.853,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1421.661,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1428.759,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1440.943,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1448.437,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1474.561,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1480.154,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1486.664,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1500.602,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1511.267,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1521.188,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1526.07,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1529.019,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1538.571,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1546.359,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1563.396,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1570.405,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1574.098,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1583.206,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1588.822,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1597.036,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1603.282,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1607.896,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1619.504,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1624.493,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1631.321,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1649.297,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1657.913,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1666.908,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1671.516,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1680.957,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1688.742,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1701.768,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1705.854,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1735.093,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1739.254,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1751.047,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1766.912,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1785.122,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    },
+    {
+     "uav": 8,
+     "t_mis": 1791.296,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": false
+    }
+   ],
+   "d_return": [
+    {
+     "uav": 8,
+     "t_mis": 1803.089,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1806.552,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1814.364,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1824.807,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1830.579,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1834.551,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1839.696,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1846.878,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1853.914,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1861.867,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1876.393,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1881.505,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1890.781,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1896.211,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1900.289,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1913.246,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1918.502,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1929.29,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1938.023,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1948.983,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1954.068,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1958.841,
+     "phase": "landing",
+     "status": "rtl-wait",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1980.216,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1984.587,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 1993.183,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2003.011,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2016.487,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2022.016,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2027.395,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2033.566,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2038.657,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2044.388,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2056.772,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2063.993,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2075.69,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2083.784,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2089.11,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2097.336,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2108.544,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2114.451,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2127.42,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2133.964,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    },
+    {
+     "uav": 8,
+     "t_mis": 2138.272,
+     "phase": "landing",
+     "status": "rtl",
+     "zone": [
+      760.0,
+      560.0,
+      120.0
+     ],
+     "cause": "harness_return"
+    }
+   ],
+   "e_execution": [
+    {
+     "uav": 11,
+     "t_mis": 905.713,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      600.0,
+      680.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": true
+    },
+    {
+     "uav": 11,
+     "t_mis": 923.048,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      600.0,
+      680.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": true
+    },
+    {
+     "uav": 11,
+     "t_mis": 931.373,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      600.0,
+      680.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": true
+    },
+    {
+     "uav": 11,
+     "t_mis": 937.145,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      600.0,
+      680.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": true
+    },
+    {
+     "uav": 11,
+     "t_mis": 942.884,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      600.0,
+      680.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": true
+    },
+    {
+     "uav": 11,
+     "t_mis": 953.96,
+     "phase": "mission",
+     "status": "active",
+     "zone": [
+      600.0,
+      680.0,
+      120.0
+     ],
+     "cause": "execution",
+     "leg_dispatch_t": 901.481065183878,
+     "zone_known_at_dispatch": true
+    }
+   ]
+  }
+ },
+ "return_schedules": [
+  {
+   "t_mis": 1152.496,
+   "uavs": [
+    19
+   ],
+   "kind": "lost-rtl",
+   "check_feasible": true,
+   "check_sep_only_feasible": true,
+   "check_min_sep_m": 29.712772022893642,
+   "check_failing_pairs": [],
+   "nfz_clearance_violations": [],
+   "known_zones": 3,
+   "schedule_feasible": null,
+   "schedule_min_sep_m": null,
+   "schedule": {
+    "delay_s": 0.0,
+    "feasible": true,
+    "min_sep_m": 29.712772022893642,
+    "layer_m": 384.0,
+    "layers_tried": 1
+   }
+  },
+  {
+   "t_mis": 1970.169,
+   "uavs": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    20,
+    21,
+    22,
+    23,
+    24
+   ],
+   "kind": "rtl",
+   "check_feasible": false,
+   "check_sep_only_feasible": true,
+   "check_min_sep_m": 19.090967070449466,
+   "check_failing_pairs": [
+    {
+     "uavs": [
+      2,
+      3
+     ],
+     "sep_m": 24.02,
+     "crossing_gap_s": 4.5
+    },
+    {
+     "uavs": [
+      22,
+      23
+     ],
+     "sep_m": 21.11,
+     "crossing_gap_s": 4.5
+    }
+   ],
+   "nfz_clearance_violations": [],
+   "known_zones": 4,
+   "schedule_feasible": null,
+   "schedule_min_sep_m": null,
+   "schedule": {
+    "phase_A": {
+     "delays_s": {
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.0,
+      "6": 0.0,
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "10": 0.0,
+      "11": 0.0,
+      "12": 0.0,
+      "13": 0.0,
+      "14": 0.0,
+      "15": 0.0,
+      "16": 0.0,
+      "17": 0.0,
+      "18": 0.0,
+      "20": 0.0,
+      "21": 0.0,
+      "22": 0.0,
+      "23": 0.0,
+      "24": 0.0
+     },
+     "feasible": true,
+     "min_sep_m": 39.99861179604996,
+     "duration_s": 169.3
+    },
+    "phase_B": {
+     "delays_s": {
+      "1": 0.0,
+      "2": 21.5,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.0,
+      "6": 0.0,
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "10": 0.0,
+      "11": 0.0,
+      "12": 0.0,
+      "13": 0.0,
+      "14": 0.0,
+      "15": 0.0,
+      "16": 0.0,
+      "17": 0.0,
+      "18": 0.0,
+      "20": 0.0,
+      "21": 0.0,
+      "22": 9.5,
+      "23": 0.0,
+      "24": 0.0
+     },
+     "feasible": true,
+     "min_sep_m": 19.034513541693936,
+     "duration_s": 268.1
+    },
+    "phase_C": {
+     "delays_s": {
+      "1": 0.0,
+      "2": 0.0,
+      "3": 0.0,
+      "4": 0.0,
+      "5": 0.0,
+      "6": 0.0,
+      "7": 0.0,
+      "8": 0.0,
+      "9": 0.0,
+      "10": 0.0,
+      "11": 0.0,
+      "12": 0.0,
+      "13": 0.0,
+      "14": 0.0,
+      "15": 0.0,
+      "16": 0.0,
+      "17": 0.0,
+      "18": 0.0,
+      "20": 0.0,
+      "21": 0.0,
+      "22": 0.0,
+      "23": 0.0,
+      "24": 0.0
+     },
+     "feasible": true,
+     "min_sep_m": 23.94751489619844,
+     "duration_s": 573.9
+    }
+   }
+  }
+ ],
+ "agent": "oracle",
+ "wind_ned": {
+  "X": 8.0,
+  "Y": 4.0,
+  "Z": 0.0
+ },
+ "n_dispatches": 96,
+ "code_commit": "a48b41ab54d2d4a172853b12be1c13256d8b07d1-dirty",
+ "held_events": 0,
+ "held_event_times": [],
+ "operator_queries_loop": 0,
+ "operator_answers": 0,
+ "xcheck_agreement": null,
+ "true_violations_loop": 0,
+ "collisions_airborne": [],
+ "collisions_ground_contact": 71,
+ "battery": [
+  {
+   "uav": 1,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 149.99,
+   "model_battery_frac": 0.375
+  },
+  {
+   "uav": 2,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 147.94,
+   "model_battery_frac": 0.3699
+  },
+  {
+   "uav": 3,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 145.71,
+   "model_battery_frac": 0.3643
+  },
+  {
+   "uav": 4,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 153.99,
+   "model_battery_frac": 0.385
+  },
+  {
+   "uav": 5,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 154.26,
+   "model_battery_frac": 0.3856
+  },
+  {
+   "uav": 6,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 153.56,
+   "model_battery_frac": 0.3839
+  },
+  {
+   "uav": 7,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 156.71,
+   "model_battery_frac": 0.3918
+  },
+  {
+   "uav": 8,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 154.31,
+   "model_battery_frac": 0.3858
+  },
+  {
+   "uav": 9,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 158.19,
+   "model_battery_frac": 0.3955
+  },
+  {
+   "uav": 10,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 160.17,
+   "model_battery_frac": 0.4004
+  },
+  {
+   "uav": 11,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 160.68,
+   "model_battery_frac": 0.4017
+  },
+  {
+   "uav": 12,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 159.99,
+   "model_battery_frac": 0.4
+  },
+  {
+   "uav": 13,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 157.56,
+   "model_battery_frac": 0.3939
+  },
+  {
+   "uav": 14,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 164.9,
+   "model_battery_frac": 0.4122
+  },
+  {
+   "uav": 15,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 159.16,
+   "model_battery_frac": 0.3979
+  },
+  {
+   "uav": 16,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 167.62,
+   "model_battery_frac": 0.419
+  },
+  {
+   "uav": 17,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 168.76,
+   "model_battery_frac": 0.4219
+  },
+  {
+   "uav": 18,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 163.47,
+   "model_battery_frac": 0.4087
+  },
+  {
+   "uav": 19,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 91.88,
+   "model_battery_frac": 0.2297
+  },
+  {
+   "uav": 20,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 169.85,
+   "model_battery_frac": 0.4246
+  },
+  {
+   "uav": 21,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 171.38,
+   "model_battery_frac": 0.4285
+  },
+  {
+   "uav": 22,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 172.37,
+   "model_battery_frac": 0.4309
+  },
+  {
+   "uav": 23,
+   "px4_pct_start": 100,
+   "px4_pct_end": 100,
+   "px4_pct_used": 0,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    16.199
+   ],
+   "px4_sim_soc_used_from_voltage": 0.0,
+   "model_energy_wh": 173.6,
+   "model_battery_frac": 0.434
+  },
+  {
+   "uav": 24,
+   "px4_pct_start": 100,
+   "px4_pct_end": 55,
+   "px4_pct_used": 45,
+   "px4_mAh_consumed": 0,
+   "px4_voltage_start_end": [
+    16.199,
+    15.397
+   ],
+   "px4_sim_soc_used_from_voltage": 0.4456,
+   "model_energy_wh": 167.79,
+   "model_battery_frac": 0.4195
+  }
+ ],
+ "tracking_err_m": {
+  "n": 418833,
+  "mean": 1.516,
+  "median": 1.298,
+  "p95": 3.737,
+  "max": 14.713,
+  "min": 0.002
+ },
+ "ekf_err_m": {
+  "n": 418833,
+  "mean": 1.512,
+  "median": 1.305,
+  "p95": 3.738,
+  "max": 5.223,
+  "min": 0.001
+ },
+ "final_pos_err_m": {
+  "1": 1.19,
+  "2": 1.84,
+  "3": 4.05,
+  "4": 0.75,
+  "5": 0.98,
+  "6": 2.2,
+  "7": 1.08,
+  "8": 1.9,
+  "9": 0.84,
+  "10": 1.61,
+  "11": 1.3,
+  "12": 1.34,
+  "13": 3.82,
+  "14": 0.96,
+  "15": 3.86,
+  "16": 1.09,
+  "17": 1.48,
+  "18": 3.98,
+  "20": 0.86,
+  "21": 1.41,
+  "22": 1.43,
+  "23": 1.41,
+  "24": 3.73
+ },
+ "real_time_factor_mission": 2.997,
+ "wall_s_total": 1193.05077791214,
+ "final_status": [
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed",
+  "landed"
+ ],
+ "statustext_warnings": [],
+ "series": {
+  "t": [
+   0.0,
+   5.0,
+   10.0,
+   15.0,
+   20.0,
+   25.0,
+   30.0,
+   35.0,
+   40.0,
+   45.0,
+   50.0,
+   55.0,
+   60.0,
+   65.0,
+   70.0,
+   75.0,
+   80.0,
+   85.0,
+   90.0,
+   95.0,
+   100.0,
+   105.0,
+   110.0,
+   115.0,
+   120.0,
+   125.0,
+   130.0,
+   135.0,
+   140.0,
+   145.0,
+   150.0,
+   155.0,
+   160.0,
+   165.0,
+   170.0,
+   175.0,
+   180.0,
+   185.0,
+   190.0,
+   195.0,
+   200.0,
+   205.0,
+   210.0,
+   215.0,
+   220.0,
+   225.0,
+   230.0,
+   235.0,
+   240.0,
+   245.0,
+   250.0,
+   255.0,
+   260.0,
+   265.0,
+   270.0,
+   275.0,
+   280.0,
+   285.0,
+   290.0,
+   295.0,
+   300.0,
+   305.0,
+   310.0,
+   315.0,
+   320.0,
+   325.0,
+   330.0,
+   335.0,
+   340.0,
+   345.0,
+   350.0,
+   355.0,
+   360.0,
+   365.0,
+   370.0,
+   375.0,
+   380.0,
+   385.0,
+   390.0,
+   395.0,
+   400.0,
+   405.0,
+   410.0,
+   415.0,
+   420.0,
+   425.0,
+   430.0,
+   435.0,
+   440.0,
+   445.0,
+   450.0,
+   455.0,
+   460.0,
+   465.0,
+   470.0,
+   475.0,
+   480.0,
+   485.0,
+   490.0,
+   495.0,
+   500.0,
+   505.0,
+   510.0,
+   515.0,
+   520.0,
+   525.0,
+   530.0,
+   535.0,
+   540.0,
+   545.0,
+   550.0,
+   555.0,
+   560.0,
+   565.0,
+   570.0,
+   575.0,
+   580.0,
+   585.0,
+   590.0,
+   595.0,
+   600.0,
+   605.0,
+   610.0,
+   615.0,
+   620.0,
+   625.0,
+   630.0,
+   635.0,
+   640.0,
+   645.0,
+   650.0,
+   655.0,
+   660.0,
+   665.0,
+   670.0,
+   675.0,
+   680.0,
+   685.0,
+   690.0,
+   695.0,
+   700.0,
+   705.0,
+   710.0,
+   715.0,
+   720.0,
+   725.0,
+   730.0,
+   735.0,
+   740.0,
+   745.0,
+   750.0,
+   755.0,
+   760.0,
+   765.0,
+   770.0,
+   775.0,
+   780.0,
+   785.0,
+   790.0,
+   795.0,
+   800.0,
+   805.0,
+   810.0,
+   815.0,
+   820.0,
+   825.0,
+   830.0,
+   835.0,
+   840.0,
+   845.0,
+   850.0,
+   855.0,
+   860.0,
+   865.0,
+   870.0,
+   875.0,
+   880.0,
+   885.0,
+   890.0,
+   895.0,
+   900.0,
+   905.0,
+   910.0,
+   915.0,
+   920.0,
+   925.0,
+   930.0,
+   935.0,
+   940.0,
+   945.0,
+   950.0,
+   955.0,
+   960.0,
+   965.0,
+   970.0,
+   975.0,
+   980.0,
+   985.0,
+   990.0,
+   995.0,
+   1000.0,
+   1005.0,
+   1010.0,
+   1015.0,
+   1020.0,
+   1025.0,
+   1030.0,
+   1035.0,
+   1040.0,
+   1045.0,
+   1050.0,
+   1055.0,
+   1060.0,
+   1065.0,
+   1070.0,
+   1075.0,
+   1080.0,
+   1085.0,
+   1090.0,
+   1095.0,
+   1100.0,
+   1105.0,
+   1110.0,
+   1115.0,
+   1120.0,
+   1125.0,
+   1130.0,
+   1135.0,
+   1140.0,
+   1145.0,
+   1150.0,
+   1155.0,
+   1160.0,
+   1165.0,
+   1170.0,
+   1175.0,
+   1180.0,
+   1185.0,
+   1190.0,
+   1195.0,
+   1200.0,
+   1205.0,
+   1210.0,
+   1215.0,
+   1220.0,
+   1225.0,
+   1230.0,
+   1235.0,
+   1240.0,
+   1245.0,
+   1250.0,
+   1255.0,
+   1260.0,
+   1265.0,
+   1270.0,
+   1275.0,
+   1280.0,
+   1285.0,
+   1290.0,
+   1295.0,
+   1300.0,
+   1305.0,
+   1310.0,
+   1315.0,
+   1320.0,
+   1325.0,
+   1330.0,
+   1335.0,
+   1340.0,
+   1345.0,
+   1350.0,
+   1355.0,
+   1360.0,
+   1365.0,
+   1370.0,
+   1375.0,
+   1380.0,
+   1385.0,
+   1390.0,
+   1395.0,
+   1400.0,
+   1405.0,
+   1410.0,
+   1415.0,
+   1420.0,
+   1425.0,
+   1430.0,
+   1435.0,
+   1440.0,
+   1445.0,
+   1450.0,
+   1455.0,
+   1460.0,
+   1465.0,
+   1470.0,
+   1475.0,
+   1480.0,
+   1485.0,
+   1490.0,
+   1495.0,
+   1500.0,
+   1505.0,
+   1510.0,
+   1515.0,
+   1520.0,
+   1525.0,
+   1530.0,
+   1535.0,
+   1540.0,
+   1545.0,
+   1550.0,
+   1555.0,
+   1560.0,
+   1565.0,
+   1570.0,
+   1575.0,
+   1580.0,
+   1585.0,
+   1590.0,
+   1595.0,
+   1600.0,
+   1605.0,
+   1610.0,
+   1615.0,
+   1620.0,
+   1625.0,
+   1630.0,
+   1635.0,
+   1640.0,
+   1645.0,
+   1650.0,
+   1655.0,
+   1660.0,
+   1665.0,
+   1670.0,
+   1675.0,
+   1680.0,
+   1685.0,
+   1690.0,
+   1695.0,
+   1700.0,
+   1705.0,
+   1710.0,
+   1715.0,
+   1720.0,
+   1725.0,
+   1730.0,
+   1735.0,
+   1740.0,
+   1745.0,
+   1750.0,
+   1755.0,
+   1760.0,
+   1765.0,
+   1770.0,
+   1775.0,
+   1780.0,
+   1785.0,
+   1790.0,
+   1795.0
+  ],
+  "planned": [
+   0.0373,
+   0.0372,
+   0.0375,
+   0.0394,
+   0.0421,
+   0.0457,
+   0.0521,
+   0.0611,
+   0.0777,
+   0.1137,
+   0.1915,
+   0.2844,
+   0.4272,
+   0.6491,
+   0.939,
+   1.2311,
+   1.6651,
+   1.9573,
+   2.3357,
+   3.0783,
+   3.8761,
+   4.467,
+   4.8208,
+   5.3528,
+   6.0429,
+   6.6489,
+   7.204,
+   7.819,
+   8.7778,
+   9.9618,
+   8.9294,
+   9.2854,
+   10.0747,
+   10.9953,
+   11.9317,
+   13.3492,
+   13.7519,
+   13.7708,
+   13.7452,
+   13.8708,
+   14.4832,
+   15.2702,
+   15.5116,
+   16.0961,
+   17.1573,
+   17.5996,
+   17.6658,
+   18.3542,
+   18.6742,
+   18.9929,
+   19.3563,
+   19.6706,
+   19.9633,
+   20.3548,
+   21.8124,
+   23.3323,
+   24.4839,
+   25.1127,
+   26.4275,
+   28.1905,
+   28.8169,
+   29.4291,
+   29.8885,
+   30.3513,
+   30.2487,
+   30.2608,
+   30.3441,
+   30.3456,
+   30.5882,
+   30.8454,
+   31.8842,
+   32.0296,
+   32.0267,
+   32.0267,
+   32.0267,
+   32.0267,
+   32.0267,
+   32.0267,
+   32.0267,
+   32.0267,
+   32.0267,
+   32.0267,
+   32.0267,
+   31.9137,
+   30.6848,
+   29.4627,
+   27.6978,
+   26.1502,
+   25.2832,
+   24.7578,
+   24.5674,
+   23.9392,
+   24.1359,
+   24.3759,
+   24.3281,
+   24.7035,
+   24.8968,
+   25.1744,
+   25.4373,
+   25.6535,
+   26.0034,
+   26.2654,
+   26.4072,
+   26.7038,
+   26.9664,
+   27.2405,
+   27.4672,
+   27.6867,
+   27.8936,
+   28.1449,
+   28.4026,
+   28.6031,
+   28.8222,
+   29.0103,
+   29.1698,
+   29.3274,
+   29.4474,
+   29.5722,
+   29.6762,
+   29.746,
+   29.7933,
+   29.8196,
+   29.8327,
+   29.8406,
+   29.8491,
+   29.9063,
+   30.2315,
+   31.1097,
+   31.819,
+   32.3674,
+   25.5629,
+   25.9063,
+   26.1622,
+   26.3134,
+   26.6076,
+   26.665,
+   26.8487,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   26.8445,
+   19.5157,
+   19.5157,
+   19.5157,
+   19.4888,
+   18.5904,
+   18.0876,
+   17.2147,
+   16.2968,
+   15.9369,
+   15.8495,
+   16.1956,
+   16.2803,
+   16.7549,
+   17.1505,
+   17.3803,
+   17.5814,
+   17.7614,
+   17.983,
+   18.1649,
+   18.5238,
+   18.8031,
+   19.1366,
+   19.2207,
+   19.4137,
+   19.5535,
+   19.6848,
+   19.8361,
+   19.9692,
+   20.0848,
+   20.2213,
+   20.358,
+   20.4591,
+   20.5864,
+   20.6674,
+   20.758,
+   20.8294,
+   20.9063,
+   20.9653,
+   21.0071,
+   21.035,
+   21.0663,
+   21.086,
+   21.0957,
+   21.0984,
+   21.0974,
+   21.0965,
+   21.1096,
+   21.1901,
+   21.3652,
+   21.6014,
+   21.2048,
+   21.8558,
+   21.9423,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   21.9409,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055,
+   18.6055
+  ],
+  "executed": [
+   0.0373,
+   0.0372,
+   0.0375,
+   0.0396,
+   0.0427,
+   0.0459,
+   0.0531,
+   0.0623,
+   0.0807,
+   0.1183,
+   0.1964,
+   0.2885,
+   0.4393,
+   0.6638,
+   0.9545,
+   1.2543,
+   1.6812,
+   1.994,
+   2.3534,
+   3.1636,
+   3.9126,
+   4.5306,
+   4.8829,
+   5.4432,
+   6.1202,
+   6.6836,
+   7.2166,
+   7.8636,
+   8.7872,
+   10.0527,
+   8.9299,
+   9.3709,
+   10.0647,
+   11.198,
+   11.8655,
+   13.3465,
+   13.7071,
+   13.7193,
+   13.7662,
+   13.8609,
+   14.5568,
+   15.2652,
+   15.5924,
+   16.1196,
+   17.0705,
+   17.5916,
+   17.583,
+   18.1907,
+   18.5642,
+   18.8463,
+   19.2555,
+   19.5543,
+   19.8469,
+   20.3264,
+   21.9605,
+   23.3761,
+   24.4557,
+   25.002,
+   26.4136,
+   27.9306,
+   28.6379,
+   29.2707,
+   29.8131,
+   29.8984,
+   29.928,
+   29.9726,
+   29.9376,
+   29.9836,
+   30.3403,
+   31.0028,
+   31.7849,
+   31.7592,
+   31.7335,
+   31.7576,
+   31.739,
+   31.759,
+   31.7405,
+   31.7598,
+   31.7648,
+   31.747,
+   31.7582,
+   31.7377,
+   31.7407,
+   31.7911,
+   30.8369,
+   29.4859,
+   27.8143,
+   26.1519,
+   25.2261,
+   24.7335,
+   24.3282,
+   24.0894,
+   24.1759,
+   24.3468,
+   24.4266,
+   24.7198,
+   24.9151,
+   25.1419,
+   25.2722,
+   25.5812,
+   26.0593,
+   26.1534,
+   26.3311,
+   26.636,
+   26.9364,
+   27.1743,
+   27.3983,
+   27.6072,
+   27.7449,
+   28.0058,
+   28.2187,
+   28.4443,
+   28.6507,
+   28.8258,
+   29.0112,
+   29.1017,
+   29.2259,
+   29.3729,
+   29.4566,
+   29.5158,
+   29.5645,
+   29.5908,
+   29.603,
+   29.6206,
+   29.6294,
+   29.6845,
+   30.0517,
+   30.8781,
+   31.6412,
+   32.0749,
+   25.4307,
+   25.5523,
+   25.8449,
+   26.077,
+   26.1286,
+   26.307,
+   26.4867,
+   26.4237,
+   26.4201,
+   26.4273,
+   26.5067,
+   26.5021,
+   26.467,
+   26.4225,
+   26.4828,
+   26.4725,
+   26.4855,
+   26.4754,
+   26.4751,
+   26.422,
+   26.47,
+   26.5032,
+   26.4752,
+   26.4761,
+   26.4859,
+   26.4845,
+   26.485,
+   26.4837,
+   26.4195,
+   26.4711,
+   26.425,
+   26.502,
+   26.4833,
+   26.4256,
+   26.4266,
+   26.5024,
+   26.4847,
+   26.4153,
+   26.5159,
+   26.4845,
+   26.5074,
+   26.484,
+   26.4834,
+   26.4257,
+   26.4846,
+   26.4859,
+   26.4249,
+   26.47,
+   26.4831,
+   26.4327,
+   19.2286,
+   19.2573,
+   19.2483,
+   19.2615,
+   18.6356,
+   18.1424,
+   17.2807,
+   16.2765,
+   15.8749,
+   15.7512,
+   16.1368,
+   16.3383,
+   16.6793,
+   17.1213,
+   17.3361,
+   17.5485,
+   17.7322,
+   17.8817,
+   18.0332,
+   18.434,
+   18.664,
+   18.9922,
+   19.1062,
+   19.2917,
+   19.4111,
+   19.543,
+   19.6972,
+   19.7893,
+   19.9462,
+   20.0101,
+   20.1311,
+   20.2448,
+   20.3111,
+   20.3945,
+   20.5087,
+   20.5861,
+   20.699,
+   20.711,
+   20.7509,
+   20.7149,
+   20.6616,
+   20.6774,
+   20.6883,
+   20.6944,
+   20.6954,
+   20.6969,
+   20.7151,
+   20.798,
+   20.9753,
+   21.2162,
+   20.7881,
+   21.4327,
+   21.5313,
+   21.5277,
+   21.5302,
+   21.5325,
+   21.5319,
+   21.526,
+   21.5317,
+   21.5291,
+   21.5283,
+   21.5295,
+   21.5318,
+   21.5283,
+   21.5344,
+   21.5293,
+   21.5336,
+   21.5304,
+   21.528,
+   21.5322,
+   21.5302,
+   21.5268,
+   21.5311,
+   21.5341,
+   21.4996,
+   21.5276,
+   21.533,
+   21.5278,
+   21.531,
+   21.5299,
+   21.5312,
+   21.5294,
+   21.5269,
+   21.5302,
+   21.5291,
+   21.5303,
+   21.5327,
+   21.5323,
+   21.5314,
+   21.5331,
+   21.5297,
+   21.5308,
+   21.5298,
+   21.5312,
+   21.5294,
+   21.5322,
+   21.528,
+   21.5282,
+   21.5325,
+   21.5328,
+   18.3705,
+   18.3711,
+   18.3727,
+   18.3774,
+   18.371,
+   18.3725,
+   18.3674,
+   18.3707,
+   18.3743,
+   18.376,
+   18.3702,
+   18.3707,
+   18.3721,
+   18.3709,
+   18.3771,
+   18.3729,
+   18.3736,
+   18.3748,
+   18.3689,
+   18.3712,
+   18.3752,
+   18.3769,
+   18.3767,
+   18.3711,
+   18.375,
+   18.3734,
+   18.3713,
+   18.3761,
+   18.371,
+   18.3774,
+   18.372,
+   18.3713,
+   18.3724,
+   18.3728,
+   18.3719,
+   18.3703,
+   18.3756,
+   18.3746,
+   18.3678,
+   18.3765,
+   18.3719,
+   18.3434,
+   18.3693,
+   18.3753,
+   18.3696,
+   18.3719,
+   18.3725,
+   18.3706,
+   18.3692,
+   18.3723,
+   18.3733,
+   18.3741,
+   18.3699,
+   18.3753,
+   18.3745,
+   18.3745,
+   18.3738,
+   18.3732,
+   18.3712,
+   18.3737,
+   18.3756,
+   18.3756,
+   18.3693,
+   18.372,
+   18.3727,
+   18.3715,
+   18.3763,
+   18.3732,
+   18.3746,
+   18.3737,
+   18.3748,
+   18.3719,
+   18.3718,
+   18.3739,
+   18.3732,
+   18.371,
+   18.3735,
+   18.3731,
+   18.3734,
+   18.3722
+  ]
+ }
+}

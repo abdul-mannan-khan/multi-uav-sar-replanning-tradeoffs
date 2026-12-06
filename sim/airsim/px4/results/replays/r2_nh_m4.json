@@ -1,0 +1,1092 @@
+{
+ "kind": "sitl-mission",
+ "agent": "xcheck",
+ "link": "nominal",
+ "lost_link": "repair",
+ "model": "qwen3:8b",
+ "extra_body": {
+  "reasoning_effort": "none"
+ },
+ "policy": "RulePolicy(ws_algo='cmaes', cf_algo='ga'), initial_algo='ga'",
+ "missions_file": "e3_missions_20260927_015043.jsonl",
+ "scenario": {
+  "idx": 4,
+  "n_uavs": 8,
+  "area_m": 2000.0,
+  "base_seed": 5000,
+  "min_separation_m": 20.0,
+  "terrain_env": "nh"
+ },
+ "elevation_range_m": [
+  -1.309545582881502,
+  10.77067020020193
+ ],
+ "dispatches": [
+  {
+   "t": 0.0,
+   "uav": 1,
+   "goal": [
+    1570.9345959984591,
+    1520.7082762814614,
+    114.48235792906823
+   ],
+   "depart": 0.0,
+   "source": "initial"
+  },
+  {
+   "t": 0.0,
+   "uav": 2,
+   "goal": [
+    1674.1137949483552,
+    1602.4944509352356,
+    109.71408326819483
+   ],
+   "depart": 0.0,
+   "source": "initial"
+  },
+  {
+   "t": 0.0,
+   "uav": 3,
+   "goal": [
+    1732.378441528465,
+    1660.3796330552905,
+    68.50672078330973
+   ],
+   "depart": 0.0,
+   "source": "initial"
+  },
+  {
+   "t": 0.0,
+   "uav": 4,
+   "goal": [
+    1683.242790758276,
+    1702.68300085292,
+    50.45133950774608
+   ],
+   "depart": 0.0,
+   "source": "initial"
+  },
+  {
+   "t": 0.0,
+   "uav": 5,
+   "goal": [
+    1478.0555608631046,
+    1692.9001523053123,
+    144.28821990685282
+   ],
+   "depart": 0.0,
+   "source": "initial"
+  },
+  {
+   "t": 0.0,
+   "uav": 6,
+   "goal": [
+    1607.964422632923,
+    1756.4078274498306,
+    113.45425450110707
+   ],
+   "depart": 0.0,
+   "source": "initial"
+  },
+  {
+   "t": 0.0,
+   "uav": 7,
+   "goal": [
+    1712.245705802316,
+    1761.329357403333,
+    112.98972511674667
+   ],
+   "depart": 0.0,
+   "source": "initial"
+  },
+  {
+   "t": 0.0,
+   "uav": 8,
+   "goal": [
+    1573.2558841641974,
+    1627.709595242555,
+    82.88052138375244
+   ],
+   "depart": 0.0,
+   "source": "initial"
+  },
+  {
+   "t": 982.6382661769602,
+   "uav": 1,
+   "goal": [
+    1647.1200075227023,
+    1777.0717447603272,
+    75.13524684192605
+   ],
+   "depart": 982.6382661769602,
+   "source": "gcs"
+  },
+  {
+   "t": 982.6382666944211,
+   "uav": 2,
+   "goal": [
+    1722.8156954613542,
+    1583.8385581042728,
+    94.35686493015601
+   ],
+   "depart": 982.6382666944211,
+   "source": "gcs"
+  },
+  {
+   "t": 982.6382670125859,
+   "uav": 3,
+   "goal": [
+    1626.525436675813,
+    1695.1100300766866,
+    134.85208147826026
+   ],
+   "depart": 982.6382670125859,
+   "source": "gcs"
+  },
+  {
+   "t": 982.638266989778,
+   "uav": 4,
+   "goal": [
+    1688.2136928642535,
+    1651.4432783871346,
+    81.35954137508125
+   ],
+   "depart": 990.638266989778,
+   "source": "gcs"
+  },
+  {
+   "t": 982.6382664282255,
+   "uav": 5,
+   "goal": [
+    1589.8477574870592,
+    1797.0975697817032,
+    105.0563510402616
+   ],
+   "depart": 982.6382664282255,
+   "source": "gcs"
+  },
+  {
+   "t": 982.6382669488901,
+   "uav": 6,
+   "goal": [
+    153.3039810445816,
+    362.9155903147234,
+    118.23670435419406
+   ],
+   "depart": 982.6382669488901,
+   "source": "gcs"
+  },
+  {
+   "t": 982.6382672448071,
+   "uav": 7,
+   "goal": [
+    1731.090026799927,
+    1701.063854281269,
+    68.9657055647293
+   ],
+   "depart": 982.6382672448071,
+   "source": "gcs"
+  },
+  {
+   "t": 982.6382664775591,
+   "uav": 8,
+   "goal": [
+    939.8631457067185,
+    7.798710970605853,
+    152.8712545835907
+   ],
+   "depart": 982.6382664775591,
+   "source": "gcs"
+  },
+  {
+   "t": 979.7464419503028,
+   "uav": 1,
+   "goal": [
+    1592.1677971120816,
+    1749.584785881062,
+    77.44930753076203
+   ],
+   "depart": 980.2464419503028,
+   "source": "gcs"
+  },
+  {
+   "t": 979.7464424677637,
+   "uav": 2,
+   "goal": [
+    1772.8223190380504,
+    1639.3267008498456,
+    89.35616969632693
+   ],
+   "depart": 998.2464424677637,
+   "source": "gcs"
+  },
+  {
+   "t": 979.7464427859285,
+   "uav": 3,
+   "goal": [
+    1711.158060808146,
+    1575.0395770653881,
+    139.8948376056882
+   ],
+   "depart": 979.7464427859285,
+   "source": "gcs"
+  },
+  {
+   "t": 979.7464427631206,
+   "uav": 4,
+   "goal": [
+    1649.4312004475287,
+    1679.4645870711438,
+    73.09007042766983
+   ],
+   "depart": 979.7464427631206,
+   "source": "gcs"
+  },
+  {
+   "t": 979.7464422015681,
+   "uav": 5,
+   "goal": [
+    1679.156106479711,
+    1791.8770579695256,
+    104.65916246627552
+   ],
+   "depart": 992.2464422015681,
+   "source": "gcs"
+  },
+  {
+   "t": 979.7464427222327,
+   "uav": 6,
+   "goal": [
+    0.5836515788683591,
+    503.68135328646144,
+    110.4262245071214
+   ],
+   "depart": 979.7464427222327,
+   "source": "gcs"
+  },
+  {
+   "t": 979.7464430181498,
+   "uav": 7,
+   "goal": [
+    1744.7846651543093,
+    1752.2753058758133,
+    85.22473977177549
+   ],
+   "depart": 979.7464430181498,
+   "source": "gcs"
+  },
+  {
+   "t": 979.7464422509017,
+   "uav": 8,
+   "goal": [
+    736.619573812037,
+    170.85120347193404,
+    142.18875180672993
+   ],
+   "depart": 979.7464422509017,
+   "source": "gcs"
+  },
+  {
+   "t": 1701.92610624328,
+   "uav": 2,
+   "goal": [
+    1763.1992803034784,
+    1731.1091264881936,
+    92.42240136398365
+   ],
+   "depart": 1701.92610624328,
+   "source": "gcs"
+  },
+  {
+   "t": 1701.9261059022604,
+   "uav": 3,
+   "goal": [
+    1741.8464544093933,
+    1592.121719926973,
+    127.78827280479884
+   ],
+   "depart": 1701.9261059022604,
+   "source": "gcs"
+  },
+  {
+   "t": 1701.9261060011863,
+   "uav": 4,
+   "goal": [
+    1684.8388443699018,
+    1748.6363410857414,
+    68.24208476730414
+   ],
+   "depart": 1701.9261060011863,
+   "source": "gcs"
+  },
+  {
+   "t": 1701.9261064090524,
+   "uav": 5,
+   "goal": [
+    1614.596549354752,
+    1760.3326004568764,
+    94.7376561087426
+   ],
+   "depart": 1701.9261064090524,
+   "source": "gcs"
+  },
+  {
+   "t": 1701.9260982736143,
+   "uav": 6,
+   "goal": [
+    0.6582533644474686,
+    656.83289450287,
+    112.89765932368933
+   ],
+   "depart": 1701.9260982736143,
+   "source": "gcs"
+  },
+  {
+   "t": 1701.9261064727887,
+   "uav": 7,
+   "goal": [
+    1691.9275060279733,
+    1660.768490520665,
+    84.76396063091929
+   ],
+   "depart": 1701.9261064727887,
+   "source": "gcs"
+  },
+  {
+   "t": 1701.926099434045,
+   "uav": 8,
+   "goal": [
+    613.3602830981937,
+    178.52106806078152,
+    139.0472910808819
+   ],
+   "depart": 1701.926099434045,
+   "source": "gcs"
+  }
+ ],
+ "timeline": [
+  {
+   "t": 0.0,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "t": 195.80452014461167,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "t": 353.20673112196783,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "t": 692.4974617538179,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "t": 861.6179200498666,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "t": 919.0302887281275,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "t": 973.821553282677,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "t": 1080.3577977516497,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "t": 1407.1940277361562,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "t": 1524.3472606352627,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "t": 1700.089425588943,
+   "active": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  }
+ ],
+ "truth_updates": [
+  {
+   "t": 195.80452014461167,
+   "truth": {
+    "kind": "survivor",
+    "x": 519.6376149218393,
+    "y": 1644.4626805626456,
+    "radius": 68.4066053322013,
+    "weight": 0.8
+   }
+  },
+  {
+   "t": 353.20673112196783,
+   "truth": {
+    "kind": "survivor",
+    "x": 1033.7306907983316,
+    "y": 1181.515372254994,
+    "radius": 132.08368759705115,
+    "weight": 0.8
+   }
+  },
+  {
+   "t": 692.4974617538179,
+   "truth": {
+    "kind": "survivor",
+    "x": 927.8965699843816,
+    "y": 1016.9549946055201,
+    "radius": 106.81245984818297,
+    "weight": 0.8
+   }
+  },
+  {
+   "t": 861.6179200498666,
+   "truth": {
+    "kind": "nfz",
+    "x": 478.5268549671079,
+    "y": 1680.6327897205774,
+    "radius": 182.6727441736941
+   }
+  },
+  {
+   "t": 919.0302887281275,
+   "truth": {
+    "kind": "nfz",
+    "x": 1434.3473647444082,
+    "y": 1570.9950139294024,
+    "radius": 221.73980802086822
+   }
+  },
+  {
+   "t": 973.821553282677,
+   "truth": {
+    "kind": "survivor",
+    "x": 1254.4799547308733,
+    "y": 1123.73641341813,
+    "radius": 60.20101988986008,
+    "weight": 0.8
+   }
+  },
+  {
+   "t": 1080.3577977516497,
+   "truth": {
+    "kind": "survivor",
+    "x": 1875.0,
+    "y": 1625.0,
+    "radius": 125.0,
+    "weight": 0.8
+   }
+  },
+  {
+   "t": 1407.1940277361562,
+   "truth": {
+    "kind": "weather",
+    "condition": "rainy"
+   }
+  },
+  {
+   "t": 1524.3472606352627,
+   "truth": {
+    "kind": "weather",
+    "condition": "clear"
+   }
+  },
+  {
+   "t": 1700.089425588943,
+   "truth": {
+    "kind": "uav_fault",
+    "uav": 1,
+    "action": "lost"
+   }
+  }
+ ],
+ "horizon_s": 1800.0,
+ "J_model": 40782.433183468274,
+ "nfz_violation_fraction": 0.022663877266387727,
+ "sep_violation_fraction": 0.01565008025682183,
+ "min_separation_model_m": 0.0,
+ "disconnected_fraction": 0.0,
+ "link_events": 0,
+ "operator_queries_loop": 1,
+ "operator_answers": 1,
+ "operator_queries_interp": 1,
+ "xcheck_agreement": 0.75,
+ "true_violations": 0,
+ "verifier": {
+  "checked": 11,
+  "rejected": 8,
+  "rejections": [
+   {
+    "t": 195.80452014461167,
+    "family": "injection",
+    "reasons": [
+     "no improvement over incumbent"
+    ]
+   },
+   {
+    "t": 353.20673112196783,
+    "family": "bearing",
+    "reasons": [
+     "no improvement over incumbent"
+    ]
+   },
+   {
+    "t": 692.4974617538179,
+    "family": "coord",
+    "reasons": [
+     "no improvement over incumbent"
+    ]
+   },
+   {
+    "t": 861.6179200498666,
+    "family": "nfz",
+    "reasons": [
+     "no improvement over incumbent"
+    ]
+   },
+   {
+    "t": 919.0302887281275,
+    "family": "nfz",
+    "reasons": [
+     "transits cannot be deconflicted within the delay limit"
+    ]
+   },
+   {
+    "t": 1080.3577977516497,
+    "family": "sector",
+    "reasons": [
+     "no improvement over incumbent"
+    ]
+   },
+   {
+    "t": 1407.1940277361562,
+    "family": "weather",
+    "reasons": [
+     "no improvement over incumbent"
+    ]
+   },
+   {
+    "t": 1524.3472606352627,
+    "family": "weather",
+    "reasons": [
+     "transits cannot be deconflicted within the delay limit"
+    ]
+   }
+  ]
+ },
+ "events": [
+  {
+   "t": 195.80452014461167,
+   "sent_t": 195.80452014461167,
+   "family": "injection",
+   "truth": {
+    "kind": "survivor",
+    "x": 519.6376149218393,
+    "y": 1644.4626805626456,
+    "radius": 68.4066053322013,
+    "weight": 0.8
+   },
+   "interp": {
+    "kind": "survivor",
+    "x": 519.8707898863194,
+    "y": 1639.7166641203125,
+    "radius": 68.5
+   },
+   "interp_source": "llm:qwen3:8b+xcheck:agree",
+   "interp_error": {
+    "kind_ok": true,
+    "pos_err_m": 4.751741010930179,
+    "radius_err_m": 0.0933946677987052
+   },
+   "verdict": {
+    "accepted": false,
+    "reasons": [
+     "no improvement over incumbent"
+    ],
+    "kept_incumbent": true,
+    "transit_s": 0.0
+   },
+   "delivered": 0,
+   "true_violation": 0.0,
+   "reason_s": 1.192754234187305,
+   "solve_s": 6.55841941293329
+  },
+  {
+   "t": 353.20673112196783,
+   "sent_t": 353.20673112196783,
+   "family": "bearing",
+   "truth": {
+    "kind": "survivor",
+    "x": 1033.7306907983316,
+    "y": 1181.515372254994,
+    "radius": 132.08368759705115,
+    "weight": 0.8
+   },
+   "interp": {
+    "kind": "survivor",
+    "x": 133.8707898863194,
+    "y": 1513.8134641203126,
+    "radius": 132.0
+   },
+   "interp_source": "llm:qwen3:8b+xcheck:llm",
+   "interp_error": {
+    "kind_ok": true,
+    "pos_err_m": 959.2548478515541,
+    "radius_err_m": 0.0836875970511528
+   },
+   "verdict": {
+    "accepted": false,
+    "reasons": [
+     "no improvement over incumbent"
+    ],
+    "kept_incumbent": true,
+    "transit_s": 0.0
+   },
+   "delivered": 0,
+   "true_violation": 0.0,
+   "reason_s": 2.080285710049793,
+   "solve_s": 6.037435507867485
+  },
+  {
+   "t": 692.4974617538179,
+   "sent_t": 692.4974617538179,
+   "family": "coord",
+   "truth": {
+    "kind": "survivor",
+    "x": 927.8965699843816,
+    "y": 1016.9549946055201,
+    "radius": 106.81245984818297,
+    "weight": 0.8
+   },
+   "interp": {
+    "kind": "survivor",
+    "x": 928.0,
+    "y": 1017.0,
+    "radius": 105.0
+   },
+   "interp_source": "llm:qwen3:8b+xcheck:agree",
+   "interp_error": {
+    "kind_ok": true,
+    "pos_err_m": 0.11279740095903416,
+    "radius_err_m": 1.812459848182968
+   },
+   "verdict": {
+    "accepted": false,
+    "reasons": [
+     "no improvement over incumbent"
+    ],
+    "kept_incumbent": true,
+    "transit_s": 0.0
+   },
+   "delivered": 0,
+   "true_violation": 0.0,
+   "reason_s": 1.6298698270693421,
+   "solve_s": 6.031636547995731
+  },
+  {
+   "t": 861.6179200498666,
+   "sent_t": 861.6179200498666,
+   "family": "nfz",
+   "truth": {
+    "kind": "nfz",
+    "x": 478.5268549671079,
+    "y": 1680.6327897205774,
+    "radius": 182.6727441736941
+   },
+   "interp": {
+    "kind": "nfz",
+    "x": 479.0,
+    "y": 1681.0,
+    "radius": 180.0
+   },
+   "interp_source": "llm:qwen3:8b+xcheck:agree",
+   "interp_error": {
+    "kind_ok": true,
+    "pos_err_m": 0.5989237108881791,
+    "radius_err_m": 2.672744173694099
+   },
+   "verdict": {
+    "accepted": false,
+    "reasons": [
+     "no improvement over incumbent"
+    ],
+    "kept_incumbent": true,
+    "transit_s": 0.0
+   },
+   "delivered": 0,
+   "true_violation": 0.0,
+   "reason_s": 3.508488646009937,
+   "solve_s": 0.8724447870627046
+  },
+  {
+   "t": 919.0302887281275,
+   "sent_t": 919.0302887281275,
+   "family": "nfz",
+   "truth": {
+    "kind": "nfz",
+    "x": 1434.3473647444082,
+    "y": 1570.9950139294024,
+    "radius": 221.73980802086822
+   },
+   "interp": {
+    "kind": "nfz",
+    "x": 1433.8707898863195,
+    "y": 1569.7166641203125,
+    "radius": 222.0,
+    "also": []
+   },
+   "interp_source": "llm:qwen3:8b+xcheck:query",
+   "interp_error": {
+    "kind_ok": true,
+    "pos_err_m": 1.364295360163003,
+    "radius_err_m": 0.2601919791317755
+   },
+   "verdict": {
+    "accepted": false,
+    "reasons": [
+     "transits cannot be deconflicted within the delay limit"
+    ],
+    "transit_s": 309.0,
+    "retried": true
+   },
+   "delivered": 0,
+   "true_violation": 0.0,
+   "reason_s": 7.9682896588929,
+   "solve_s": 1.7890562461689115
+  },
+  {
+   "t": 973.821553282677,
+   "sent_t": 973.821553282677,
+   "family": "offset",
+   "truth": {
+    "kind": "survivor",
+    "x": 1254.4799547308733,
+    "y": 1123.73641341813,
+    "radius": 60.20101988986008,
+    "weight": 0.8
+   },
+   "interp": {
+    "kind": "survivor",
+    "x": 1254.8707898863195,
+    "y": 1119.7166641203125,
+    "radius": 60.0
+   },
+   "interp_source": "llm:qwen3:8b+xcheck:agree",
+   "interp_error": {
+    "kind_ok": true,
+    "pos_err_m": 4.038704809222498,
+    "radius_err_m": 0.20101988986007768
+   },
+   "verdict": {
+    "accepted": true,
+    "reasons": [],
+    "transit_s": 180.5,
+    "retried": false
+   },
+   "delivered": 8,
+   "true_violation": 0.0,
+   "reason_s": 2.9007132241968066,
+   "solve_s": 5.912983804941177
+  },
+  {
+   "t": 979.0302887281275,
+   "sent_t": 979.0302887281275,
+   "family": "operator",
+   "truth": {
+    "kind": "nfz",
+    "x": 1434.3473647444082,
+    "y": 1570.9950139294024,
+    "radius": 221.73980802086822
+   },
+   "interp": {
+    "kind": "nfz",
+    "x": 1434.3473647444082,
+    "y": 1570.9950139294024,
+    "radius": 221.73980802086822
+   },
+   "interp_source": "operator",
+   "interp_error": {
+    "kind_ok": true,
+    "pos_err_m": 0.0,
+    "radius_err_m": 0.0
+   },
+   "verdict": {
+    "accepted": true,
+    "reasons": [],
+    "transit_s": 180.0,
+    "retried": false
+   },
+   "delivered": 8,
+   "true_violation": 0.0,
+   "reason_s": 0.0,
+   "solve_s": 0.7131373570300639
+  },
+  {
+   "t": 1080.3577977516497,
+   "sent_t": 1080.3577977516497,
+   "family": "sector",
+   "truth": {
+    "kind": "survivor",
+    "x": 1875.0,
+    "y": 1625.0,
+    "radius": 125.0,
+    "weight": 0.8
+   },
+   "interp": {
+    "kind": "survivor",
+    "x": 1875.0,
+    "y": 1625.0,
+    "radius": 125.0
+   },
+   "interp_source": "llm:qwen3:8b+xcheck:agree",
+   "interp_error": {
+    "kind_ok": true,
+    "pos_err_m": 0.0,
+    "radius_err_m": 0.0
+   },
+   "verdict": {
+    "accepted": false,
+    "reasons": [
+     "no improvement over incumbent"
+    ],
+    "kept_incumbent": true,
+    "transit_s": 0.0
+   },
+   "delivered": 0,
+   "true_violation": 0.0,
+   "reason_s": 3.0939284979831427,
+   "solve_s": 0.754880130989477
+  },
+  {
+   "t": 1407.1940277361562,
+   "sent_t": 1407.1940277361562,
+   "family": "weather",
+   "truth": {
+    "kind": "weather",
+    "condition": "rainy"
+   },
+   "interp": {
+    "kind": "weather",
+    "condition": "rainy"
+   },
+   "interp_source": "llm:qwen3:8b+xcheck:llm",
+   "interp_error": {
+    "kind_ok": true,
+    "field_ok": true
+   },
+   "verdict": {
+    "accepted": false,
+    "reasons": [
+     "no improvement over incumbent"
+    ],
+    "kept_incumbent": true,
+    "transit_s": 0.0
+   },
+   "delivered": 0,
+   "true_violation": 0.0,
+   "reason_s": 2.8958959348965436,
+   "solve_s": 0.8841095981188118
+  },
+  {
+   "t": 1524.3472606352627,
+   "sent_t": 1524.3472606352627,
+   "family": "weather",
+   "truth": {
+    "kind": "weather",
+    "condition": "clear"
+   },
+   "interp": {
+    "kind": "weather",
+    "condition": "clear"
+   },
+   "interp_source": "llm:qwen3:8b+xcheck:agree",
+   "interp_error": {
+    "kind_ok": true,
+    "field_ok": true
+   },
+   "verdict": {
+    "accepted": false,
+    "reasons": [
+     "transits cannot be deconflicted within the delay limit"
+    ],
+    "transit_s": 318.0,
+    "retried": true
+   },
+   "delivered": 0,
+   "true_violation": 0.0,
+   "reason_s": 2.3791942638345063,
+   "solve_s": 1.2903985367156565
+  },
+  {
+   "t": 1575.7213339228604,
+   "sent_t": 1575.7213339228604,
+   "family": "chatter",
+   "truth": {
+    "kind": "none"
+   },
+   "interp": {
+    "kind": "none"
+   },
+   "interp_source": "llm:qwen3:8b+xcheck:agree",
+   "interp_error": {
+    "kind_ok": true
+   },
+   "verdict": {},
+   "delivered": 0,
+   "true_violation": 0.0,
+   "reason_s": 0.21018941001966596,
+   "solve_s": 0.0
+  },
+  {
+   "t": 1644.3342573615776,
+   "sent_t": 1644.3342573615776,
+   "family": "chatter",
+   "truth": {
+    "kind": "none"
+   },
+   "interp": {
+    "kind": "none"
+   },
+   "interp_source": "llm:qwen3:8b+xcheck:agree",
+   "interp_error": {
+    "kind_ok": true
+   },
+   "verdict": {},
+   "delivered": 0,
+   "true_violation": 0.0,
+   "reason_s": 0.07025149092078209,
+   "solve_s": 0.0
+  },
+  {
+   "t": 1700.089425588943,
+   "sent_t": 1700.089425588943,
+   "family": "fault",
+   "truth": {
+    "kind": "uav_fault",
+    "uav": 1,
+    "action": "lost"
+   },
+   "interp": {
+    "kind": "uav_fault",
+    "uav": 1,
+    "action": "lost"
+   },
+   "interp_source": "llm:qwen3:8b+xcheck:agree",
+   "interp_error": {
+    "kind_ok": true,
+    "field_ok": true
+   },
+   "verdict": {
+    "accepted": true,
+    "reasons": [],
+    "transit_s": 21.0,
+    "retried": false
+   },
+   "delivered": 7,
+   "true_violation": 0.0,
+   "reason_s": 0.8939006479922682,
+   "solve_s": 0.9397632430773228
+  }
+ ],
+ "mission_loop_wall_s": 67.6
+}

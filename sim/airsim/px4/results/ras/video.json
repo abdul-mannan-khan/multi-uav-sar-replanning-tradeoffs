@@ -1,0 +1,10 @@
+{
+ "flight": "ras_landscape_m0 re-flown at ClockSpeed 1 (same replay)",
+ "chase_uav": 7,
+ "t_start_s": 780.0,
+ "t_end_s": 1420.0,
+ "frames": 641,
+ "fps": 10,
+ "duration_s": 64.1,
+ "mission_s_covered": 640.0
+}

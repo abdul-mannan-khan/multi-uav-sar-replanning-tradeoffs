@@ -1,0 +1,811 @@
+{"_meta": true, "experiment": "r13_tune_de", "git_commit": "c301d538f614142533514348641ef7d97e9c6a9c", "started": "20260929_073355", "host": "42e1cd7ceae5", "cpu_count": 128, "python": "3.11.10", "config": {"grid": [{"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, {"pop": 20, "F": 0.5, "CR": 0.3}, {"pop": 20, "F": 0.5, "CR": 0.7}, {"pop": 20, "F": 0.5, "CR": 0.9}, {"pop": 20, "F": 0.8, "CR": 0.3}, {"pop": 20, "F": 0.8, "CR": 0.7}, {"pop": 20, "F": 0.8, "CR": 0.9}], "seeds": 3}}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 77.59936342399473, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 77.64182040483578, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 76.41524766393908, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 75.47567759266809, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 78.31009023951441, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 79.47375661416322, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 75.53943066812748, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 72.84475441516423, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 74.77084678398592, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 78.32458441270968, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 79.21432730920674, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 78.84361702946359, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 71.79158940820203, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 70.56914200365065, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 71.70040036124705, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 65.6318840721631, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 55.46266183620915, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 65.81902088859943, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 74.55087478444344, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 76.46367540910526, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 75.83627112734658, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 79.27376744926761, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 78.64499093078717, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 79.41347192130164, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 79.10545249325381, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 74.92132655083529, "feasible": true}
+{"scenario": 0, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 74.68874787814121, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 29.878672848200246, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 29.808658625223252, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 29.551890455671934, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 30.055434737968312, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 29.740902801996608, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 30.342175929917076, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 29.507603328232186, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 29.29738210618803, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 26.581007231262006, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 30.105406605678315, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 29.422646870435216, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 29.642199915594528, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 26.08671486569227, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 27.87483331603548, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 29.522950678608385, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 23.742772360363833, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 24.642067407662516, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 28.100777138545237, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 29.025463280508937, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 29.40259159231017, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 29.6518152633726, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 29.772121330599767, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 29.927904722883248, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 30.072023791117836, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 29.843416558381925, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 26.18998935472617, "feasible": true}
+{"scenario": 2, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 29.66678802996184, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 119.26896489395565, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 117.64858075527025, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 118.75577198901405, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 118.0077227207624, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 118.96854568201536, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 118.80808817508012, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 98.42443418510555, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 100.60605637094945, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 119.17815541526319, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 118.17247353978827, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 120.30867522216113, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 119.23577242581118, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 119.60443872768231, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 100.22658412467136, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 119.6594894172647, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 108.26556858245159, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 98.27067563600858, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 95.52888096157363, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 117.8034731882212, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 116.25084582858399, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 116.89306288748061, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 119.29989505780357, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 119.79838733998368, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 118.99316902328258, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 118.15651915390583, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 118.16925744984792, "feasible": true}
+{"scenario": 1, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 119.71216532637868, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 43.685884459784084, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 43.71498239055338, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 43.5497459381992, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 44.39498920643207, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 44.3000970378781, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 43.95804907185598, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 43.54483032555639, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 44.0412195273345, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 43.730983981930606, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 44.443640290001376, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 44.05261776068157, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 44.076013779704205, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 38.4608524495219, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 43.512812501942804, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 43.39066402018338, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 43.61610962424786, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 41.07638572900085, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 40.04550440823633, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 43.77999522778149, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 42.864709333555666, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 42.99733736492942, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 44.618667482321015, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 43.96035926241751, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 43.97400475600637, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 43.68103742801055, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 44.34279052066797, "feasible": true}
+{"scenario": 7, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 42.92640163707833, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 74.7337374434828, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 74.92209264796482, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 75.4265637032156, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 76.55854770120862, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 76.66090020187616, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 76.44345058704147, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 75.18714996664816, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 71.95974684021311, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 75.07527135020712, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 76.90083197012419, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 75.77710499303079, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 76.31351980440763, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 68.50505673570402, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 73.33463408146557, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 69.91820383443645, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 66.18208294784947, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 73.71444152117611, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 65.2263375366356, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 74.99171219931898, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 76.31256492187143, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 73.81102847246265, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 77.42795213240292, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 76.44547954778346, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 76.68255280432699, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 74.5202899211597, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 75.07664656040289, "feasible": true}
+{"scenario": 8, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 75.88810002494681, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 43.46397328747082, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 43.92228242285061, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 44.17637419228441, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 44.21293570755689, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 43.90126150552159, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 43.871114397592905, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 44.44183758375758, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 43.183179908306634, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 43.87984316443343, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 44.007319254618245, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 43.755105378712926, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 44.329301585865494, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 44.163041092996096, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 43.49045788008126, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 43.381811198627716, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 42.47178306098167, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 40.2146617922843, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 39.349963612796344, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 43.17441274878519, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 43.97353568783705, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 43.600857089815825, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 44.27822165515973, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 44.042211453216574, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 44.48034010048174, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 44.687237260558355, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 44.077449325765095, "feasible": true}
+{"scenario": 5, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 44.12693196288933, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 44.34152404824873, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 43.94711146400583, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 44.30471035268344, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 45.07997296044108, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 44.39815273185056, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 44.44296213275623, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 43.83399730730585, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 43.02104392889697, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 43.153576785699165, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 43.28104580179662, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 44.2208429732215, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 44.55894193838995, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 42.45487655157211, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 44.65386039481035, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 37.53911280633142, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 38.9067541998304, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 39.261381415654796, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 32.40219753968144, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 44.17170118066623, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 44.074456910999984, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 43.90823445275838, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 45.07992850132005, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 44.32028493034598, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 44.56517647968484, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 44.6279633903004, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 40.81233353072639, "feasible": true}
+{"scenario": 4, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 45.249526903735486, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 135.48635777128956, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 135.00035615803938, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 132.95213983595838, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 136.20327928248366, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 136.8248617603943, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 136.12512592324703, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 134.5058011025934, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 123.06198626337212, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 133.31096646448924, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 133.85399734124366, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 135.7058451057079, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 136.97971426220641, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 129.33238998074177, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 134.28063277019095, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 119.50502235421925, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 132.06218466150938, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 127.45586936185506, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 124.57042139052444, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 132.5633624154215, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 131.92999684381547, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 133.7526076400302, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 136.31193443505748, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 136.67639169652725, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 135.13346390097507, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 135.18919955232127, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 134.84224780695956, "feasible": true}
+{"scenario": 3, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 136.5907358032823, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 29.866278527325953, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 29.748840647196495, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 29.45925340528513, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 29.944150337546642, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 30.133560828445685, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 30.632905880366945, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 30.302542717095886, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 28.859913296388406, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 29.668828640252556, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 30.358955831586034, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 30.24132894360193, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 30.0678386320352, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 25.93270666096746, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 28.553570683092854, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 29.275040742225293, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 27.746612305771478, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 30.037220639777477, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 25.729345273867214, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 29.638494922695543, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 29.492803109046626, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 28.977402914469227, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 30.275368994359923, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 30.180451746128526, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 29.92915983089504, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 30.139964535903612, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 30.465202426301744, "feasible": true}
+{"scenario": 6, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 30.661012982996365, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 102.92213917021883, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 101.86178110235471, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 99.79600555189566, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 102.39929818388367, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 101.08922313347594, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 102.41061957082181, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 100.62530947183441, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 101.42326500673215, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 98.05959885465333, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 103.36500643689388, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 102.2219104774045, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 102.14086625992695, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 83.33180758865997, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 99.94519330509863, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 94.99723061892271, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 82.71790759105237, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 78.86325388929784, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 94.5142917008508, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 101.65662838611998, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 100.26426202665948, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 99.34221228095393, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 100.4600141903086, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 103.60310370567262, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 102.58336050807085, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 100.58614502300796, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 96.68249137161976, "feasible": true}
+{"scenario": 9, "n_uavs": 5, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 101.38241252099392, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 16.14342920393601, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 16.42329288603362, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 17.489388176987205, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 20.452544137380166, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 23.791990721917024, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 17.518783526136872, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 20.420350747489202, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 22.6799029816569, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 18.326161248618412, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 22.132317821003983, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 23.160245696902326, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 22.924561008472473, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 21.28560842065984, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 21.384061644496118, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 20.21565589568404, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 12.914777814690543, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 16.23305305895797, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 16.77294442626889, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 15.793335505567411, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 16.44417241846818, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 17.216794012369483, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 18.34803745552492, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 16.486547448062243, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 21.342103187421575, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 22.514582366814302, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 20.675523277226056, "feasible": true}
+{"scenario": 2, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 23.327469676479758, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 59.530175460378665, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 62.24180334401672, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 61.81468324559121, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 56.52983737475354, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 60.44372290902085, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 62.26358788425955, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 60.04696625316437, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 59.692134814034524, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 50.20891450544459, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 61.80093334512006, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 67.40035940360661, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 63.52331594604323, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 58.133623250657145, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 61.112049034997554, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 56.614932099277816, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 48.54422492431336, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 39.41908347861571, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 44.471848556865986, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 55.82113553689294, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 55.91189770806076, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 56.267958490119625, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 53.68142651563541, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 59.73116679603477, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 55.84813578544382, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 51.176801818392704, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 59.15468119272643, "feasible": true}
+{"scenario": 0, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 60.47545061549272, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 35.47889067953421, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 36.02906862150989, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 36.00997113886852, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 39.83578738808589, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 38.88085707827568, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 38.54251505136051, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 41.32950849047718, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 39.556624199228594, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 36.82319050533491, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 39.547832549613254, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 39.541315682779654, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 39.14630085613577, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 36.14584048118724, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 38.20543694715451, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 42.48931657911868, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 37.13198837999699, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 32.77208999900144, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 31.14706176083825, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 35.28399069267476, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 35.70190770279368, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 36.05543817386703, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 38.31763316067007, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 34.984118471294934, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 36.17338277743788, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 38.38690958175895, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 37.584374020082585, "feasible": true}
+{"scenario": 7, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 39.3892492667804, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 83.82751758114516, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 83.86379816591798, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 88.59851996988228, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 90.88485874819034, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 88.2380333296957, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 91.34535736212645, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 80.68442370062995, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 82.46335582425174, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 90.73796285018271, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 94.7646731425502, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 88.36730786012092, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 89.69682326110733, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 71.9064709367792, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 76.93827289167523, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 84.3417396736935, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 65.07049009724416, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 66.67352229454708, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 47.84885287992264, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 78.74905561491954, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 81.05038174597308, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 81.2108224956192, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 82.87601192786398, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 85.51217348045913, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 91.2537116272899, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 89.58533164120014, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 88.19002304307912, "feasible": true}
+{"scenario": 9, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 83.37848140272712, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 21.626817532421676, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 23.508250586615468, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 23.55126545224789, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 26.565476367622047, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 24.91888833145884, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 25.488409474332244, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 19.874089156245685, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 23.78795135792752, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 21.84664226518288, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 26.541308844874425, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 25.392192864479416, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 24.474120442329586, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 24.853910661061327, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 18.190840478154843, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 23.246274686703057, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 16.139341179973663, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 17.62342451755624, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 19.345293685948885, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 19.759351275257156, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 22.154346971857095, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 20.242159015088877, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 21.45020512653792, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 22.463259363132757, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 24.437371567821835, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 23.64430813896961, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 24.42787261971418, "feasible": true}
+{"scenario": 6, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 24.294527404206264, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 93.40017872932694, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 90.38723299289788, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 93.18015264383408, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 103.73528880217926, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 102.58185573666275, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 101.92918238579769, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 86.15421121052414, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 77.58603008195189, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 84.89069103138917, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 97.74693206171983, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 103.02364699919248, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 101.47896189068206, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 92.38024035059334, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 75.71766014872578, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 90.62733645446836, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 66.27776018984864, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 53.75086808705589, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 66.31836182688204, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 80.33387002957078, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 88.59562856273146, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 86.28488612441019, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 92.78735853754254, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 97.8142218081055, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 90.26342707499361, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 99.21420946396613, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 94.68029946232912, "feasible": true}
+{"scenario": 1, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 84.08950230655108, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 64.1565721026552, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 64.20583646269765, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 61.61923228957166, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 69.44684653818469, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 69.14902786231204, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 73.04640663237251, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 59.0087585215977, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 60.46682672091306, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 67.30727072831203, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 65.13904239285552, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 66.86920689348793, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 64.45904545294516, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 56.8673954444112, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 61.938779856342634, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 61.76747236485038, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 51.72854716305213, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 48.04133331961453, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 45.84740797332582, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 60.461661566590536, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 61.88674478353858, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 59.59338153316048, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 62.16914330557564, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 64.55609392570467, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 65.5704939808144, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 66.43192952165896, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 64.51226727810082, "feasible": true}
+{"scenario": 8, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 64.24628267302306, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 36.990367405619, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 35.89021380828352, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 36.32544704789032, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 39.21666698778082, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 39.292396020532216, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 40.351365429106934, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 35.93455420623849, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 37.242020582949124, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 36.01816037266756, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 39.17639307361373, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 37.67004716482165, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 39.550577401551124, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 37.355151437559414, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 35.136527014844816, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 33.93770011434654, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 27.462776613133197, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 24.04600464400981, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 24.184875931473588, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 34.50703958036326, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 36.07875874590624, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 35.76764391197649, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 36.843323317648235, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 38.65480537722577, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 36.39230471846426, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 35.15509031091802, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 38.402240395446725, "feasible": true}
+{"scenario": 4, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 35.730351182019646, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 37.51785622099174, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 36.48505111968405, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 37.73531346308975, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 41.97356929309864, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 42.24773997948603, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 39.196016587021404, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 39.5609358877755, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 38.77756958830871, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 38.800561931004204, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 39.248524342201925, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 38.81668090331197, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 39.02286845971299, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 40.447801960416925, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 41.65053028082883, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 39.24208161546282, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 35.35607781249985, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 32.74631589585274, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 32.25563127321904, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 36.98838194313446, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 35.61368827274139, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 36.02883949043027, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 40.32791819366272, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 37.4405766620517, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 39.292446461512526, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 40.3886803169026, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 40.915761393242214, "feasible": true}
+{"scenario": 5, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 40.801884386965504, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 111.3222248453259, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 116.64694509881782, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 114.74072430436809, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 118.82815344436659, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 121.28527274616772, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 120.25449921933122, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 103.96639976194612, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 108.52241832700253, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 109.32461962987682, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 122.09399216207385, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 119.80002722814037, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 123.21807913404785, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 121.19105976262367, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 117.07527374381613, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 112.13172472776438, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 100.97831903477658, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 86.61929761056135, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 96.90550182017392, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 108.22276285853548, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 111.97169494959027, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 111.56769007996886, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 116.56954227991619, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 115.43371459327228, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 113.31224520606622, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 117.01211436136455, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 119.90959376829099, "feasible": true}
+{"scenario": 3, "n_uavs": 20, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 120.0353160074857, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 61.632235340525156, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 63.755139500286205, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 63.67285729650055, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 61.794889238606316, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 56.76945352145894, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 58.13683115926853, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 72.45605670386587, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 81.40335340155458, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 67.7081205974032, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 73.75598702013006, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 79.16410891311342, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 79.54295780961543, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 96.92122450228247, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 75.72483396973031, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 80.31112091425234, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 77.85960059894882, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 66.04706466225, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 83.90787924534906, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 65.50195383427378, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 64.81469506096714, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 60.24794703545406, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 52.99018094373498, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 53.90607298263606, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 51.89609111357057, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 66.79821020480344, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 59.64930026254638, "feasible": true}
+{"scenario": 7, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 53.26309376857776, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 17.889339213615138, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 19.58284099531548, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 16.473761910922303, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 15.692388956348374, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 14.873986933374942, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 15.796940298715159, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 26.54872089547862, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 29.662803439939836, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 23.321490280815922, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 19.084605618229403, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 21.69048186648998, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 21.594885906704615, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 17.02563168290617, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 31.509574846495568, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 30.251102855603836, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 23.432878698354134, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 24.05103450016562, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 21.103999102491894, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 18.997197486323532, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 17.523576248887657, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 17.243581237218514, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 12.813795240947549, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 16.987352636246584, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 15.839680700159878, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 12.40539798600864, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 25.505965603322867, "feasible": true}
+{"scenario": 2, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 18.340621573337128, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 94.36484578091559, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 105.5344692882332, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 102.92881698400032, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 87.05375664561569, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 96.00867999365515, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 84.41576248245022, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 127.79226613759768, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 101.68105174095797, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 114.71408222943558, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 104.58177580594617, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 112.23311297581003, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 95.56325885043606, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 122.68714231534197, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 115.16779589029278, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 106.67080902817798, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 98.92480721563061, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 98.64064442064755, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 88.72628917391364, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 95.79936335674664, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 97.79714840239757, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 93.29726087892085, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 95.8566177493568, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 77.37971379880068, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 87.27071933992144, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 81.64010863166072, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 103.09737712880873, "feasible": true}
+{"scenario": 0, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 111.28156140813142, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 144.68356596625205, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 148.3647702974744, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 143.27052693287223, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 117.88370262345299, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 119.95427071179422, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 108.41480176968928, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 147.58358431237926, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 146.36541398235443, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 161.83550164455963, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 177.0458378199599, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 167.44641348322844, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 166.14454433072774, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 167.9872945865017, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 168.18854377414695, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 173.81857821958096, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 165.44780911964634, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 131.22449676297845, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 158.30159259986206, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 132.24349310313082, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 140.98013519407377, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 138.3381905706051, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 125.37780262810952, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 125.52127843245538, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 122.81897754950221, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 129.6405613379537, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 123.1705443222772, "feasible": true}
+{"scenario": 9, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 168.90448195498263, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 23.522811065567087, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 24.181387675082565, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 21.787918283505682, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 22.036721799447772, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 18.038920376006608, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 23.285292901237902, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 32.73367185536664, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 32.15893901231415, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 30.52442365419538, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 36.68018424677458, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 33.861331320166684, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 38.06479966683367, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 37.42079421218381, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 34.65907708290962, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 25.702957687193077, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 21.117200548660275, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 26.17234844904292, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 31.87289665360436, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 20.173739737629816, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 23.481038620269675, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 23.10120358230859, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 18.781080952259625, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 19.145772835506598, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 18.85860637726927, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 16.21352463128325, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 29.961135667415366, "feasible": true}
+{"scenario": 6, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 31.892598579478015, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 126.27880896521984, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 131.74611248730744, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 129.79163370994524, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 132.35615863753344, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 124.55539553246447, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 138.3450764113253, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 144.73765165165895, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 142.68743241545, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 137.5694903892894, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 152.30091945115612, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 153.31415914652194, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 150.19375781774988, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 153.68725583140832, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 144.94733569429133, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 162.37536525783952, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 127.48518246170202, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 134.10707420412456, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 145.47646589391184, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 123.88459196655592, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 127.09360387304888, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 122.34481308678271, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 113.5700782582278, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 114.40238048569273, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 120.89289608499891, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 140.4877473665436, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 139.83131687398858, "feasible": true}
+{"scenario": 8, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 138.17412912586, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 67.80577971306425, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 68.8395850250532, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 71.5094747598288, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 69.54776098108854, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 58.31653115053623, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 64.7924075401817, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 73.26107552291606, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 73.29236299709265, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 70.94657440275832, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 84.23889362602745, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 76.62034518718622, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 83.09584646339829, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 76.2221718559529, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 83.48481330934234, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 78.31781490698091, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 65.71443549074817, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 62.76368384142225, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 60.88655042122919, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 70.48256738046659, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 68.34851867102172, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 68.59579925361614, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 60.562079298979434, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 60.79493517119248, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 61.933896455638035, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 65.95539428667341, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 73.01443336449987, "feasible": true}
+{"scenario": 4, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 62.477756487782656, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 139.5232824555901, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 132.49112705171376, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 136.9857925411884, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 142.38774095941963, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 121.77490146639144, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 156.00951376917368, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 158.67881313861668, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 157.12491295094728, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 175.33719881591927, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 178.83971078573896, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 163.50977470471386, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 169.44496640125266, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 168.54877625967052, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 185.7262854501999, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 157.61205165469204, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 157.31220328351208, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 141.60356064622667, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 126.11117558951642, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 120.4923623838432, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 124.64125653203408, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 127.38105383009191, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 126.60383174934302, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 130.8598337892312, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 126.44427423914226, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 154.83681138034558, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 162.94881914073028, "feasible": true}
+{"scenario": 1, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 160.89754156915197, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 89.9056065189701, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 88.22933398358266, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 88.24240034074664, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 91.3308436926401, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 91.85119686929528, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 95.08096129046801, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 97.69988751941911, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 98.13141092027757, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 101.0155633308286, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 98.00917469494343, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 95.36242501010464, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 95.23430187007963, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 101.18912176994621, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 101.61894001120933, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 104.69265137011304, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 90.30880947010756, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 91.47186947654929, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 97.5577692390993, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 81.58102303149165, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 81.77689827475245, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 86.86361812674802, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 95.4101286778647, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 91.30222494570586, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 89.84054968515949, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 98.30481355226304, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 99.41432059188371, "feasible": true}
+{"scenario": 5, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 99.87430298750729, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 0, "score": 292.80185800315746, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 1, "score": 294.37362062811485, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 0, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.3}, "seed": 2, "score": 293.90245150529483, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 0, "score": 303.2993306390139, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 1, "score": 303.65535613590015, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 1, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.7}, "seed": 2, "score": 311.50392907574235, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 0, "score": 325.24675950799974, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 1, "score": 303.3040413225533, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 2, "cfg": {"pop": 20, "F": [0.5, 1.0], "CR": 0.9}, "seed": 2, "score": 294.79529785048487, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 0, "score": 319.35470747219955, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 1, "score": 313.9572738121446, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 3, "cfg": {"pop": 20, "F": 0.5, "CR": 0.3}, "seed": 2, "score": 317.1313164798435, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 0, "score": 325.7887046140954, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 1, "score": 300.52268000360993, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 4, "cfg": {"pop": 20, "F": 0.5, "CR": 0.7}, "seed": 2, "score": 312.50852878375173, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 0, "score": 274.86408660502724, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 1, "score": 278.0970349130709, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 5, "cfg": {"pop": 20, "F": 0.5, "CR": 0.9}, "seed": 2, "score": 281.25827810333215, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 0, "score": 283.5681144007583, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 1, "score": 281.2681373467099, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 6, "cfg": {"pop": 20, "F": 0.8, "CR": 0.3}, "seed": 2, "score": 304.720034574503, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 0, "score": 299.9635509755508, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 1, "score": 300.59504773528914, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 7, "cfg": {"pop": 20, "F": 0.8, "CR": 0.7}, "seed": 2, "score": 311.13784473972737, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 0, "score": 328.73029440626584, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 1, "score": 337.78795247229806, "feasible": true}
+{"scenario": 3, "n_uavs": 100, "cfg_id": 8, "cfg": {"pop": 20, "F": 0.8, "CR": 0.9}, "seed": 2, "score": 311.0616988690984, "feasible": true}

@@ -1,0 +1,10 @@
+start 06:11:00
+r19_replan_s5000_resume exit 0 07:32:03
+split: N=5,20 of stage 3 started on 44 workers 07:34:26; first file results/ras/r19_replan_s1000_20261202_061101.jsonl
+r19_mission_s5000 exit 0 07:36:44
+r19_mission_s1000 exit 0 07:38:55
+r19_replan_s1000 exit 143 08:09:01
+DONE 08:09:01
+split: all 630 N=100 tasks in first file, first process stopped 08:09:06
+split: N=5,20 exit 0 08:10:19
+ALLDONE 08:10:19

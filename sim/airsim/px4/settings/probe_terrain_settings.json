@@ -1,0 +1,44 @@
+{
+ "SettingsVersion": 1.2,
+ "SimMode": "Multirotor",
+ "ViewMode": "NoDisplay",
+ "ApiServerPort": 41451,
+ "Vehicles": {
+  "Probe": {
+   "VehicleType": "SimpleFlight",
+   "X": 0,
+   "Y": 0,
+   "Z": -1,
+   "Sensors": {
+    "Imu": {
+     "SensorType": 2,
+     "Enabled": true
+    },
+    "Gps": {
+     "SensorType": 3,
+     "Enabled": true
+    },
+    "Magnetometer": {
+     "SensorType": 4,
+     "Enabled": true
+    },
+    "Barometer": {
+     "SensorType": 1,
+     "Enabled": true
+    },
+    "Terrain": {
+     "SensorType": 5,
+     "Enabled": true,
+     "MinDistance": 0.2,
+     "MaxDistance": 2000.0,
+     "X": 0,
+     "Y": 0,
+     "Z": 0,
+     "Yaw": 0,
+     "Pitch": -90,
+     "Roll": 0
+    }
+   }
+  }
+ }
+}

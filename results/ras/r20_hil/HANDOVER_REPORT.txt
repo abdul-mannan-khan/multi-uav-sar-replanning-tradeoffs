@@ -1,0 +1,4 @@
+Access-50972 R20 X500 HIL hand-over 2026-12-05_18:02:38
+final check rc 0: HANDOVER {"state": {"armed": false, "main_mode": 4, "sub_mode": 3, "status": 0}, "ok": true, "cmd": "final"}
+last read-back (params/params_after_1.params.diff): differing 0:  missing 0:  
+geofence at hand-over: GF_MAX_HOR_DIST 100, GF_MAX_VER_DIST 60, GF_ACTION 3 (RTL)

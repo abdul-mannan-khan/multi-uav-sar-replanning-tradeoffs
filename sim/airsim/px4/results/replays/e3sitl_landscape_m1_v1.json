@@ -1,0 +1,395 @@
+{
+ "kind": "e3-sitl",
+ "agent": "oracle",
+ "link": "nominal",
+ "lost_link": "repair",
+ "policy": "RulePolicy(ws_algo='cmaes', cf_algo='ga'), initial_algo='ga'",
+ "missions_file": "e3_missions_20260927_015043.jsonl",
+ "scenario": {
+  "idx": 1,
+  "n_uavs": 8,
+  "area_m": 2000.0,
+  "base_seed": 5000,
+  "min_separation_m": 20.0,
+  "terrain_env": "landscape"
+ },
+ "elevation_range_m": [
+  -112.0330810546875,
+  163.81512451171875
+ ],
+ "dispatches": [
+  {
+   "t": 0.0,
+   "uav": 1,
+   "goal": [
+    1831.96460337228,
+    965.5126085028224,
+    129.31751692438763
+   ],
+   "depart": 0.0,
+   "source": "initial"
+  },
+  {
+   "t": 0.0,
+   "uav": 2,
+   "goal": [
+    1893.5138661091592,
+    1091.0638972148304,
+    133.31698628737908
+   ],
+   "depart": 0.0,
+   "source": "initial"
+  },
+  {
+   "t": 0.0,
+   "uav": 3,
+   "goal": [
+    1787.4071177917663,
+    1183.6510960775518,
+    122.5398854001966
+   ],
+   "depart": 0.0,
+   "source": "initial"
+  },
+  {
+   "t": 0.0,
+   "uav": 4,
+   "goal": [
+    1623.0568826276012,
+    1105.6910354168967,
+    129.3979904627297
+   ],
+   "depart": 0.0,
+   "source": "initial"
+  },
+  {
+   "t": 0.0,
+   "uav": 5,
+   "goal": [
+    367.0084064173125,
+    1736.0894930758545,
+    99.91596959345189
+   ],
+   "depart": 0.0,
+   "source": "initial"
+  },
+  {
+   "t": 0.0,
+   "uav": 6,
+   "goal": [
+    1789.7388300068958,
+    1034.52924978396,
+    83.09406345324584
+   ],
+   "depart": 0.0,
+   "source": "initial"
+  },
+  {
+   "t": 0.0,
+   "uav": 7,
+   "goal": [
+    276.3040127374524,
+    1508.262574767768,
+    81.69874985620322
+   ],
+   "depart": 0.0,
+   "source": "initial"
+  },
+  {
+   "t": 0.0,
+   "uav": 8,
+   "goal": [
+    1689.8348068297678,
+    989.0908587413659,
+    103.42737194820938
+   ],
+   "depart": 0.0,
+   "source": "initial"
+  }
+ ],
+ "timeline": [
+  {
+   "t": 0.0,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "t": 106.29931024835486,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "t": 302.1881493689847,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "t": 747.4545491001909,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "t": 771.1884342739271,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "t": 919.8603294964313,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  {
+   "t": 964.0807662083874,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ]
+  },
+  {
+   "t": 983.3173952907399,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ]
+  },
+  {
+   "t": 1325.9020225736751,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ]
+  },
+  {
+   "t": 1656.7790098275714,
+   "active": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+   ]
+  }
+ ],
+ "truth_updates": [
+  {
+   "t": 106.29931024835486,
+   "truth": {
+    "kind": "survivor",
+    "x": 1212.8372800188624,
+    "y": 1532.4428548485841,
+    "radius": 78.31694759250132,
+    "weight": 0.8
+   }
+  },
+  {
+   "t": 302.1881493689847,
+   "truth": {
+    "kind": "survivor",
+    "x": 807.6043371743809,
+    "y": 309.29674889971926,
+    "radius": 98.41500451749624,
+    "weight": 0.8
+   }
+  },
+  {
+   "t": 747.4545491001909,
+   "truth": {
+    "kind": "survivor",
+    "x": 678.4651899907434,
+    "y": 1604.072781561835,
+    "radius": 118.89739247482785,
+    "weight": 0.8
+   }
+  },
+  {
+   "t": 771.1884342739271,
+   "truth": {
+    "kind": "survivor",
+    "x": 1875.0,
+    "y": 875.0,
+    "radius": 125.0,
+    "weight": 0.8
+   }
+  },
+  {
+   "t": 919.8603294964313,
+   "truth": {
+    "kind": "nfz",
+    "x": 1623.2346576010684,
+    "y": 1744.385173505706,
+    "radius": 206.5349008185132
+   }
+  },
+  {
+   "t": 964.0807662083874,
+   "truth": {
+    "kind": "uav_fault",
+    "uav": 7,
+    "action": "rtl"
+   }
+  },
+  {
+   "t": 983.3173952907399,
+   "truth": {
+    "kind": "weather",
+    "condition": "foggy"
+   }
+  },
+  {
+   "t": 1325.9020225736751,
+   "truth": {
+    "kind": "weather",
+    "condition": "rainy"
+   }
+  },
+  {
+   "t": 1656.7790098275714,
+   "truth": {
+    "kind": "nfz",
+    "x": 692.7273427348666,
+    "y": 1556.6369585291839,
+    "radius": 201.29630000011676
+   }
+  }
+ ],
+ "horizon_s": 1800.0,
+ "J_model": 44263.398158013544,
+ "nfz_violation_fraction": 0.001187178472497032,
+ "disconnected_fraction": 0.0,
+ "link_events": 0,
+ "verifier": {
+  "checked": 9,
+  "rejected": 9,
+  "rejections": [
+   {
+    "t": 106.29931024835486,
+    "family": "coord",
+    "reasons": [
+     "no improvement over incumbent"
+    ]
+   },
+   {
+    "t": 302.1881493689847,
+    "family": "bearing",
+    "reasons": [
+     "transits cannot be deconflicted within the delay limit"
+    ]
+   },
+   {
+    "t": 747.4545491001909,
+    "family": "offset",
+    "reasons": [
+     "no improvement over incumbent"
+    ]
+   },
+   {
+    "t": 771.1884342739271,
+    "family": "sector",
+    "reasons": [
+     "no improvement over incumbent"
+    ]
+   },
+   {
+    "t": 919.8603294964313,
+    "family": "nfz",
+    "reasons": [
+     "no improvement over incumbent"
+    ]
+   },
+   {
+    "t": 964.0807662083874,
+    "family": "fault",
+    "reasons": [
+     "no improvement over incumbent"
+    ]
+   },
+   {
+    "t": 983.3173952907399,
+    "family": "weather",
+    "reasons": [
+     "no improvement over incumbent"
+    ]
+   },
+   {
+    "t": 1325.9020225736751,
+    "family": "weather",
+    "reasons": [
+     "no improvement over incumbent"
+    ]
+   },
+   {
+    "t": 1656.7790098275714,
+    "family": "nfz",
+    "reasons": [
+     "no improvement over incumbent"
+    ]
+   }
+  ]
+ },
+ "mission_loop_wall_s": 31.8
+}

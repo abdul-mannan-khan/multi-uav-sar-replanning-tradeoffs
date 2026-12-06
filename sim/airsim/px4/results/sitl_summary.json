@@ -1,0 +1,857 @@
+{
+ "note": "v2: planner commit a6ce101 (bilinear comms.Terrain, segment-wise 5 m trajectory.transit, MissionRunner full leg history); bridge flies trajectory.transit mapped onto the scenario terrain (--ground scenario, flown reference == verified reference); pads 17.5 m; verifier-sequenced returns (agent.verifier.verify); PX4 v1.14.3 lockstep, AirSim 1.8.1, MPC_XY_VEL_MAX 12 / Z_UP 3 / Z_DN 1; ClockSpeed 3; --deconflict initial; SITL code uncommitted on top of a6ce101",
+ "flights": [
+  {
+   "flight": "sitl_ls_m0",
+   "env": "landscape",
+   "mission": 0,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 0,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "landscape"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.998,
+   "horizon_s": 1800.0,
+   "J_planned": 24577.48,
+   "J_executed": 24688.74,
+   "J_mission_loop": 24635.91881806784,
+   "coverage_ratio_exec_over_plan": 1.0045,
+   "min_separation_3d_m_mission": {
+    "value": 16.44,
+    "t_mis": 1299.442,
+    "uavs": [
+     5,
+     8
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 16.44,
+    "t_mis": 1299.442,
+    "uavs": [
+     5,
+     8
+    ],
+    "phase": "mission"
+   },
+   "min_separation_3d_m_by_phase": {
+    "takeoff": 17.46,
+    "mission": 16.44,
+    "landing": 24.64
+   },
+   "min_separation_ge_10m_all_phases": true,
+   "vertical_deviation_m": {
+    "mission_max_below_ref_m": 1.14,
+    "mission_max_above_ref_m": 1.57,
+    "mission_max_abs_m": 1.57,
+    "mission_p95_abs_m": 0.22,
+    "all_phases_max_abs_m": 5.62,
+    "mission_min_agl_active_m": 49.28
+   },
+   "J_mission_loop_over_J_planned": 1.0024,
+   "tracking_err_m": {
+    "n": 138788,
+    "mean": 2.098,
+    "median": 2.173,
+    "p95": 2.659,
+    "max": 12.258,
+    "min": 0.003
+   },
+   "ekf_err_m": {
+    "n": 138788,
+    "mean": 2.106,
+    "median": 2.177,
+    "p95": 2.649,
+    "max": 4.484,
+    "min": 0.004
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 38,
+    "mean": 5.181,
+    "median": 2.047,
+    "p95": 15.035,
+    "max": 51.949,
+    "min": 0.29
+   },
+   "latency_depart_to_motion_s": {
+    "n": 38,
+    "mean": 2.128,
+    "median": 2.038,
+    "p95": 2.812,
+    "max": 4.053,
+    "min": 0.29
+   },
+   "ack_lag_s": {
+    "n": 38,
+    "mean": 0.012,
+    "median": 0.009,
+    "p95": 0.089,
+    "max": 0.116,
+    "min": -0.088
+   },
+   "motion_lag_s": {
+    "n": 38,
+    "mean": 0.219,
+    "median": 0.277,
+    "p95": 0.368,
+    "max": 0.646,
+    "min": -1.418
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 16,
+   "verifier_checked": 10,
+   "plans_not_dispatched": 6,
+   "verifier_rejections_deconfliction": 3,
+   "do_no_harm_rejections": 3,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 38,
+    "executed": 4,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    95.82,
+    99.01,
+    104.91,
+    99.92,
+    73.34,
+    100.72,
+    101.02,
+    104.12
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": [],
+   "return_verifier": {
+    "lost_uav_return_accepted": false,
+    "end_return_accepted": false,
+    "note": "bridge applies the returned (possibly capped 120.5 s) delays either way"
+   }
+  },
+  {
+   "flight": "sitl_ls_m1",
+   "env": "landscape",
+   "mission": 1,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 1,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "landscape"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.998,
+   "horizon_s": 1800.0,
+   "J_planned": 40564.1,
+   "J_executed": 39357.17,
+   "J_mission_loop": 40669.95842732182,
+   "coverage_ratio_exec_over_plan": 0.9702,
+   "min_separation_3d_m_mission": {
+    "value": 19.04,
+    "t_mis": 26.977,
+    "uavs": [
+     1,
+     2
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 17.48,
+    "t_mis": null,
+    "uavs": [
+     2,
+     3
+    ],
+    "phase": "takeoff"
+   },
+   "min_separation_3d_m_by_phase": {
+    "takeoff": 17.48,
+    "mission": 19.04,
+    "landing": 17.91
+   },
+   "min_separation_ge_10m_all_phases": true,
+   "vertical_deviation_m": {
+    "mission_max_below_ref_m": 1.9,
+    "mission_max_above_ref_m": 1.76,
+    "mission_max_abs_m": 1.9,
+    "mission_p95_abs_m": 0.31,
+    "all_phases_max_abs_m": 5.83,
+    "mission_min_agl_active_m": 49.3
+   },
+   "J_mission_loop_over_J_planned": 1.0026,
+   "tracking_err_m": {
+    "n": 135617,
+    "mean": 3.626,
+    "median": 4.617,
+    "p95": 5.147,
+    "max": 7.21,
+    "min": 0.007
+   },
+   "ekf_err_m": {
+    "n": 135617,
+    "mean": 3.665,
+    "median": 4.619,
+    "p95": 5.145,
+    "max": 6.726,
+    "min": 0.004
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 8,
+    "mean": 10.97,
+    "median": 8.546,
+    "p95": 27.329,
+    "max": 28.056,
+    "min": 2.04
+   },
+   "latency_depart_to_motion_s": {
+    "n": 8,
+    "mean": 2.032,
+    "median": 2.04,
+    "p95": 2.087,
+    "max": 2.104,
+    "min": 1.98
+   },
+   "ack_lag_s": {
+    "n": 8,
+    "mean": 0.019,
+    "median": 0.014,
+    "p95": 0.074,
+    "max": 0.086,
+    "min": -0.022
+   },
+   "motion_lag_s": {
+    "n": 8,
+    "mean": 0.315,
+    "median": 0.32,
+    "p95": 0.346,
+    "max": 0.356,
+    "min": 0.28
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 16,
+   "verifier_checked": 9,
+   "plans_not_dispatched": 9,
+   "verifier_rejections_deconfliction": 2,
+   "do_no_harm_rejections": 7,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 46,
+    "executed": 6,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    113.46,
+    108.94,
+    114.97,
+    113.58,
+    105.83,
+    107.93,
+    62.61,
+    114.53
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": [
+    "Failsafe activated",
+    "Preflight Fail: Battery unhealthy"
+   ],
+   "return_verifier": {
+    "lost_uav_return_accepted": true,
+    "end_return_accepted": false,
+    "note": "bridge applies the returned (possibly capped 120.5 s) delays either way"
+   }
+  },
+  {
+   "flight": "sitl_ls_m2",
+   "env": "landscape",
+   "mission": 2,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 2,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "landscape"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.998,
+   "horizon_s": 1800.0,
+   "J_planned": 44284.3,
+   "J_executed": 43959.83,
+   "J_mission_loop": 44419.88735603643,
+   "coverage_ratio_exec_over_plan": 0.9927,
+   "min_separation_3d_m_mission": {
+    "value": 18.93,
+    "t_mis": 3.597,
+    "uavs": [
+     6,
+     7
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 12.44,
+    "t_mis": 2118.3,
+    "uavs": [
+     3,
+     7
+    ],
+    "phase": "landing"
+   },
+   "min_separation_3d_m_by_phase": {
+    "takeoff": 17.46,
+    "mission": 18.93,
+    "landing": 12.44
+   },
+   "min_separation_ge_10m_all_phases": true,
+   "vertical_deviation_m": {
+    "mission_max_below_ref_m": 1.55,
+    "mission_max_above_ref_m": 1.86,
+    "mission_max_abs_m": 1.86,
+    "mission_p95_abs_m": 0.29,
+    "all_phases_max_abs_m": 5.8,
+    "mission_min_agl_active_m": 48.75
+   },
+   "J_mission_loop_over_J_planned": 1.0031,
+   "tracking_err_m": {
+    "n": 140208,
+    "mean": 3.214,
+    "median": 3.405,
+    "p95": 4.133,
+    "max": 15.949,
+    "min": 0.009
+   },
+   "ekf_err_m": {
+    "n": 140208,
+    "mean": 3.228,
+    "median": 3.404,
+    "p95": 4.128,
+    "max": 6.112,
+    "min": 0.002
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 39,
+    "mean": 5.437,
+    "median": 2.072,
+    "p95": 20.885,
+    "max": 38.766,
+    "min": 0.369
+   },
+   "latency_depart_to_motion_s": {
+    "n": 39,
+    "mean": 2.232,
+    "median": 2.065,
+    "p95": 3.437,
+    "max": 4.957,
+    "min": 0.369
+   },
+   "ack_lag_s": {
+    "n": 39,
+    "mean": 0.023,
+    "median": 0.026,
+    "p95": 0.099,
+    "max": 0.106,
+    "min": -0.093
+   },
+   "motion_lag_s": {
+    "n": 39,
+    "mean": 0.229,
+    "median": 0.265,
+    "p95": 0.666,
+    "max": 1.192,
+    "min": -1.364
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 16,
+   "verifier_checked": 9,
+   "plans_not_dispatched": 5,
+   "verifier_rejections_deconfliction": 2,
+   "do_no_harm_rejections": 3,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 26,
+    "executed": 7,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    111.37,
+    111.58,
+    110.15,
+    105.54,
+    87.66,
+    112.88,
+    108.72,
+    108.63
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": [],
+   "return_verifier": {
+    "lost_uav_return_accepted": true,
+    "end_return_accepted": false,
+    "note": "bridge applies the returned (possibly capped 120.5 s) delays either way"
+   }
+  },
+  {
+   "flight": "sitl_nh_m0",
+   "env": "nh",
+   "mission": 0,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 0,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "nh"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.998,
+   "horizon_s": 1800.0,
+   "J_planned": 25580.98,
+   "J_executed": 25784.21,
+   "J_mission_loop": 25643.375156600636,
+   "coverage_ratio_exec_over_plan": 1.0079,
+   "min_separation_3d_m_mission": {
+    "value": 20.18,
+    "t_mis": 0.012,
+    "uavs": [
+     5,
+     6
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 17.47,
+    "t_mis": null,
+    "uavs": [
+     5,
+     6
+    ],
+    "phase": "takeoff"
+   },
+   "min_separation_3d_m_by_phase": {
+    "takeoff": 17.47,
+    "mission": 20.18,
+    "landing": 27.59
+   },
+   "min_separation_ge_10m_all_phases": true,
+   "vertical_deviation_m": {
+    "mission_max_below_ref_m": 1.51,
+    "mission_max_above_ref_m": 1.55,
+    "mission_max_abs_m": 1.55,
+    "mission_p95_abs_m": 0.18,
+    "all_phases_max_abs_m": 5.21,
+    "mission_min_agl_active_m": 49.99
+   },
+   "J_mission_loop_over_J_planned": 1.0024,
+   "tracking_err_m": {
+    "n": 138764,
+    "mean": 2.351,
+    "median": 2.181,
+    "p95": 3.689,
+    "max": 13.581,
+    "min": 0.01
+   },
+   "ekf_err_m": {
+    "n": 138764,
+    "mean": 2.359,
+    "median": 2.2,
+    "p95": 3.69,
+    "max": 5.382,
+    "min": 0.005
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 69,
+    "mean": 2.804,
+    "median": 2.013,
+    "p95": 10.161,
+    "max": 17.472,
+    "min": 0.345
+   },
+   "latency_depart_to_motion_s": {
+    "n": 69,
+    "mean": 1.71,
+    "median": 2.007,
+    "p95": 2.069,
+    "max": 2.314,
+    "min": 0.345
+   },
+   "ack_lag_s": {
+    "n": 69,
+    "mean": 0.004,
+    "median": 0.008,
+    "p95": 0.086,
+    "max": 0.103,
+    "min": -1.044
+   },
+   "motion_lag_s": {
+    "n": 69,
+    "mean": -0.016,
+    "median": 0.277,
+    "p95": 0.325,
+    "max": 0.587,
+    "min": -1.385
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 16,
+   "verifier_checked": 10,
+   "plans_not_dispatched": 2,
+   "verifier_rejections_deconfliction": 0,
+   "do_no_harm_rejections": 2,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 14,
+    "executed": 1,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    95.3,
+    96.47,
+    96.71,
+    97.48,
+    71.94,
+    98.71,
+    100.06,
+    99.16
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": [],
+   "return_verifier": {
+    "lost_uav_return_accepted": true,
+    "end_return_accepted": true,
+    "note": "bridge applies the returned (possibly capped 120.5 s) delays either way"
+   }
+  },
+  {
+   "flight": "sitl_nh_m1",
+   "env": "nh",
+   "mission": 1,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 1,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "nh"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.998,
+   "horizon_s": 1800.0,
+   "J_planned": 45568.17,
+   "J_executed": 45171.02,
+   "J_mission_loop": 45674.0254362866,
+   "coverage_ratio_exec_over_plan": 0.9913,
+   "min_separation_3d_m_mission": {
+    "value": 19.32,
+    "t_mis": 6.351,
+    "uavs": [
+     1,
+     2
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 17.36,
+    "t_mis": 2110.32,
+    "uavs": [
+     4,
+     5
+    ],
+    "phase": "landing"
+   },
+   "min_separation_3d_m_by_phase": {
+    "takeoff": 17.48,
+    "mission": 19.32,
+    "landing": 17.36
+   },
+   "min_separation_ge_10m_all_phases": true,
+   "vertical_deviation_m": {
+    "mission_max_below_ref_m": 0.87,
+    "mission_max_above_ref_m": 1.54,
+    "mission_max_abs_m": 1.54,
+    "mission_p95_abs_m": 0.32,
+    "all_phases_max_abs_m": 5.76,
+    "mission_min_agl_active_m": 49.99
+   },
+   "J_mission_loop_over_J_planned": 1.0023,
+   "tracking_err_m": {
+    "n": 135625,
+    "mean": 3.818,
+    "median": 4.659,
+    "p95": 5.227,
+    "max": 7.297,
+    "min": 0.005
+   },
+   "ekf_err_m": {
+    "n": 135625,
+    "mean": 3.982,
+    "median": 4.851,
+    "p95": 5.231,
+    "max": 6.793,
+    "min": 0.006
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 8,
+    "mean": 7.639,
+    "median": 7.985,
+    "p95": 13.698,
+    "max": 14.04,
+    "min": 2.022
+   },
+   "latency_depart_to_motion_s": {
+    "n": 8,
+    "mean": 2.014,
+    "median": 2.022,
+    "p95": 2.054,
+    "max": 2.062,
+    "min": 1.97
+   },
+   "ack_lag_s": {
+    "n": 8,
+    "mean": 0.035,
+    "median": 0.033,
+    "p95": 0.092,
+    "max": 0.093,
+    "min": -0.04
+   },
+   "motion_lag_s": {
+    "n": 8,
+    "mean": 0.311,
+    "median": 0.316,
+    "p95": 0.354,
+    "max": 0.362,
+    "min": 0.27
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 17,
+   "verifier_checked": 9,
+   "plans_not_dispatched": 9,
+   "verifier_rejections_deconfliction": 1,
+   "do_no_harm_rejections": 8,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 29,
+    "executed": 4,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    101.02,
+    100.94,
+    107.54,
+    107.75,
+    107.84,
+    102.65,
+    59.32,
+    103.56
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": [],
+   "return_verifier": {
+    "lost_uav_return_accepted": true,
+    "end_return_accepted": false,
+    "note": "bridge applies the returned (possibly capped 120.5 s) delays either way"
+   }
+  },
+  {
+   "flight": "sitl_nh_m2",
+   "env": "nh",
+   "mission": 2,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 2,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "nh"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.998,
+   "horizon_s": 1800.0,
+   "J_planned": 49107.24,
+   "J_executed": 49324.67,
+   "J_mission_loop": 49239.27111740442,
+   "coverage_ratio_exec_over_plan": 1.0044,
+   "min_separation_3d_m_mission": {
+    "value": 20.2,
+    "t_mis": 0.009,
+    "uavs": [
+     2,
+     3
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 17.48,
+    "t_mis": null,
+    "uavs": [
+     3,
+     5
+    ],
+    "phase": "takeoff"
+   },
+   "min_separation_3d_m_by_phase": {
+    "takeoff": 17.48,
+    "mission": 20.2,
+    "landing": 22.76
+   },
+   "min_separation_ge_10m_all_phases": true,
+   "vertical_deviation_m": {
+    "mission_max_below_ref_m": 1.23,
+    "mission_max_above_ref_m": 1.29,
+    "mission_max_abs_m": 1.29,
+    "mission_p95_abs_m": 0.24,
+    "all_phases_max_abs_m": 5.79,
+    "mission_min_agl_active_m": 49.96
+   },
+   "J_mission_loop_over_J_planned": 1.0027,
+   "tracking_err_m": {
+    "n": 140208,
+    "mean": 3.34,
+    "median": 3.419,
+    "p95": 4.078,
+    "max": 6.193,
+    "min": 0.01
+   },
+   "ekf_err_m": {
+    "n": 140208,
+    "mean": 3.439,
+    "median": 3.423,
+    "p95": 4.083,
+    "max": 5.981,
+    "min": 0.004
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 32,
+    "mean": 2.622,
+    "median": 2.045,
+    "p95": 5.346,
+    "max": 12.965,
+    "min": 1.909
+   },
+   "latency_depart_to_motion_s": {
+    "n": 32,
+    "mean": 2.06,
+    "median": 1.999,
+    "p95": 2.064,
+    "max": 3.595,
+    "min": 1.909
+   },
+   "ack_lag_s": {
+    "n": 32,
+    "mean": 0.027,
+    "median": 0.028,
+    "p95": 0.086,
+    "max": 0.106,
+    "min": -0.031
+   },
+   "motion_lag_s": {
+    "n": 32,
+    "mean": 0.269,
+    "median": 0.27,
+    "p95": 0.332,
+    "max": 0.343,
+    "min": -0.036
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 16,
+   "verifier_checked": 9,
+   "plans_not_dispatched": 6,
+   "verifier_rejections_deconfliction": 3,
+   "do_no_harm_rejections": 3,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 19,
+    "executed": 6,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    97.49,
+    103.52,
+    97.68,
+    97.7,
+    80.04,
+    100.66,
+    100.56,
+    100.46
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": [
+    "Failsafe activated",
+    "Preflight Fail: Battery unhealthy"
+   ],
+   "return_verifier": {
+    "lost_uav_return_accepted": true,
+    "end_return_accepted": false,
+    "note": "bridge applies the returned (possibly capped 120.5 s) delays either way"
+   }
+  }
+ ]
+}

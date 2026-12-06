@@ -1,0 +1,14 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+ & \multicolumn{2}{c}{$N{=}10$} & \multicolumn{2}{c}{$N{=}20$} & \multicolumn{2}{c}{$N{=}50$}\\
+Method & $P_D$ & km & $P_D$ & km & $P_D$ & km\\
+\midrule
+Do nothing & 29.8 & 0.0 & 22.1 & 0.0 & 36.7 & 0.0\\
+Greedy re-placement + LS & 52.0 & 15.5 & 37.1 & 42.9 & 59.4 & 85.9\\
+Reach-limited greedy, 360\,m & 51.2 & 15.8 & 36.3 & 39.4 & 57.6 & 84.4\\
+Reach-limited greedy, adaptive & 51.8 & 14.5 & 36.6 & 36.4 & 58.6 & 85.3\\
+CMA-ES WS-R & 48.8 & 8.4 & 33.3 & 21.4 & 51.1 & 43.1\\
+SWS-R, $\lambda{=}0$ & 51.9 & 13.6 & 37.1 & 38.9 & 58.8 & 86.4\\
+SWS-R, $\lambda{=}1$ & 51.9 & 12.0 & 37.1 & 28.6 & 58.6 & 47.9\\
+\bottomrule
+\end{tabular}

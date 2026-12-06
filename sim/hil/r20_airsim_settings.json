@@ -1,0 +1,27 @@
+{
+ "SettingsVersion": 1.2,
+ "SimMode": "Multirotor",
+ "ClockSpeed": 1.0,
+ "ViewMode": "NoDisplay",
+ "ApiServerPort": 41451,
+ "Vehicles": {
+  "PX4": {
+   "VehicleType": "PX4Multirotor",
+   "X": 0, "Y": 0, "Z": 0, "Yaw": 0,
+   "UseSerial": false,
+   "UseTcp": true,
+   "TcpPort": 4560,
+   "LockStep": false,
+   "LocalHostIp": "192.168.55.100",
+   "ControlIp": "127.0.0.1",
+   "ControlPortLocal": 14540,
+   "ControlPortRemote": 14580,
+   "Cameras": {
+    "chase": {
+     "CaptureSettings": [{"ImageType": 0, "Width": 1280, "Height": 720, "FOV_Degrees": 90}],
+     "X": -9.0, "Y": 0.0, "Z": -3.5, "Pitch": -18.0, "Roll": 0.0, "Yaw": 0.0
+    }
+   }
+  }
+ }
+}

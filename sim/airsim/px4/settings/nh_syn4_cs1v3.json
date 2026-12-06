@@ -1,0 +1,151 @@
+{
+ "SettingsVersion": 1.2,
+ "SimMode": "Multirotor",
+ "ClockType": "SteppableClock",
+ "ClockSpeed": 1.0,
+ "ViewMode": "NoDisplay",
+ "ApiServerPort": 41451,
+ "OriginGeopoint": {
+  "Latitude": 47.641468,
+  "Longitude": -122.140165,
+  "Altitude": 122
+ },
+ "Vehicles": {
+  "UAV0": {
+   "VehicleType": "PX4Multirotor",
+   "X": 0.0,
+   "Y": 30.0,
+   "Z": -1.96,
+   "Yaw": 0,
+   "UseSerial": false,
+   "LockStep": true,
+   "UseTcp": true,
+   "TcpPort": 4560,
+   "ControlIp": "127.0.0.1",
+   "ControlPortLocal": 14540,
+   "ControlPortRemote": 14580,
+   "LocalHostIp": "127.0.0.1",
+   "Sensors": {
+    "Barometer": {
+     "SensorType": 1,
+     "Enabled": true,
+     "PressureFactorSigma": 0.0001825
+    },
+    "Imu": {
+     "SensorType": 2,
+     "Enabled": true
+    },
+    "Gps": {
+     "SensorType": 3,
+     "Enabled": true
+    },
+    "Magnetometer": {
+     "SensorType": 4,
+     "Enabled": true
+    }
+   }
+  },
+  "UAV1": {
+   "VehicleType": "PX4Multirotor",
+   "X": 0.0,
+   "Y": 10.0,
+   "Z": -2.039,
+   "Yaw": 0,
+   "UseSerial": false,
+   "LockStep": true,
+   "UseTcp": true,
+   "TcpPort": 4561,
+   "ControlIp": "127.0.0.1",
+   "ControlPortLocal": 14541,
+   "ControlPortRemote": 14581,
+   "LocalHostIp": "127.0.0.1",
+   "Sensors": {
+    "Barometer": {
+     "SensorType": 1,
+     "Enabled": true,
+     "PressureFactorSigma": 0.0001825
+    },
+    "Imu": {
+     "SensorType": 2,
+     "Enabled": true
+    },
+    "Gps": {
+     "SensorType": 3,
+     "Enabled": true
+    },
+    "Magnetometer": {
+     "SensorType": 4,
+     "Enabled": true
+    }
+   }
+  },
+  "UAV2": {
+   "VehicleType": "PX4Multirotor",
+   "X": 0.0,
+   "Y": 20.0,
+   "Z": -1.942,
+   "Yaw": 0,
+   "UseSerial": false,
+   "LockStep": true,
+   "UseTcp": true,
+   "TcpPort": 4562,
+   "ControlIp": "127.0.0.1",
+   "ControlPortLocal": 14542,
+   "ControlPortRemote": 14582,
+   "LocalHostIp": "127.0.0.1",
+   "Sensors": {
+    "Barometer": {
+     "SensorType": 1,
+     "Enabled": true,
+     "PressureFactorSigma": 0.0001825
+    },
+    "Imu": {
+     "SensorType": 2,
+     "Enabled": true
+    },
+    "Gps": {
+     "SensorType": 3,
+     "Enabled": true
+    },
+    "Magnetometer": {
+     "SensorType": 4,
+     "Enabled": true
+    }
+   }
+  },
+  "UAV3": {
+   "VehicleType": "PX4Multirotor",
+   "X": 0.0,
+   "Y": 0.0,
+   "Z": -2.136,
+   "Yaw": 0,
+   "UseSerial": false,
+   "LockStep": true,
+   "UseTcp": true,
+   "TcpPort": 4563,
+   "ControlIp": "127.0.0.1",
+   "ControlPortLocal": 14543,
+   "ControlPortRemote": 14583,
+   "LocalHostIp": "127.0.0.1",
+   "Sensors": {
+    "Barometer": {
+     "SensorType": 1,
+     "Enabled": true,
+     "PressureFactorSigma": 0.0001825
+    },
+    "Imu": {
+     "SensorType": 2,
+     "Enabled": true
+    },
+    "Gps": {
+     "SensorType": 3,
+     "Enabled": true
+    },
+    "Magnetometer": {
+     "SensorType": 4,
+     "Enabled": true
+    }
+   }
+  }
+ }
+}

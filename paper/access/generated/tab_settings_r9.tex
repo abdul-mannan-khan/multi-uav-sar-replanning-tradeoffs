@@ -1,0 +1,19 @@
+\begin{tabular}{llp{0.33\textwidth}lll}
+\toprule
+Use & Method & Grid & $N{=}5$ & $N{=}20$ & $N{=}100$\\
+\midrule
+Initial & BIPOP-CMA-ES & $\sigma_0$ $\in\{0.1, 0.2, 0.3\}$ & $\sigma_0$ 0.2 & $\sigma_0$ 0.1 & $\sigma_0$ 0.1\\
+Initial & CMA-ES & pop.\ $\times$ $\in\{1, 2\}$; $\sigma_0$ $\in\{0.1, 0.2, 0.3\}$ & $\sigma_0$ 0.2, pop.\ $\times$ 2 & $\sigma_0$ 0.1, pop.\ $\times$ 1 & $\sigma_0$ 0.1, pop.\ $\times$ 1\\
+Initial & DE & pop. $\in\{20, 50, 100\}$ & pop. 20 & pop. 20 & pop. 20\\
+Initial & GA & mut.\ $\sigma$ $\in\{0.05, 0.1\}$; pop. $\in\{20, 40, 80\}$ & pop. 80, mut.\ $\sigma$ 0.05 & pop. 80, mut.\ $\sigma$ 0.05 & pop. 80, mut.\ $\sigma$ 0.05\\
+Initial & IPOP-CMA-ES & $\sigma_0$ $\in\{0.1, 0.2, 0.3\}$ & $\sigma_0$ 0.2 & $\sigma_0$ 0.1 & $\sigma_0$ 0.1\\
+Initial & L-SHADE & -- & defaults & defaults & defaults\\
+Initial & PSO & pop. $\in\{20, 40, 80\}$ & pop. 80 & pop. 40 & pop. 20\\
+\midrule
+Replan & (1+1)-ES & $\sigma_0$ $\in\{0.005, 0.01, 0.03\}$ & $\sigma_0$ 0.03 & $\sigma_0$ 0.005 & $\sigma_0$ 0.03\\
+Replan & CMA-ES & $\sigma_0$ $\in\{0.01, 0.02, 0.05, 0.1\}$ & $\sigma_0$ 0.02 & $\sigma_0$ 0.01 & $\sigma_0$ 0.01\\
+Replan & DE & $\eta$ $\in\{0.6, 1\}$; $\sigma$ $\in\{0.01, 0.03\}$ & $\eta$ 0.6, $\sigma$ 0.01 & $\eta$ 1, $\sigma$ 0.01 & $\eta$ 1, $\sigma$ 0.01\\
+Replan & GA & $\eta$ $\in\{0.6, 1\}$; $\sigma$ $\in\{0.01, 0.03\}$ & $\eta$ 1, $\sigma$ 0.01 & $\eta$ 1, $\sigma$ 0.01 & $\eta$ 1, $\sigma$ 0.01\\
+Replan & PSO & pop. $\in\{20, 40\}$; $\eta$ $\in\{1\}$; $\sigma$ $\in\{0.01\}$ & pop. 20, $\eta$ 1, $\sigma$ 0.01 & pop. 20, $\eta$ 1, $\sigma$ 0.01 & pop. 20, $\eta$ 1, $\sigma$ 0.01\\
+\bottomrule
+\end{tabular}

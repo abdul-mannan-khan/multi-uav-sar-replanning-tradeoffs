@@ -1,0 +1,30 @@
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.11/multiprocessing/pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ^^^^^^^^^^^^^^^^^^^
+  File "/workspace/sar/experiments/ras/r19_sws.py", line 47, in task_replan
+    inc = _incumbent(scen, lattice(scen), n, inc_name, idx)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/sar/experiments/ras/r18_access_rev.py", line 106, in _incumbent
+    return solve(scen, 'de', 'cf', 4000, seed=idx, params=params_for('de', selected('initial', 'de', n), 3 * n)).positions
+                                                                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/sar/experiments/ras/r9_revision.py", line 230, in selected
+    sel = json.load(open(RESULTS / 'r9_selected.json'))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/sar/results/ras/r9_selected.json'
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/workspace/sar/experiments/ras/r19_sws.py", line 227, in <module>
+    main()
+  File "/workspace/sar/experiments/ras/r19_sws.py", line 222, in main
+    run_parallel(fn, tasks, a.workers, rec, log_every=20)
+  File "/workspace/sar/experiments/ras/common.py", line 77, in run_parallel
+    for k, rows in enumerate(pool.imap_unordered(fn, tasks, chunksize=1), 1):
+  File "/usr/local/lib/python3.11/multiprocessing/pool.py", line 873, in next
+    raise value
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/sar/results/ras/r9_selected.json'

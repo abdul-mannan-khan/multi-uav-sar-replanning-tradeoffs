@@ -1,0 +1,14 @@
+\begin{tabular}{lcccccccc}
+\toprule
+$N$ & Cases & Conflicting & Min sep. & Min sep. & Feasible & Delay mean & Delay max & Sched.\ time\\
+ & & pairs$^\dagger$ & before (m) & after (m) & \% & (s) & (s) & (ms)\\
+\midrule
+3 & 120 & 0.0 (0\,\%) & 123.7 & 123.7 & 100 & 0.0 & 0.0 & 1\\
+5 & 120 & 0.0 (1\,\%) & 84.2 & 84.3 & 100 & 0.0 & 0.1 & 2\\
+10 & 120 & 0.0 (2\,\%) & 60.2 & 60.3 & 100 & 0.0 & 0.1 & 8\\
+20 & 120 & 0.0 (3\,\%) & 47.0 & 47.3 & 99 & 0.1 & 1.8 & 51\\
+50 & 120 & 0.1 (13\,\%) & 22.3 & 23.6 & 97 & 0.1 & 6.8 & 350\\
+100 & 120 & 0.9 (52\,\%) & 13.0 & 15.4 & 90 & 0.4 & 26.9 & 1402\\
+\bottomrule
+\multicolumn{9}{l}{\footnotesize $^\dagger$mean number of UAV pairs closer than $d_{\mathrm{sep}}$ during simultaneous departure (share of cases with at least one)}
+\end{tabular}

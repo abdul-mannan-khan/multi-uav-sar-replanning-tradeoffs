@@ -1,0 +1,3123 @@
+{
+ "note": "round 3 (sar-sim2): cross-check agent (qwen3:8b, reasoning_effort none), core 074881f (routed transits, transit-NFZ check, evacuation fallback) + SITL harness (waypoint legs, layered routed returns, sequenced landing); plan model: reference-following legs; wind (4,2,0) m/s; ClockSpeed 3; 074881f dispatches have no t_dep (switch at receipt). LS m2002 not flown: PX4 link 5 did not come up (infrastructure); superseded by round 4 (departure-epoch fix)",
+ "flights": [
+  {
+   "flight": "r3_ls_m3",
+   "env": "landscape",
+   "mission": 3,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 3,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "landscape"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.997,
+   "horizon_s": 1800.0,
+   "J_planned": 51458.24,
+   "J_executed": 49784.84,
+   "J_mission_loop": 51390.760727344765,
+   "coverage_ratio_exec_over_plan": 0.9675,
+   "min_separation_3d_m_mission": {
+    "value": 9.43,
+    "t_mis": 307.459,
+    "uavs": [
+     1,
+     4
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": false,
+   "min_separation_3d_m_all_phases": {
+    "value": 9.43,
+    "t_mis": 307.459,
+    "uavs": [
+     1,
+     4
+    ],
+    "phase": "mission"
+   },
+   "min_separation_3d_m_by_phase": {
+    "takeoff": 17.49,
+    "mission": 9.43,
+    "landing": 17.48
+   },
+   "min_separation_ge_10m_all_phases": false,
+   "vertical_deviation_m": {
+    "mission_max_below_ref_m": 1.91,
+    "mission_max_above_ref_m": 1.6,
+    "mission_max_abs_m": 1.91,
+    "mission_p95_abs_m": 0.31,
+    "all_phases_max_abs_m": 5.81,
+    "mission_min_agl_active_m": 49.97
+   },
+   "agent": "xcheck",
+   "wind_ned": {
+    "X": 4.0,
+    "Y": 2.0,
+    "Z": 0.0
+   },
+   "n_dispatches": 23,
+   "operator_queries_loop": 2,
+   "operator_answers": 1,
+   "xcheck_agreement": 0.6666666666666666,
+   "true_violations_loop": 0,
+   "nfz_executed": {
+    "uav_s_by_phase": {
+     "takeoff": 0.0,
+     "mission": 0.0,
+     "landing": 0.0
+    },
+    "fraction_of_airborne_uav_time_mission": 0.0,
+    "entered_true_nfz": false,
+    "max_penetration_m": 0.0,
+    "entries": {},
+    "caught_by_popup": [],
+    "entered_active_zone": [],
+    "entered_active_zone_by_phase": {
+     "takeoff": 0,
+     "mission": 0,
+     "landing": 0
+    },
+    "mission_loop_nfz_violation_fraction": 0.0,
+    "planned_uav_s_mission": 0.0,
+    "planned_entered_active_zone": [],
+    "entered_by_cause": {
+     "planned_leg": 0,
+     "popup_boundary": 0,
+     "execution": 0,
+     "harness_return": 0
+    },
+    "planned_caught_by_popup": [],
+    "categories": {
+     "a_popup": 0,
+     "b_known_crossing": 0,
+     "c_unknown_zone": 0,
+     "d_return": 0,
+     "e_execution": 0
+    },
+    "category_entries": {
+     "a_popup": [],
+     "b_known_crossing": [],
+     "c_unknown_zone": [],
+     "d_return": [],
+     "e_execution": []
+    }
+   },
+   "nfz_uav_s_executed_mission": 0.0,
+   "entered_true_nfz": false,
+   "nfz_entered_by_cause": {
+    "planned_leg": 0,
+    "popup_boundary": 0,
+    "execution": 0,
+    "harness_return": 0
+   },
+   "nfz_caught_by_popup": 0,
+   "nfz_planned_uav_s_mission": 0.0,
+   "nfz_categories": {
+    "a_popup": 0,
+    "b_known_crossing": 0,
+    "c_unknown_zone": 0,
+    "d_return": 0,
+    "e_execution": 0
+   },
+   "return_schedules": [
+    {
+     "t_mis": 458.146,
+     "uavs": [
+      4
+     ],
+     "kind": "lost-rtl",
+     "check_feasible": true,
+     "check_sep_only_feasible": true,
+     "check_min_sep_m": 37.554693459365595,
+     "check_failing_pairs": [],
+     "nfz_clearance_violations": [],
+     "known_zones": 0,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "delay_s": 0.0,
+      "feasible": true,
+      "min_sep_m": 37.554693459365595
+     }
+    },
+    {
+     "t_mis": 1806.618,
+     "uavs": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "kind": "rtl",
+     "check_feasible": false,
+     "check_sep_only_feasible": true,
+     "check_min_sep_m": 17.500000043099764,
+     "check_failing_pairs": [
+      {
+       "uavs": [
+        6,
+        7
+       ],
+       "sep_m": 17.51,
+       "crossing_gap_s": 4.5
+      }
+     ],
+     "nfz_clearance_violations": [],
+     "known_zones": 3,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "phase_A": {
+       "delays_s": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 105.54426906576708,
+       "duration_s": 69.9
+      },
+      "phase_B": {
+       "delays_s": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "5": 14.0,
+        "6": 0.0,
+        "7": 11.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 24.376247365898635,
+       "duration_s": 290.2
+      },
+      "phase_C": {
+       "delays_s": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 17.50001161769866,
+       "duration_s": 213.9
+      }
+     }
+    }
+   ],
+   "min_separation_3d_m_by_activity": {
+    "takeoff": 17.49,
+    "mission": 9.43,
+    "return": 17.48,
+    "final_landing": 17.49
+   },
+   "J_mission_loop_over_J_planned": 0.9987,
+   "tracking_err_m": {
+    "n": 130562,
+    "mean": 1.726,
+    "median": 1.964,
+    "p95": 2.464,
+    "max": 16.725,
+    "min": 0.008
+   },
+   "ekf_err_m": {
+    "n": 130562,
+    "mean": 1.744,
+    "median": 1.976,
+    "p95": 2.466,
+    "max": 5.35,
+    "min": 0.003
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 23,
+    "mean": 7.652,
+    "median": 2.306,
+    "p95": 22.414,
+    "max": 30.499,
+    "min": 0.392
+   },
+   "latency_depart_to_motion_s": {
+    "n": 23,
+    "mean": 2.087,
+    "median": 1.999,
+    "p95": 2.566,
+    "max": 3.963,
+    "min": 0.392
+   },
+   "ack_lag_s": {
+    "n": 23,
+    "mean": 0.002,
+    "median": 0.005,
+    "p95": 0.072,
+    "max": 0.077,
+    "min": -0.063
+   },
+   "motion_lag_s": {
+    "n": 23,
+    "mean": 0.248,
+    "median": 0.277,
+    "p95": 0.776,
+    "max": 0.933,
+    "min": -1.358
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 16,
+   "verifier_checked": 10,
+   "plans_not_dispatched": 8,
+   "verifier_rejections_deconfliction": 0,
+   "do_no_harm_rejections": 8,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 39,
+    "executed": 6,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    116.08,
+    115.26,
+    116.45,
+    36.74,
+    116.12,
+    116.33,
+    119.98,
+    123.37
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": []
+  },
+  {
+   "flight": "r3_ls_m4",
+   "env": "landscape",
+   "mission": 4,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 4,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "landscape"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.997,
+   "horizon_s": 1800.0,
+   "J_planned": 35536.35,
+   "J_executed": 35309.17,
+   "J_mission_loop": 35597.07754194345,
+   "coverage_ratio_exec_over_plan": 0.9936,
+   "min_separation_3d_m_mission": {
+    "value": 15.09,
+    "t_mis": 4.05,
+    "uavs": [
+     1,
+     2
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 15.09,
+    "t_mis": 4.05,
+    "uavs": [
+     1,
+     2
+    ],
+    "phase": "mission"
+   },
+   "min_separation_3d_m_by_phase": {
+    "takeoff": 17.48,
+    "mission": 15.09,
+    "landing": 17.47
+   },
+   "min_separation_ge_10m_all_phases": true,
+   "vertical_deviation_m": {
+    "mission_max_below_ref_m": 2.01,
+    "mission_max_above_ref_m": 1.33,
+    "mission_max_abs_m": 2.01,
+    "mission_p95_abs_m": 0.41,
+    "all_phases_max_abs_m": 5.82,
+    "mission_min_agl_active_m": 49.51
+   },
+   "agent": "xcheck",
+   "wind_ned": {
+    "X": 4.0,
+    "Y": 2.0,
+    "Z": 0.0
+   },
+   "n_dispatches": 23,
+   "operator_queries_loop": 1,
+   "operator_answers": 1,
+   "xcheck_agreement": 0.75,
+   "true_violations_loop": 0,
+   "nfz_executed": {
+    "uav_s_by_phase": {
+     "takeoff": 0.0,
+     "mission": 92.15,
+     "landing": 0.0
+    },
+    "fraction_of_airborne_uav_time_mission": 0.006396,
+    "entered_true_nfz": true,
+    "max_penetration_m": 90.93,
+    "entries": {
+     "1": {
+      "first_t_mis": 919.127,
+      "phase": "mission",
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     },
+     "5": {
+      "first_t_mis": 919.127,
+      "phase": "mission",
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     },
+     "8": {
+      "first_t_mis": 919.127,
+      "phase": "mission",
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     }
+    },
+    "caught_by_popup": [
+     {
+      "uav": 1,
+      "t_mis": 919.127,
+      "phase": "mission",
+      "status": "active",
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     },
+     {
+      "uav": 5,
+      "t_mis": 919.127,
+      "phase": "mission",
+      "status": "active",
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     },
+     {
+      "uav": 8,
+      "t_mis": 919.127,
+      "phase": "mission",
+      "status": "active",
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     }
+    ],
+    "entered_active_zone": [],
+    "entered_active_zone_by_phase": {
+     "takeoff": 0,
+     "mission": 0,
+     "landing": 0
+    },
+    "mission_loop_nfz_violation_fraction": 0.007670850767085077,
+    "planned_uav_s_mission": 94.0,
+    "planned_entered_active_zone": [],
+    "entered_by_cause": {
+     "planned_leg": 0,
+     "popup_boundary": 0,
+     "execution": 0,
+     "harness_return": 0
+    },
+    "planned_caught_by_popup": [
+     {
+      "uav": 1,
+      "t": 920.0,
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     },
+     {
+      "uav": 5,
+      "t": 920.0,
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     },
+     {
+      "uav": 8,
+      "t": 920.0,
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     }
+    ],
+    "categories": {
+     "a_popup": 3,
+     "b_known_crossing": 0,
+     "c_unknown_zone": 0,
+     "d_return": 0,
+     "e_execution": 0
+    },
+    "category_entries": {
+     "a_popup": [
+      {
+       "uav": 1,
+       "t_mis": 919.127,
+       "phase": "mission",
+       "status": "active",
+       "zone": [
+        1434.3,
+        1571.0,
+        221.7
+       ]
+      },
+      {
+       "uav": 5,
+       "t_mis": 919.127,
+       "phase": "mission",
+       "status": "active",
+       "zone": [
+        1434.3,
+        1571.0,
+        221.7
+       ]
+      },
+      {
+       "uav": 8,
+       "t_mis": 919.127,
+       "phase": "mission",
+       "status": "active",
+       "zone": [
+        1434.3,
+        1571.0,
+        221.7
+       ]
+      }
+     ],
+     "b_known_crossing": [],
+     "c_unknown_zone": [],
+     "d_return": [],
+     "e_execution": []
+    }
+   },
+   "nfz_uav_s_executed_mission": 92.15,
+   "entered_true_nfz": true,
+   "nfz_entered_by_cause": {
+    "planned_leg": 0,
+    "popup_boundary": 0,
+    "execution": 0,
+    "harness_return": 0
+   },
+   "nfz_caught_by_popup": 3,
+   "nfz_planned_uav_s_mission": 94.0,
+   "nfz_categories": {
+    "a_popup": 3,
+    "b_known_crossing": 0,
+    "c_unknown_zone": 0,
+    "d_return": 0,
+    "e_execution": 0
+   },
+   "return_schedules": [
+    {
+     "t_mis": 1700.658,
+     "uavs": [
+      1
+     ],
+     "kind": "lost-rtl",
+     "check_feasible": true,
+     "check_sep_only_feasible": true,
+     "check_min_sep_m": 52.15284169571288,
+     "check_failing_pairs": [],
+     "nfz_clearance_violations": [],
+     "known_zones": 4,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "delay_s": 0.0,
+      "feasible": true,
+      "min_sep_m": 52.15284169571288
+     }
+    },
+    {
+     "t_mis": 1856.569,
+     "uavs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "kind": "rtl",
+     "check_feasible": false,
+     "check_sep_only_feasible": false,
+     "check_min_sep_m": 16.56392959827656,
+     "check_failing_pairs": [
+      {
+       "uavs": [
+        2,
+        1
+       ],
+       "sep_m": 16.56,
+       "crossing_gap_s": null
+      },
+      {
+       "uavs": [
+        4,
+        5
+       ],
+       "sep_m": 23.46,
+       "crossing_gap_s": 4.5
+      },
+      {
+       "uavs": [
+        7,
+        8
+       ],
+       "sep_m": 17.5,
+       "crossing_gap_s": 0.0
+      }
+     ],
+     "nfz_clearance_violations": [],
+     "known_zones": 4,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "phase_A": {
+       "delays_s": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 57.623605544608345,
+       "duration_s": 75.5
+      },
+      "phase_B": {
+       "delays_s": {
+        "2": 600.5,
+        "3": 0.0,
+        "4": 14.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+       },
+       "feasible": false,
+       "min_sep_m": 16.56392959827656,
+       "duration_s": 944.7
+      },
+      "phase_C": {
+       "delays_s": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 17.500002906937965,
+       "duration_s": 213.9
+      }
+     }
+    }
+   ],
+   "min_separation_3d_m_by_activity": {
+    "takeoff": 17.48,
+    "mission": 15.09,
+    "return": 17.47,
+    "final_landing": 17.5
+   },
+   "J_mission_loop_over_J_planned": 1.0017,
+   "tracking_err_m": {
+    "n": 142994,
+    "mean": 3.962,
+    "median": 4.439,
+    "p95": 4.69,
+    "max": 7.171,
+    "min": 0.007
+   },
+   "ekf_err_m": {
+    "n": 142994,
+    "mean": 4.006,
+    "median": 4.441,
+    "p95": 4.692,
+    "max": 7.062,
+    "min": 0.003
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 18,
+    "mean": 12.936,
+    "median": 1.998,
+    "p95": 47.255,
+    "max": 122.454,
+    "min": 1.97
+   },
+   "latency_depart_to_motion_s": {
+    "n": 18,
+    "mean": 2.103,
+    "median": 1.983,
+    "p95": 2.378,
+    "max": 4.019,
+    "min": 1.954
+   },
+   "ack_lag_s": {
+    "n": 18,
+    "mean": 0.024,
+    "median": 0.022,
+    "p95": 0.064,
+    "max": 0.066,
+    "min": -0.013
+   },
+   "motion_lag_s": {
+    "n": 18,
+    "mean": 0.258,
+    "median": 0.268,
+    "p95": 0.307,
+    "max": 0.316,
+    "min": -0.086
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 16,
+   "verifier_checked": 11,
+   "plans_not_dispatched": 9,
+   "verifier_rejections_deconfliction": 0,
+   "do_no_harm_rejections": 9,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 70,
+    "executed": 265,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    216.35,
+    262.64,
+    263.64,
+    263.02,
+    264.97,
+    266.18,
+    266.25,
+    268.36
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": []
+  },
+  {
+   "flight": "r3_ls_m5",
+   "env": "landscape",
+   "mission": 5,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 5,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "landscape"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.996,
+   "horizon_s": 1800.0,
+   "J_planned": 61452.47,
+   "J_executed": 60931.95,
+   "J_mission_loop": 61627.5764507596,
+   "coverage_ratio_exec_over_plan": 0.9915,
+   "min_separation_3d_m_mission": {
+    "value": 8.2,
+    "t_mis": 173.644,
+    "uavs": [
+     6,
+     7
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": false,
+   "min_separation_3d_m_all_phases": {
+    "value": 8.2,
+    "t_mis": 173.644,
+    "uavs": [
+     6,
+     7
+    ],
+    "phase": "mission"
+   },
+   "min_separation_3d_m_by_phase": {
+    "takeoff": 17.47,
+    "mission": 8.2,
+    "landing": 17.46
+   },
+   "min_separation_ge_10m_all_phases": false,
+   "vertical_deviation_m": {
+    "mission_max_below_ref_m": 1.67,
+    "mission_max_above_ref_m": 1.28,
+    "mission_max_abs_m": 1.67,
+    "mission_p95_abs_m": 0.23,
+    "all_phases_max_abs_m": 5.81,
+    "mission_min_agl_active_m": 50.0
+   },
+   "agent": "xcheck",
+   "wind_ned": {
+    "X": 4.0,
+    "Y": 2.0,
+    "Z": 0.0
+   },
+   "n_dispatches": 30,
+   "operator_queries_loop": 3,
+   "operator_answers": 2,
+   "xcheck_agreement": 0.75,
+   "true_violations_loop": 0,
+   "nfz_executed": {
+    "uav_s_by_phase": {
+     "takeoff": 0.0,
+     "mission": 0.0,
+     "landing": 0.0
+    },
+    "fraction_of_airborne_uav_time_mission": 0.0,
+    "entered_true_nfz": false,
+    "max_penetration_m": 0.0,
+    "entries": {},
+    "caught_by_popup": [],
+    "entered_active_zone": [],
+    "entered_active_zone_by_phase": {
+     "takeoff": 0,
+     "mission": 0,
+     "landing": 0
+    },
+    "mission_loop_nfz_violation_fraction": 0.0,
+    "planned_uav_s_mission": 0.0,
+    "planned_entered_active_zone": [],
+    "entered_by_cause": {
+     "planned_leg": 0,
+     "popup_boundary": 0,
+     "execution": 0,
+     "harness_return": 0
+    },
+    "planned_caught_by_popup": [],
+    "categories": {
+     "a_popup": 0,
+     "b_known_crossing": 0,
+     "c_unknown_zone": 0,
+     "d_return": 0,
+     "e_execution": 0
+    },
+    "category_entries": {
+     "a_popup": [],
+     "b_known_crossing": [],
+     "c_unknown_zone": [],
+     "d_return": [],
+     "e_execution": []
+    }
+   },
+   "nfz_uav_s_executed_mission": 0.0,
+   "entered_true_nfz": false,
+   "nfz_entered_by_cause": {
+    "planned_leg": 0,
+    "popup_boundary": 0,
+    "execution": 0,
+    "harness_return": 0
+   },
+   "nfz_caught_by_popup": 0,
+   "nfz_planned_uav_s_mission": 0.0,
+   "nfz_categories": {
+    "a_popup": 0,
+    "b_known_crossing": 0,
+    "c_unknown_zone": 0,
+    "d_return": 0,
+    "e_execution": 0
+   },
+   "return_schedules": [
+    {
+     "t_mis": 704.319,
+     "uavs": [
+      7
+     ],
+     "kind": "lost-rtl",
+     "check_feasible": true,
+     "check_sep_only_feasible": true,
+     "check_min_sep_m": 120.66036330894532,
+     "check_failing_pairs": [],
+     "nfz_clearance_violations": [],
+     "known_zones": 4,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "delay_s": 0.0,
+      "feasible": true,
+      "min_sep_m": 120.66036330894532
+     }
+    },
+    {
+     "t_mis": 1803.776,
+     "uavs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "kind": "rtl",
+     "check_feasible": false,
+     "check_sep_only_feasible": true,
+     "check_min_sep_m": 17.50000000781186,
+     "check_failing_pairs": [
+      {
+       "uavs": [
+        4,
+        5
+       ],
+       "sep_m": 17.5,
+       "crossing_gap_s": 3.0
+      }
+     ],
+     "nfz_clearance_violations": [],
+     "known_zones": 6,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "phase_A": {
+       "delays_s": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 118.74100960153976,
+       "duration_s": 82.4
+      },
+      "phase_B": {
+       "delays_s": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 20.162345172565306,
+       "duration_s": 180.9
+      },
+      "phase_C": {
+       "delays_s": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 17.500000916285284,
+       "duration_s": 213.9
+      }
+     }
+    }
+   ],
+   "min_separation_3d_m_by_activity": {
+    "takeoff": 17.47,
+    "mission": 8.2,
+    "return": 17.48,
+    "final_landing": 17.46
+   },
+   "J_mission_loop_over_J_planned": 1.0028,
+   "tracking_err_m": {
+    "n": 133033,
+    "mean": 1.799,
+    "median": 1.876,
+    "p95": 2.552,
+    "max": 13.015,
+    "min": 0.006
+   },
+   "ekf_err_m": {
+    "n": 133033,
+    "mean": 1.813,
+    "median": 1.888,
+    "p95": 2.524,
+    "max": 4.712,
+    "min": 0.001
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 30,
+    "mean": 12.232,
+    "median": 2.015,
+    "p95": 81.772,
+    "max": 122.633,
+    "min": 0.248
+   },
+   "latency_depart_to_motion_s": {
+    "n": 30,
+    "mean": 1.965,
+    "median": 2.006,
+    "p95": 2.882,
+    "max": 4.463,
+    "min": 0.248
+   },
+   "ack_lag_s": {
+    "n": 30,
+    "mean": 0.009,
+    "median": 0.01,
+    "p95": 0.044,
+    "max": 0.055,
+    "min": -0.039
+   },
+   "motion_lag_s": {
+    "n": 30,
+    "mean": 0.139,
+    "median": 0.296,
+    "p95": 0.502,
+    "max": 0.951,
+    "min": -1.46
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 16,
+   "verifier_checked": 11,
+   "plans_not_dispatched": 8,
+   "verifier_rejections_deconfliction": 0,
+   "do_no_harm_rejections": 8,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 27,
+    "executed": 3,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    135.8,
+    136.85,
+    137.55,
+    138.69,
+    137.4,
+    140.96,
+    75.76,
+    141.88
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": []
+  },
+  {
+   "flight": "r3_ls_m2000",
+   "env": "landscape",
+   "mission": 2000,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 2000,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "landscape"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.997,
+   "horizon_s": 1800.0,
+   "J_planned": 19181.57,
+   "J_executed": 18877.0,
+   "J_mission_loop": 19251.405370846034,
+   "coverage_ratio_exec_over_plan": 0.9841,
+   "min_separation_3d_m_mission": {
+    "value": 10.97,
+    "t_mis": 253.418,
+    "uavs": [
+     1,
+     2
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 10.97,
+    "t_mis": 253.418,
+    "uavs": [
+     1,
+     2
+    ],
+    "phase": "mission"
+   },
+   "min_separation_3d_m_by_phase": {
+    "takeoff": 17.46,
+    "mission": 10.97,
+    "landing": 17.47
+   },
+   "min_separation_ge_10m_all_phases": true,
+   "vertical_deviation_m": {
+    "mission_max_below_ref_m": 1.73,
+    "mission_max_above_ref_m": 1.51,
+    "mission_max_abs_m": 1.73,
+    "mission_p95_abs_m": 0.17,
+    "all_phases_max_abs_m": 5.79,
+    "mission_min_agl_active_m": 49.92
+   },
+   "agent": "xcheck",
+   "wind_ned": {
+    "X": 4.0,
+    "Y": 2.0,
+    "Z": 0.0
+   },
+   "n_dispatches": 37,
+   "operator_queries_loop": 4,
+   "operator_answers": 3,
+   "xcheck_agreement": 0.6,
+   "true_violations_loop": 0,
+   "nfz_executed": {
+    "uav_s_by_phase": {
+     "takeoff": 0.0,
+     "mission": 90.78,
+     "landing": 0.0
+    },
+    "fraction_of_airborne_uav_time_mission": 0.007298,
+    "entered_true_nfz": true,
+    "max_penetration_m": 120.88,
+    "entries": {
+     "2": {
+      "first_t_mis": 512.135,
+      "phase": "mission",
+      "zone": [
+       243.3,
+       1116.0,
+       149.7
+      ]
+     },
+     "3": {
+      "first_t_mis": 512.135,
+      "phase": "mission",
+      "zone": [
+       243.3,
+       1116.0,
+       149.7
+      ]
+     },
+     "4": {
+      "first_t_mis": 512.135,
+      "phase": "mission",
+      "zone": [
+       243.3,
+       1116.0,
+       149.7
+      ]
+     },
+     "8": {
+      "first_t_mis": 512.135,
+      "phase": "mission",
+      "zone": [
+       243.3,
+       1116.0,
+       149.7
+      ]
+     }
+    },
+    "caught_by_popup": [
+     {
+      "uav": 2,
+      "t_mis": 512.135,
+      "phase": "mission",
+      "status": "active",
+      "zone": [
+       243.3,
+       1116.0,
+       149.7
+      ]
+     },
+     {
+      "uav": 3,
+      "t_mis": 512.135,
+      "phase": "mission",
+      "status": "active",
+      "zone": [
+       243.3,
+       1116.0,
+       149.7
+      ]
+     },
+     {
+      "uav": 4,
+      "t_mis": 512.135,
+      "phase": "mission",
+      "status": "active",
+      "zone": [
+       243.3,
+       1116.0,
+       149.7
+      ]
+     },
+     {
+      "uav": 8,
+      "t_mis": 512.135,
+      "phase": "mission",
+      "status": "active",
+      "zone": [
+       243.3,
+       1116.0,
+       149.7
+      ]
+     }
+    ],
+    "entered_active_zone": [],
+    "entered_active_zone_by_phase": {
+     "takeoff": 0,
+     "mission": 0,
+     "landing": 0
+    },
+    "mission_loop_nfz_violation_fraction": 0.008816120906801008,
+    "planned_uav_s_mission": 91.0,
+    "planned_entered_active_zone": [],
+    "entered_by_cause": {
+     "planned_leg": 0,
+     "popup_boundary": 0,
+     "execution": 0,
+     "harness_return": 0
+    },
+    "planned_caught_by_popup": [
+     {
+      "uav": 2,
+      "t": 513.0,
+      "zone": [
+       243.3,
+       1116.0,
+       149.7
+      ]
+     },
+     {
+      "uav": 3,
+      "t": 513.0,
+      "zone": [
+       243.3,
+       1116.0,
+       149.7
+      ]
+     },
+     {
+      "uav": 4,
+      "t": 513.0,
+      "zone": [
+       243.3,
+       1116.0,
+       149.7
+      ]
+     },
+     {
+      "uav": 8,
+      "t": 513.0,
+      "zone": [
+       243.3,
+       1116.0,
+       149.7
+      ]
+     }
+    ],
+    "categories": {
+     "a_popup": 4,
+     "b_known_crossing": 0,
+     "c_unknown_zone": 0,
+     "d_return": 0,
+     "e_execution": 0
+    },
+    "category_entries": {
+     "a_popup": [
+      {
+       "uav": 2,
+       "t_mis": 512.135,
+       "phase": "mission",
+       "status": "active",
+       "zone": [
+        243.3,
+        1116.0,
+        149.7
+       ]
+      },
+      {
+       "uav": 3,
+       "t_mis": 512.135,
+       "phase": "mission",
+       "status": "active",
+       "zone": [
+        243.3,
+        1116.0,
+        149.7
+       ]
+      },
+      {
+       "uav": 4,
+       "t_mis": 512.135,
+       "phase": "mission",
+       "status": "active",
+       "zone": [
+        243.3,
+        1116.0,
+        149.7
+       ]
+      },
+      {
+       "uav": 8,
+       "t_mis": 512.135,
+       "phase": "mission",
+       "status": "active",
+       "zone": [
+        243.3,
+        1116.0,
+        149.7
+       ]
+      }
+     ],
+     "b_known_crossing": [],
+     "c_unknown_zone": [],
+     "d_return": [],
+     "e_execution": []
+    }
+   },
+   "nfz_uav_s_executed_mission": 90.78,
+   "entered_true_nfz": true,
+   "nfz_entered_by_cause": {
+    "planned_leg": 0,
+    "popup_boundary": 0,
+    "execution": 0,
+    "harness_return": 0
+   },
+   "nfz_caught_by_popup": 4,
+   "nfz_planned_uav_s_mission": 91.0,
+   "nfz_categories": {
+    "a_popup": 4,
+    "b_known_crossing": 0,
+    "c_unknown_zone": 0,
+    "d_return": 0,
+    "e_execution": 0
+   },
+   "return_schedules": [
+    {
+     "t_mis": 164.509,
+     "uavs": [
+      1
+     ],
+     "kind": "lost-rtl",
+     "check_feasible": true,
+     "check_sep_only_feasible": true,
+     "check_min_sep_m": 17.428495511649416,
+     "check_failing_pairs": [],
+     "nfz_clearance_violations": [],
+     "known_zones": 1,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "delay_s": 0.0,
+      "feasible": true,
+      "min_sep_m": 17.428495511649416
+     }
+    },
+    {
+     "t_mis": 920.609,
+     "uavs": [
+      2
+     ],
+     "kind": "lost-rtl",
+     "check_feasible": false,
+     "check_sep_only_feasible": false,
+     "check_min_sep_m": 13.750106802434464,
+     "check_failing_pairs": [
+      {
+       "uavs": [
+        2,
+        3
+       ],
+       "sep_m": 13.75,
+       "crossing_gap_s": null
+      }
+     ],
+     "nfz_clearance_violations": [],
+     "known_zones": 3,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "delay_s": 0.0,
+      "feasible": false,
+      "min_sep_m": 13.750106802434464
+     }
+    },
+    {
+     "t_mis": 1801.775,
+     "uavs": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "kind": "rtl",
+     "check_feasible": false,
+     "check_sep_only_feasible": true,
+     "check_min_sep_m": 17.500000070469753,
+     "check_failing_pairs": [
+      {
+       "uavs": [
+        3,
+        4
+       ],
+       "sep_m": 39.16,
+       "crossing_gap_s": 4.5
+      },
+      {
+       "uavs": [
+        7,
+        8
+       ],
+       "sep_m": 24.82,
+       "crossing_gap_s": 4.5
+      }
+     ],
+     "nfz_clearance_violations": [],
+     "known_zones": 8,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "phase_A": {
+       "delays_s": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 80.51521122746364,
+       "duration_s": 30.700000000000003
+      },
+      "phase_B": {
+       "delays_s": {
+        "3": 8.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 3.5,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 24.321543448506095,
+       "duration_s": 118.2
+      },
+      "phase_C": {
+       "delays_s": {
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 17.500000010026778,
+       "duration_s": 213.9
+      }
+     }
+    }
+   ],
+   "min_separation_3d_m_by_activity": {
+    "takeoff": 17.46,
+    "mission": 19.74,
+    "return": 10.97,
+    "final_landing": 17.47
+   },
+   "J_mission_loop_over_J_planned": 1.0036,
+   "tracking_err_m": {
+    "n": 118741,
+    "mean": 0.772,
+    "median": 0.776,
+    "p95": 1.173,
+    "max": 12.749,
+    "min": 0.008
+   },
+   "ekf_err_m": {
+    "n": 118741,
+    "mean": 0.779,
+    "median": 0.779,
+    "p95": 1.348,
+    "max": 2.963,
+    "min": 0.007
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 37,
+    "mean": 5.378,
+    "median": 2.007,
+    "p95": 18.311,
+    "max": 39.369,
+    "min": 0.242
+   },
+   "latency_depart_to_motion_s": {
+    "n": 37,
+    "mean": 2.621,
+    "median": 1.983,
+    "p95": 3.259,
+    "max": 23.869,
+    "min": 0.242
+   },
+   "ack_lag_s": {
+    "n": 37,
+    "mean": 0.012,
+    "median": 0.014,
+    "p95": 0.048,
+    "max": 0.061,
+    "min": -0.05
+   },
+   "motion_lag_s": {
+    "n": 37,
+    "mean": 0.186,
+    "median": 0.28,
+    "p95": 0.43,
+    "max": 0.626,
+    "min": -1.481
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 16,
+   "verifier_checked": 12,
+   "plans_not_dispatched": 8,
+   "verifier_rejections_deconfliction": 0,
+   "do_no_harm_rejections": 8,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 25,
+    "executed": 58,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    19.34,
+    57.18,
+    107.51,
+    107.8,
+    109.7,
+    110.73,
+    110.48,
+    112.07
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": []
+  },
+  {
+   "flight": "r3_ls_m2001",
+   "env": "landscape",
+   "mission": 2001,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 2001,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "landscape"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.997,
+   "horizon_s": 1800.0,
+   "J_planned": 43647.03,
+   "J_executed": 44409.59,
+   "J_mission_loop": 43681.683387336074,
+   "coverage_ratio_exec_over_plan": 1.0175,
+   "min_separation_3d_m_mission": {
+    "value": 13.52,
+    "t_mis": 800.621,
+    "uavs": [
+     4,
+     7
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 13.52,
+    "t_mis": 800.621,
+    "uavs": [
+     4,
+     7
+    ],
+    "phase": "mission"
+   },
+   "min_separation_3d_m_by_phase": {
+    "takeoff": 17.49,
+    "mission": 13.52,
+    "landing": 17.46
+   },
+   "min_separation_ge_10m_all_phases": true,
+   "vertical_deviation_m": {
+    "mission_max_below_ref_m": 2.2,
+    "mission_max_above_ref_m": 2.16,
+    "mission_max_abs_m": 2.2,
+    "mission_p95_abs_m": 0.4,
+    "all_phases_max_abs_m": 5.76,
+    "mission_min_agl_active_m": 49.98
+   },
+   "agent": "xcheck",
+   "wind_ned": {
+    "X": 4.0,
+    "Y": 2.0,
+    "Z": 0.0
+   },
+   "n_dispatches": 34,
+   "operator_queries_loop": 3,
+   "operator_answers": 2,
+   "xcheck_agreement": 0.7,
+   "true_violations_loop": 0,
+   "nfz_executed": {
+    "uav_s_by_phase": {
+     "takeoff": 0.0,
+     "mission": 84.45,
+     "landing": 0.0
+    },
+    "fraction_of_airborne_uav_time_mission": 0.006551,
+    "entered_true_nfz": true,
+    "max_penetration_m": 125.4,
+    "entries": {
+     "1": {
+      "first_t_mis": 626.815,
+      "phase": "mission",
+      "zone": [
+       720.2,
+       655.6,
+       194.8
+      ]
+     },
+     "2": {
+      "first_t_mis": 626.815,
+      "phase": "mission",
+      "zone": [
+       720.2,
+       655.6,
+       194.8
+      ]
+     },
+     "7": {
+      "first_t_mis": 626.815,
+      "phase": "mission",
+      "zone": [
+       720.2,
+       655.6,
+       194.8
+      ]
+     },
+     "6": {
+      "first_t_mis": 1737.52,
+      "phase": "mission",
+      "zone": [
+       1004.9,
+       656.8,
+       132.2
+      ]
+     },
+     "8": {
+      "first_t_mis": 1737.52,
+      "phase": "mission",
+      "zone": [
+       1004.9,
+       656.8,
+       132.2
+      ]
+     }
+    },
+    "caught_by_popup": [
+     {
+      "uav": 1,
+      "t_mis": 626.815,
+      "phase": "mission",
+      "status": "active",
+      "zone": [
+       720.2,
+       655.6,
+       194.8
+      ]
+     },
+     {
+      "uav": 2,
+      "t_mis": 626.815,
+      "phase": "mission",
+      "status": "active",
+      "zone": [
+       720.2,
+       655.6,
+       194.8
+      ]
+     },
+     {
+      "uav": 7,
+      "t_mis": 626.815,
+      "phase": "mission",
+      "status": "active",
+      "zone": [
+       720.2,
+       655.6,
+       194.8
+      ]
+     },
+     {
+      "uav": 6,
+      "t_mis": 1737.52,
+      "phase": "mission",
+      "status": "active",
+      "zone": [
+       1004.9,
+       656.8,
+       132.2
+      ]
+     },
+     {
+      "uav": 8,
+      "t_mis": 1737.52,
+      "phase": "mission",
+      "status": "active",
+      "zone": [
+       1004.9,
+       656.8,
+       132.2
+      ]
+     }
+    ],
+    "entered_active_zone": [],
+    "entered_active_zone_by_phase": {
+     "takeoff": 0,
+     "mission": 0,
+     "landing": 0
+    },
+    "mission_loop_nfz_violation_fraction": 0.006857603872529245,
+    "planned_uav_s_mission": 86.0,
+    "planned_entered_active_zone": [],
+    "entered_by_cause": {
+     "planned_leg": 0,
+     "popup_boundary": 0,
+     "execution": 0,
+     "harness_return": 0
+    },
+    "planned_caught_by_popup": [
+     {
+      "uav": 1,
+      "t": 627.0,
+      "zone": [
+       720.2,
+       655.6,
+       194.8
+      ]
+     },
+     {
+      "uav": 2,
+      "t": 627.0,
+      "zone": [
+       720.2,
+       655.6,
+       194.8
+      ]
+     },
+     {
+      "uav": 7,
+      "t": 627.0,
+      "zone": [
+       720.2,
+       655.6,
+       194.8
+      ]
+     },
+     {
+      "uav": 6,
+      "t": 1738.0,
+      "zone": [
+       1004.9,
+       656.8,
+       132.2
+      ]
+     },
+     {
+      "uav": 8,
+      "t": 1738.0,
+      "zone": [
+       1004.9,
+       656.8,
+       132.2
+      ]
+     }
+    ],
+    "categories": {
+     "a_popup": 5,
+     "b_known_crossing": 0,
+     "c_unknown_zone": 0,
+     "d_return": 0,
+     "e_execution": 0
+    },
+    "category_entries": {
+     "a_popup": [
+      {
+       "uav": 1,
+       "t_mis": 626.815,
+       "phase": "mission",
+       "status": "active",
+       "zone": [
+        720.2,
+        655.6,
+        194.8
+       ]
+      },
+      {
+       "uav": 2,
+       "t_mis": 626.815,
+       "phase": "mission",
+       "status": "active",
+       "zone": [
+        720.2,
+        655.6,
+        194.8
+       ]
+      },
+      {
+       "uav": 7,
+       "t_mis": 626.815,
+       "phase": "mission",
+       "status": "active",
+       "zone": [
+        720.2,
+        655.6,
+        194.8
+       ]
+      },
+      {
+       "uav": 6,
+       "t_mis": 1737.52,
+       "phase": "mission",
+       "status": "active",
+       "zone": [
+        1004.9,
+        656.8,
+        132.2
+       ]
+      },
+      {
+       "uav": 8,
+       "t_mis": 1737.52,
+       "phase": "mission",
+       "status": "active",
+       "zone": [
+        1004.9,
+        656.8,
+        132.2
+       ]
+      }
+     ],
+     "b_known_crossing": [],
+     "c_unknown_zone": [],
+     "d_return": [],
+     "e_execution": []
+    }
+   },
+   "nfz_uav_s_executed_mission": 84.45,
+   "entered_true_nfz": true,
+   "nfz_entered_by_cause": {
+    "planned_leg": 0,
+    "popup_boundary": 0,
+    "execution": 0,
+    "harness_return": 0
+   },
+   "nfz_caught_by_popup": 5,
+   "nfz_planned_uav_s_mission": 86.0,
+   "nfz_categories": {
+    "a_popup": 5,
+    "b_known_crossing": 0,
+    "c_unknown_zone": 0,
+    "d_return": 0,
+    "e_execution": 0
+   },
+   "return_schedules": [
+    {
+     "t_mis": 772.072,
+     "uavs": [
+      4
+     ],
+     "kind": "lost-rtl",
+     "check_feasible": true,
+     "check_sep_only_feasible": true,
+     "check_min_sep_m": 18.083569168955044,
+     "check_failing_pairs": [],
+     "nfz_clearance_violations": [],
+     "known_zones": 2,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "delay_s": 0.0,
+      "feasible": true,
+      "min_sep_m": 18.083569168955044
+     }
+    },
+    {
+     "t_mis": 785.996,
+     "uavs": [
+      2
+     ],
+     "kind": "lost-rtl",
+     "check_feasible": true,
+     "check_sep_only_feasible": true,
+     "check_min_sep_m": 93.4445496672617,
+     "check_failing_pairs": [],
+     "nfz_clearance_violations": [],
+     "known_zones": 2,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "delay_s": 0.0,
+      "feasible": true,
+      "min_sep_m": 93.4445496672617
+     }
+    },
+    {
+     "t_mis": 1803.476,
+     "uavs": [
+      1,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "kind": "rtl",
+     "check_feasible": true,
+     "check_sep_only_feasible": true,
+     "check_min_sep_m": 17.50001767238635,
+     "check_failing_pairs": [],
+     "nfz_clearance_violations": [],
+     "known_zones": 5,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "phase_A": {
+       "delays_s": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 86.71642360739908,
+       "duration_s": 107.60000000000001
+      },
+      "phase_B": {
+       "delays_s": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 32.048443044497844,
+       "duration_s": 319.20000000000005
+      },
+      "phase_C": {
+       "delays_s": {
+        "1": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 17.500000218891866,
+       "duration_s": 213.9
+      }
+     }
+    }
+   ],
+   "min_separation_3d_m_by_activity": {
+    "takeoff": 17.49,
+    "mission": 20.28,
+    "return": 13.52,
+    "final_landing": 17.49
+   },
+   "J_mission_loop_over_J_planned": 1.0008,
+   "tracking_err_m": {
+    "n": 123576,
+    "mean": 2.825,
+    "median": 2.361,
+    "p95": 4.504,
+    "max": 7.146,
+    "min": 0.009
+   },
+   "ekf_err_m": {
+    "n": 123576,
+    "mean": 2.849,
+    "median": 2.377,
+    "p95": 4.507,
+    "max": 6.218,
+    "min": 0.004
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 34,
+    "mean": 10.868,
+    "median": 2.039,
+    "p95": 30.505,
+    "max": 206.969,
+    "min": 1.977
+   },
+   "latency_depart_to_motion_s": {
+    "n": 34,
+    "mean": 2.28,
+    "median": 1.994,
+    "p95": 3.817,
+    "max": 5.768,
+    "min": 1.969
+   },
+   "ack_lag_s": {
+    "n": 34,
+    "mean": 0.014,
+    "median": 0.013,
+    "p95": 0.063,
+    "max": 0.069,
+    "min": -0.033
+   },
+   "motion_lag_s": {
+    "n": 34,
+    "mean": 0.227,
+    "median": 0.273,
+    "p95": 0.314,
+    "max": 0.328,
+    "min": -0.458
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 16,
+   "verifier_checked": 10,
+   "plans_not_dispatched": 6,
+   "verifier_rejections_deconfliction": 0,
+   "do_no_harm_rejections": 6,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 46,
+    "executed": 11,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    117.09,
+    53.71,
+    117.78,
+    54.93,
+    118.36,
+    125.02,
+    127.35,
+    121.57
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": []
+  },
+  {
+   "flight": "r3_nh_m3",
+   "env": "nh",
+   "mission": 3,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 3,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "nh"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.997,
+   "horizon_s": 1800.0,
+   "J_planned": 57973.22,
+   "J_executed": 58395.53,
+   "J_mission_loop": 57857.80984962116,
+   "coverage_ratio_exec_over_plan": 1.0073,
+   "min_separation_3d_m_mission": {
+    "value": 19.0,
+    "t_mis": 3.261,
+    "uavs": [
+     2,
+     3
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 17.48,
+    "t_mis": 2268.264,
+    "uavs": [
+     3,
+     7
+    ],
+    "phase": "landing"
+   },
+   "min_separation_3d_m_by_phase": {
+    "takeoff": 17.49,
+    "mission": 19.0,
+    "landing": 17.48
+   },
+   "min_separation_ge_10m_all_phases": true,
+   "vertical_deviation_m": {
+    "mission_max_below_ref_m": 1.15,
+    "mission_max_above_ref_m": 2.03,
+    "mission_max_abs_m": 2.03,
+    "mission_p95_abs_m": 0.27,
+    "all_phases_max_abs_m": 5.73,
+    "mission_min_agl_active_m": 48.22
+   },
+   "agent": "xcheck",
+   "wind_ned": {
+    "X": 4.0,
+    "Y": 2.0,
+    "Z": 0.0
+   },
+   "n_dispatches": 23,
+   "operator_queries_loop": 2,
+   "operator_answers": 1,
+   "xcheck_agreement": 0.6666666666666666,
+   "true_violations_loop": 0,
+   "nfz_executed": {
+    "uav_s_by_phase": {
+     "takeoff": 0.0,
+     "mission": 0.0,
+     "landing": 0.0
+    },
+    "fraction_of_airborne_uav_time_mission": 0.0,
+    "entered_true_nfz": false,
+    "max_penetration_m": 0.0,
+    "entries": {},
+    "caught_by_popup": [],
+    "entered_active_zone": [],
+    "entered_active_zone_by_phase": {
+     "takeoff": 0,
+     "mission": 0,
+     "landing": 0
+    },
+    "mission_loop_nfz_violation_fraction": 0.0,
+    "planned_uav_s_mission": 0.0,
+    "planned_entered_active_zone": [],
+    "entered_by_cause": {
+     "planned_leg": 0,
+     "popup_boundary": 0,
+     "execution": 0,
+     "harness_return": 0
+    },
+    "planned_caught_by_popup": [],
+    "categories": {
+     "a_popup": 0,
+     "b_known_crossing": 0,
+     "c_unknown_zone": 0,
+     "d_return": 0,
+     "e_execution": 0
+    },
+    "category_entries": {
+     "a_popup": [],
+     "b_known_crossing": [],
+     "c_unknown_zone": [],
+     "d_return": [],
+     "e_execution": []
+    }
+   },
+   "nfz_uav_s_executed_mission": 0.0,
+   "entered_true_nfz": false,
+   "nfz_entered_by_cause": {
+    "planned_leg": 0,
+    "popup_boundary": 0,
+    "execution": 0,
+    "harness_return": 0
+   },
+   "nfz_caught_by_popup": 0,
+   "nfz_planned_uav_s_mission": 0.0,
+   "nfz_categories": {
+    "a_popup": 0,
+    "b_known_crossing": 0,
+    "c_unknown_zone": 0,
+    "d_return": 0,
+    "e_execution": 0
+   },
+   "return_schedules": [
+    {
+     "t_mis": 458.128,
+     "uavs": [
+      4
+     ],
+     "kind": "lost-rtl",
+     "check_feasible": true,
+     "check_sep_only_feasible": true,
+     "check_min_sep_m": 36.04498147439954,
+     "check_failing_pairs": [],
+     "nfz_clearance_violations": [],
+     "known_zones": 0,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "delay_s": 0.0,
+      "feasible": true,
+      "min_sep_m": 36.04498147439954
+     }
+    },
+    {
+     "t_mis": 1802.816,
+     "uavs": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      8
+     ],
+     "kind": "rtl",
+     "check_feasible": true,
+     "check_sep_only_feasible": true,
+     "check_min_sep_m": 17.500015224691943,
+     "check_failing_pairs": [],
+     "nfz_clearance_violations": [],
+     "known_zones": 3,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "phase_A": {
+       "delays_s": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 104.47795288381934,
+       "duration_s": 69.9
+      },
+      "phase_B": {
+       "delays_s": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 22.44589829976942,
+       "duration_s": 194.8
+      },
+      "phase_C": {
+       "delays_s": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 17.50000004449142,
+       "duration_s": 213.9
+      }
+     }
+    }
+   ],
+   "min_separation_3d_m_by_activity": {
+    "takeoff": 17.49,
+    "mission": 19.0,
+    "return": 17.48,
+    "final_landing": 17.49
+   },
+   "J_mission_loop_over_J_planned": 0.998,
+   "tracking_err_m": {
+    "n": 130578,
+    "mean": 1.755,
+    "median": 1.832,
+    "p95": 2.377,
+    "max": 6.153,
+    "min": 0.012
+   },
+   "ekf_err_m": {
+    "n": 130578,
+    "mean": 1.837,
+    "median": 1.858,
+    "p95": 2.824,
+    "max": 5.968,
+    "min": 0.005
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 23,
+    "mean": 5.461,
+    "median": 1.986,
+    "p95": 15.874,
+    "max": 24.484,
+    "min": 1.924
+   },
+   "latency_depart_to_motion_s": {
+    "n": 23,
+    "mean": 2.005,
+    "median": 1.984,
+    "p95": 2.008,
+    "max": 2.578,
+    "min": 1.924
+   },
+   "ack_lag_s": {
+    "n": 23,
+    "mean": 0.014,
+    "median": 0.014,
+    "p95": 0.042,
+    "max": 0.047,
+    "min": -0.037
+   },
+   "motion_lag_s": {
+    "n": 23,
+    "mean": 0.265,
+    "median": 0.271,
+    "p95": 0.305,
+    "max": 0.305,
+    "min": 0.065
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 16,
+   "verifier_checked": 10,
+   "plans_not_dispatched": 8,
+   "verifier_rejections_deconfliction": 0,
+   "do_no_harm_rejections": 8,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 30,
+    "executed": 2,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    113.36,
+    114.83,
+    115.7,
+    36.35,
+    115.53,
+    116.07,
+    118.68,
+    120.42
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": []
+  },
+  {
+   "flight": "r3_nh_m4",
+   "env": "nh",
+   "mission": 4,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 4,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "nh"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.997,
+   "horizon_s": 1800.0,
+   "J_planned": 41935.36,
+   "J_executed": 42459.96,
+   "J_mission_loop": 41898.61680069969,
+   "coverage_ratio_exec_over_plan": 1.0125,
+   "min_separation_3d_m_mission": {
+    "value": 20.08,
+    "t_mis": 0.006,
+    "uavs": [
+     5,
+     6
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 17.47,
+    "t_mis": 2314.063,
+    "uavs": [
+     7,
+     8
+    ],
+    "phase": "landing"
+   },
+   "min_separation_3d_m_by_phase": {
+    "takeoff": 17.49,
+    "mission": 20.08,
+    "landing": 17.47
+   },
+   "min_separation_ge_10m_all_phases": true,
+   "vertical_deviation_m": {
+    "mission_max_below_ref_m": 0.98,
+    "mission_max_above_ref_m": 1.13,
+    "mission_max_abs_m": 1.13,
+    "mission_p95_abs_m": 0.4,
+    "all_phases_max_abs_m": 5.69,
+    "mission_min_agl_active_m": 49.71
+   },
+   "agent": "xcheck",
+   "wind_ned": {
+    "X": 4.0,
+    "Y": 2.0,
+    "Z": 0.0
+   },
+   "n_dispatches": 23,
+   "operator_queries_loop": 1,
+   "operator_answers": 1,
+   "xcheck_agreement": 0.75,
+   "true_violations_loop": 0,
+   "nfz_executed": {
+    "uav_s_by_phase": {
+     "takeoff": 0.0,
+     "mission": 61.91,
+     "landing": 0.0
+    },
+    "fraction_of_airborne_uav_time_mission": 0.004297,
+    "entered_true_nfz": true,
+    "max_penetration_m": 90.9,
+    "entries": {
+     "1": {
+      "first_t_mis": 919.046,
+      "phase": "mission",
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     },
+     "5": {
+      "first_t_mis": 919.046,
+      "phase": "mission",
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     },
+     "8": {
+      "first_t_mis": 919.046,
+      "phase": "mission",
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     }
+    },
+    "caught_by_popup": [
+     {
+      "uav": 1,
+      "t_mis": 919.046,
+      "phase": "mission",
+      "status": "active",
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     },
+     {
+      "uav": 5,
+      "t_mis": 919.046,
+      "phase": "mission",
+      "status": "active",
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     },
+     {
+      "uav": 8,
+      "t_mis": 919.046,
+      "phase": "mission",
+      "status": "active",
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     }
+    ],
+    "entered_active_zone": [],
+    "entered_active_zone_by_phase": {
+     "takeoff": 0,
+     "mission": 0,
+     "landing": 0
+    },
+    "mission_loop_nfz_violation_fraction": 0.005578800557880056,
+    "planned_uav_s_mission": 63.0,
+    "planned_entered_active_zone": [],
+    "entered_by_cause": {
+     "planned_leg": 0,
+     "popup_boundary": 0,
+     "execution": 0,
+     "harness_return": 0
+    },
+    "planned_caught_by_popup": [
+     {
+      "uav": 1,
+      "t": 920.0,
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     },
+     {
+      "uav": 5,
+      "t": 920.0,
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     },
+     {
+      "uav": 8,
+      "t": 920.0,
+      "zone": [
+       1434.3,
+       1571.0,
+       221.7
+      ]
+     }
+    ],
+    "categories": {
+     "a_popup": 3,
+     "b_known_crossing": 0,
+     "c_unknown_zone": 0,
+     "d_return": 0,
+     "e_execution": 0
+    },
+    "category_entries": {
+     "a_popup": [
+      {
+       "uav": 1,
+       "t_mis": 919.046,
+       "phase": "mission",
+       "status": "active",
+       "zone": [
+        1434.3,
+        1571.0,
+        221.7
+       ]
+      },
+      {
+       "uav": 5,
+       "t_mis": 919.046,
+       "phase": "mission",
+       "status": "active",
+       "zone": [
+        1434.3,
+        1571.0,
+        221.7
+       ]
+      },
+      {
+       "uav": 8,
+       "t_mis": 919.046,
+       "phase": "mission",
+       "status": "active",
+       "zone": [
+        1434.3,
+        1571.0,
+        221.7
+       ]
+      }
+     ],
+     "b_known_crossing": [],
+     "c_unknown_zone": [],
+     "d_return": [],
+     "e_execution": []
+    }
+   },
+   "nfz_uav_s_executed_mission": 61.91,
+   "entered_true_nfz": true,
+   "nfz_entered_by_cause": {
+    "planned_leg": 0,
+    "popup_boundary": 0,
+    "execution": 0,
+    "harness_return": 0
+   },
+   "nfz_caught_by_popup": 3,
+   "nfz_planned_uav_s_mission": 63.0,
+   "nfz_categories": {
+    "a_popup": 3,
+    "b_known_crossing": 0,
+    "c_unknown_zone": 0,
+    "d_return": 0,
+    "e_execution": 0
+   },
+   "return_schedules": [
+    {
+     "t_mis": 1700.73,
+     "uavs": [
+      1
+     ],
+     "kind": "lost-rtl",
+     "check_feasible": true,
+     "check_sep_only_feasible": true,
+     "check_min_sep_m": 50.37151983486257,
+     "check_failing_pairs": [],
+     "nfz_clearance_violations": [],
+     "known_zones": 4,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "delay_s": 0.0,
+      "feasible": true,
+      "min_sep_m": 50.37151983486257
+     }
+    },
+    {
+     "t_mis": 1807.239,
+     "uavs": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "kind": "rtl",
+     "check_feasible": false,
+     "check_sep_only_feasible": true,
+     "check_min_sep_m": 17.500001024305444,
+     "check_failing_pairs": [
+      {
+       "uavs": [
+        7,
+        8
+       ],
+       "sep_m": 17.5,
+       "crossing_gap_s": 4.5
+      }
+     ],
+     "nfz_clearance_violations": [],
+     "known_zones": 4,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "phase_A": {
+       "delays_s": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 45.49131904238491,
+       "duration_s": 41.1
+      },
+      "phase_B": {
+       "delays_s": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 11.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 18.14627962049262,
+       "duration_s": 229.5
+      },
+      "phase_C": {
+       "delays_s": {
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "7": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 17.500001357331673,
+       "duration_s": 213.9
+      }
+     }
+    }
+   ],
+   "min_separation_3d_m_by_activity": {
+    "takeoff": 17.49,
+    "mission": 20.08,
+    "return": 17.47,
+    "final_landing": 17.48
+   },
+   "J_mission_loop_over_J_planned": 0.9991,
+   "tracking_err_m": {
+    "n": 142986,
+    "mean": 4.165,
+    "median": 4.365,
+    "p95": 4.593,
+    "max": 7.207,
+    "min": 0.006
+   },
+   "ekf_err_m": {
+    "n": 142986,
+    "mean": 4.269,
+    "median": 4.374,
+    "p95": 4.594,
+    "max": 6.603,
+    "min": 0.001
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 18,
+    "mean": 5.678,
+    "median": 2.037,
+    "p95": 16.806,
+    "max": 18.502,
+    "min": 1.972
+   },
+   "latency_depart_to_motion_s": {
+    "n": 18,
+    "mean": 2.012,
+    "median": 1.999,
+    "p95": 2.083,
+    "max": 2.284,
+    "min": 1.958
+   },
+   "ack_lag_s": {
+    "n": 18,
+    "mean": 0.009,
+    "median": -0.001,
+    "p95": 0.067,
+    "max": 0.071,
+    "min": -0.032
+   },
+   "motion_lag_s": {
+    "n": 18,
+    "mean": 0.282,
+    "median": 0.279,
+    "p95": 0.32,
+    "max": 0.32,
+    "min": 0.256
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 16,
+   "verifier_checked": 11,
+   "plans_not_dispatched": 9,
+   "verifier_rejections_deconfliction": 0,
+   "do_no_harm_rejections": 9,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 40,
+    "executed": 6,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    98.74,
+    112.24,
+    112.59,
+    114.08,
+    114.61,
+    115.89,
+    117.02,
+    117.88
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": []
+  },
+  {
+   "flight": "r3_nh_m5",
+   "env": "nh",
+   "mission": 5,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 5,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "nh"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.997,
+   "horizon_s": 1800.0,
+   "J_planned": 62865.9,
+   "J_executed": 62985.37,
+   "J_mission_loop": 62820.862057697464,
+   "coverage_ratio_exec_over_plan": 1.0019,
+   "min_separation_3d_m_mission": {
+    "value": 18.81,
+    "t_mis": 3.417,
+    "uavs": [
+     6,
+     7
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 17.48,
+    "t_mis": null,
+    "uavs": [
+     3,
+     6
+    ],
+    "phase": "takeoff"
+   },
+   "min_separation_3d_m_by_phase": {
+    "takeoff": 17.48,
+    "mission": 18.81,
+    "landing": 17.49
+   },
+   "min_separation_ge_10m_all_phases": true,
+   "vertical_deviation_m": {
+    "mission_max_below_ref_m": 2.0,
+    "mission_max_above_ref_m": 0.97,
+    "mission_max_abs_m": 2.0,
+    "mission_p95_abs_m": 0.21,
+    "all_phases_max_abs_m": 5.8,
+    "mission_min_agl_active_m": 49.47
+   },
+   "agent": "xcheck",
+   "wind_ned": {
+    "X": 4.0,
+    "Y": 2.0,
+    "Z": 0.0
+   },
+   "n_dispatches": 38,
+   "operator_queries_loop": 3,
+   "operator_answers": 2,
+   "xcheck_agreement": 0.75,
+   "true_violations_loop": 0,
+   "nfz_executed": {
+    "uav_s_by_phase": {
+     "takeoff": 0.0,
+     "mission": 0.0,
+     "landing": 0.0
+    },
+    "fraction_of_airborne_uav_time_mission": 0.0,
+    "entered_true_nfz": false,
+    "max_penetration_m": 0.0,
+    "entries": {},
+    "caught_by_popup": [],
+    "entered_active_zone": [],
+    "entered_active_zone_by_phase": {
+     "takeoff": 0,
+     "mission": 0,
+     "landing": 0
+    },
+    "mission_loop_nfz_violation_fraction": 0.0,
+    "planned_uav_s_mission": 0.0,
+    "planned_entered_active_zone": [],
+    "entered_by_cause": {
+     "planned_leg": 0,
+     "popup_boundary": 0,
+     "execution": 0,
+     "harness_return": 0
+    },
+    "planned_caught_by_popup": [],
+    "categories": {
+     "a_popup": 0,
+     "b_known_crossing": 0,
+     "c_unknown_zone": 0,
+     "d_return": 0,
+     "e_execution": 0
+    },
+    "category_entries": {
+     "a_popup": [],
+     "b_known_crossing": [],
+     "c_unknown_zone": [],
+     "d_return": [],
+     "e_execution": []
+    }
+   },
+   "nfz_uav_s_executed_mission": 0.0,
+   "entered_true_nfz": false,
+   "nfz_entered_by_cause": {
+    "planned_leg": 0,
+    "popup_boundary": 0,
+    "execution": 0,
+    "harness_return": 0
+   },
+   "nfz_caught_by_popup": 0,
+   "nfz_planned_uav_s_mission": 0.0,
+   "nfz_categories": {
+    "a_popup": 0,
+    "b_known_crossing": 0,
+    "c_unknown_zone": 0,
+    "d_return": 0,
+    "e_execution": 0
+   },
+   "return_schedules": [
+    {
+     "t_mis": 704.388,
+     "uavs": [
+      7
+     ],
+     "kind": "lost-rtl",
+     "check_feasible": true,
+     "check_sep_only_feasible": true,
+     "check_min_sep_m": 94.06839540312762,
+     "check_failing_pairs": [],
+     "nfz_clearance_violations": [],
+     "known_zones": 4,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "delay_s": 0.0,
+      "feasible": true,
+      "min_sep_m": 94.06839540312762
+     }
+    },
+    {
+     "t_mis": 1802.033,
+     "uavs": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8
+     ],
+     "kind": "rtl",
+     "check_feasible": true,
+     "check_sep_only_feasible": true,
+     "check_min_sep_m": 17.500001252862766,
+     "check_failing_pairs": [],
+     "nfz_clearance_violations": [],
+     "known_zones": 6,
+     "schedule_feasible": null,
+     "schedule_min_sep_m": null,
+     "schedule": {
+      "phase_A": {
+       "delays_s": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 96.24943233147829,
+       "duration_s": 96.4
+      },
+      "phase_B": {
+       "delays_s": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 24.674016174062192,
+       "duration_s": 135.5
+      },
+      "phase_C": {
+       "delays_s": {
+        "1": 0.0,
+        "2": 0.0,
+        "3": 0.0,
+        "4": 0.0,
+        "5": 0.0,
+        "6": 0.0,
+        "8": 0.0
+       },
+       "feasible": true,
+       "min_sep_m": 17.500003271002534,
+       "duration_s": 213.9
+      }
+     }
+    }
+   ],
+   "min_separation_3d_m_by_activity": {
+    "takeoff": 17.48,
+    "mission": 18.81,
+    "return": 17.49,
+    "final_landing": 17.5
+   },
+   "J_mission_loop_over_J_planned": 0.9993,
+   "tracking_err_m": {
+    "n": 133033,
+    "mean": 2.023,
+    "median": 2.005,
+    "p95": 3.403,
+    "max": 17.326,
+    "min": 0.006
+   },
+   "ekf_err_m": {
+    "n": 133033,
+    "mean": 2.082,
+    "median": 2.04,
+    "p95": 3.406,
+    "max": 5.231,
+    "min": 0.004
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 38,
+    "mean": 4.038,
+    "median": 2.031,
+    "p95": 13.327,
+    "max": 26.465,
+    "min": 1.943
+   },
+   "latency_depart_to_motion_s": {
+    "n": 38,
+    "mean": 2.065,
+    "median": 2.014,
+    "p95": 2.336,
+    "max": 3.308,
+    "min": 1.943
+   },
+   "ack_lag_s": {
+    "n": 38,
+    "mean": 0.009,
+    "median": 0.0,
+    "p95": 0.056,
+    "max": 0.065,
+    "min": -0.066
+   },
+   "motion_lag_s": {
+    "n": 38,
+    "mean": 0.312,
+    "median": 0.281,
+    "p95": 0.332,
+    "max": 1.591,
+    "min": 0.147
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 53,
+   "verifier_checked": 11,
+   "plans_not_dispatched": 7,
+   "verifier_rejections_deconfliction": 0,
+   "do_no_harm_rejections": 7,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 23,
+    "executed": 1,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    108.36,
+    111.41,
+    111.53,
+    112.94,
+    113.62,
+    116.02,
+    50.67,
+    116.22
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": []
+  }
+ ]
+}

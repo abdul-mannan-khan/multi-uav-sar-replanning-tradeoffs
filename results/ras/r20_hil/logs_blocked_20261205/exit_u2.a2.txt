@@ -1,0 +1,2 @@
+Pre-flight: propellers must be OFF (simulation-in-hardware; motors are not flown).
+board is not in simulation-in-hardware mode (SYS_HITL != 2); refusing to arm

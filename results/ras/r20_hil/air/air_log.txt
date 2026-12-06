@@ -1,0 +1,12 @@
+Connected!
+Client Ver:1 (Min Req: 1), Server Ver:1 (Min Req: 1)
+
+16:52:32 log error TimeoutError('Request timed out')
+16:52:45 log error TimeoutError('Request timed out')
+16:52:58 log error TimeoutError('Request timed out')
+16:53:11 log error TimeoutError('Request timed out')
+16:53:24 log error TimeoutError('Request timed out')
+16:53:36 log error TimeoutError('Request timed out')
+16:53:48 log error TimeoutError('Request timed out')
+16:54:00 log error TimeoutError('Request timed out')
+16:54:12 log error TimeoutError('Request timed out')

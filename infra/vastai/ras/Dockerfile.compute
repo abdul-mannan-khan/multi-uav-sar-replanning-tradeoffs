@@ -1,0 +1,15 @@
+# Compute environment of the RAS experiments (R1-R8): Python 3.11 + pinned solver stack,
+# CPU-only PyTorch for the PPO baseline, rclone for Google Drive backups.
+# Code is synced separately (infra/vastai/ras/deploy.sh); results go to results/ras/.
+#   docker build -f infra/vastai/ras/Dockerfile.compute -t abdulmannan617/sar-ras-compute:2026-09-28 .
+FROM python:3.11-slim
+RUN apt-get update && apt-get install -y --no-install-recommends \
+        rsync openssh-client openssh-server tmux curl unzip ca-certificates procps less \
+    && rm -rf /var/lib/apt/lists/* \
+    && curl -fsSL -o /tmp/rc.zip https://downloads.rclone.org/rclone-current-linux-amd64.zip \
+    && unzip -q /tmp/rc.zip -d /tmp/rc && cp /tmp/rc/rclone-*/rclone /usr/local/bin/ && rm -rf /tmp/rc /tmp/rc.zip
+RUN pip install --no-cache-dir torch --index-url https://download.pytorch.org/whl/cpu \
+    && pip install --no-cache-dir numpy scipy==1.17.1 cma==4.5.0 gymnasium==1.3.0 \
+        stable-baselines3==2.9.0 matplotlib==3.11.2 pytest
+ENV OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 OPENBLAS_NUM_THREADS=1 LC_ALL=C.UTF-8
+WORKDIR /workspace/sar

@@ -1,0 +1,782 @@
+{
+ "note": "px4_bridge.py with sar_coverage_planner.trajectory.transit (planner commit cdfcb0e, SITL integration uncommitted on top of 0ddc4b1); PX4 v1.14.3 lockstep, AirSim 1.8.1; MPC_XY_VEL_MAX 12, MPC_Z_VEL_MAX_UP 3, MPC_Z_VEL_MAX_DN 1; terrain-consistent scenarios (make_replay.py e3-sitl); --deconflict initial; ClockSpeed 3; vertical tracking figures computed from the flight logs on sar-sim (/workspace/px4_logs/sitl_*.jsonl)",
+ "flights": [
+  {
+   "flight": "sitl_ls_m0",
+   "env": "landscape",
+   "mission": 0,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 0,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "landscape"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.998,
+   "horizon_s": 1800.0,
+   "J_planned": 25347.87,
+   "J_executed": 25594.24,
+   "J_mission_loop": 27736.993979210445,
+   "coverage_ratio_exec_over_plan": 1.0097,
+   "min_separation_3d_m_mission": {
+    "value": 12.87,
+    "t_mis": 4.974,
+    "uavs": [
+     2,
+     3
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 4.94,
+    "t_mis": 1902.734,
+    "uavs": [
+     4,
+     6
+    ],
+    "phase": "landing"
+   },
+   "tracking_err_m": {
+    "n": 138847,
+    "mean": 2.796,
+    "median": 2.227,
+    "p95": 5.536,
+    "max": 35.57,
+    "min": 0.015
+   },
+   "ekf_err_m": {
+    "n": 138847,
+    "mean": 2.15,
+    "median": 2.202,
+    "p95": 2.62,
+    "max": 4.535,
+    "min": 0.001
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 37,
+    "mean": 2.485,
+    "median": 2.036,
+    "p95": 4.985,
+    "max": 11.004,
+    "min": 1.923
+   },
+   "latency_depart_to_motion_s": {
+    "n": 37,
+    "mean": 2.039,
+    "median": 2.036,
+    "p95": 2.165,
+    "max": 2.2,
+    "min": 1.923
+   },
+   "ack_lag_s": {
+    "n": 37,
+    "mean": 0.005,
+    "median": 0.004,
+    "p95": 0.086,
+    "max": 0.114,
+    "min": -0.087
+   },
+   "motion_lag_s": {
+    "n": 37,
+    "mean": 0.301,
+    "median": 0.298,
+    "p95": 0.35,
+    "max": 0.383,
+    "min": 0.232
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 17,
+   "verifier_checked": 10,
+   "plans_not_dispatched": 6,
+   "verifier_rejections_deconfliction": 3,
+   "do_no_harm_rejections": 3,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 29,
+    "executed": 7,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    96.49,
+    97.56,
+    97.05,
+    97.49,
+    75.31,
+    98.85,
+    97.1,
+    96.49
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": [],
+   "vertical_tracking_m": {
+    "max_below_reference": 35.5,
+    "max_above_reference": 32.3,
+    "min_agl_while_active": 50.0,
+    "cause": "trajectory.transit bounds total climb/descent per leg, not the local vertical rate; over steep terrain the reference exceeds MPC_Z_VEL_MAX_UP/DN and PX4 lags"
+   },
+   "mission_loop_J_note": "J_mission_loop from MissionRunner._integrate uses only the final leg of each UAV (positions before its departure = its start), so it differs from J_planned (full dispatch history, this evaluator)",
+   "min_separation_all_phases_note": "all-phase minimum includes takeoff from 10 m-spaced pads and the end-of-mission RTL/landing by the bridge, which the planner does not verify"
+  },
+  {
+   "flight": "sitl_ls_m1",
+   "env": "landscape",
+   "mission": 1,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 1,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "landscape"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.998,
+   "horizon_s": 1800.0,
+   "J_planned": 45288.81,
+   "J_executed": 44343.14,
+   "J_mission_loop": 44263.398158013544,
+   "coverage_ratio_exec_over_plan": 0.9791,
+   "min_separation_3d_m_mission": {
+    "value": 13.13,
+    "t_mis": 3.855,
+    "uavs": [
+     4,
+     5
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 5.44,
+    "t_mis": 1990.692,
+    "uavs": [
+     2,
+     3
+    ],
+    "phase": "landing"
+   },
+   "tracking_err_m": {
+    "n": 135641,
+    "mean": 4.675,
+    "median": 4.876,
+    "p95": 7.147,
+    "max": 49.35,
+    "min": 0.011
+   },
+   "ekf_err_m": {
+    "n": 135641,
+    "mean": 3.882,
+    "median": 4.631,
+    "p95": 5.188,
+    "max": 6.725,
+    "min": 0.004
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 8,
+    "mean": 2.346,
+    "median": 1.965,
+    "p95": 3.948,
+    "max": 5.016,
+    "min": 1.965
+   },
+   "latency_depart_to_motion_s": {
+    "n": 8,
+    "mean": 1.971,
+    "median": 1.965,
+    "p95": 1.998,
+    "max": 2.016,
+    "min": 1.965
+   },
+   "ack_lag_s": {
+    "n": 8,
+    "mean": 0.008,
+    "median": 0.018,
+    "p95": 0.039,
+    "max": 0.041,
+    "min": -0.039
+   },
+   "motion_lag_s": {
+    "n": 8,
+    "mean": 0.264,
+    "median": 0.256,
+    "p95": 0.295,
+    "max": 0.316,
+    "min": 0.256
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 17,
+   "verifier_checked": 9,
+   "plans_not_dispatched": 9,
+   "verifier_rejections_deconfliction": 1,
+   "do_no_harm_rejections": 8,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 26,
+    "executed": 7,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    101.08,
+    102.28,
+    102.09,
+    101.11,
+    100.23,
+    98.51,
+    57.55,
+    99.46
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": [],
+   "vertical_tracking_m": {
+    "max_below_reference": 37.9,
+    "max_above_reference": 49.3,
+    "min_agl_while_active": 50.0,
+    "cause": "trajectory.transit bounds total climb/descent per leg, not the local vertical rate; over steep terrain the reference exceeds MPC_Z_VEL_MAX_UP/DN and PX4 lags"
+   },
+   "mission_loop_J_note": "J_mission_loop from MissionRunner._integrate uses only the final leg of each UAV (positions before its departure = its start), so it differs from J_planned (full dispatch history, this evaluator)",
+   "min_separation_all_phases_note": "all-phase minimum includes takeoff from 10 m-spaced pads and the end-of-mission RTL/landing by the bridge, which the planner does not verify"
+  },
+  {
+   "flight": "sitl_ls_m2",
+   "env": "landscape",
+   "mission": 2,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 2,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "landscape"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.998,
+   "horizon_s": 1800.0,
+   "J_planned": 47465.83,
+   "J_executed": 47484.72,
+   "J_mission_loop": 50637.04918649363,
+   "coverage_ratio_exec_over_plan": 1.0004,
+   "min_separation_3d_m_mission": {
+    "value": 13.52,
+    "t_mis": 5.328,
+    "uavs": [
+     6,
+     7
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 6.61,
+    "t_mis": 1936.265,
+    "uavs": [
+     4,
+     8
+    ],
+    "phase": "landing"
+   },
+   "tracking_err_m": {
+    "n": 140232,
+    "mean": 4.966,
+    "median": 3.417,
+    "p95": 14.545,
+    "max": 79.509,
+    "min": 0.013
+   },
+   "ekf_err_m": {
+    "n": 140232,
+    "mean": 3.316,
+    "median": 3.323,
+    "p95": 4.06,
+    "max": 5.296,
+    "min": 0.006
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 31,
+    "mean": 9.736,
+    "median": 2.016,
+    "p95": 51.294,
+    "max": 75.942,
+    "min": 1.765
+   },
+   "latency_depart_to_motion_s": {
+    "n": 31,
+    "mean": 1.994,
+    "median": 2.014,
+    "p95": 2.104,
+    "max": 2.121,
+    "min": 1.666
+   },
+   "ack_lag_s": {
+    "n": 31,
+    "mean": 0.012,
+    "median": 0.0,
+    "p95": 0.083,
+    "max": 0.116,
+    "min": -0.054
+   },
+   "motion_lag_s": {
+    "n": 31,
+    "mean": 0.281,
+    "median": 0.277,
+    "p95": 0.339,
+    "max": 0.361,
+    "min": 0.195
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 16,
+   "verifier_checked": 9,
+   "plans_not_dispatched": 6,
+   "verifier_rejections_deconfliction": 3,
+   "do_no_harm_rejections": 3,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 23,
+    "executed": 16,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    98.19,
+    95.92,
+    96.54,
+    94.08,
+    80.76,
+    99.71,
+    98.3,
+    97.53
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": [],
+   "vertical_tracking_m": {
+    "max_below_reference": 60.1,
+    "max_above_reference": 79.4,
+    "min_agl_while_active": 41.5,
+    "cause": "trajectory.transit bounds total climb/descent per leg, not the local vertical rate; over steep terrain the reference exceeds MPC_Z_VEL_MAX_UP/DN and PX4 lags"
+   },
+   "mission_loop_J_note": "J_mission_loop from MissionRunner._integrate uses only the final leg of each UAV (positions before its departure = its start), so it differs from J_planned (full dispatch history, this evaluator)",
+   "min_separation_all_phases_note": "all-phase minimum includes takeoff from 10 m-spaced pads and the end-of-mission RTL/landing by the bridge, which the planner does not verify"
+  },
+  {
+   "flight": "sitl_nh_m0",
+   "env": "nh",
+   "mission": 0,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 0,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "nh"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.998,
+   "horizon_s": 1800.0,
+   "J_planned": 25646.74,
+   "J_executed": 25740.14,
+   "J_mission_loop": 25711.89805455069,
+   "coverage_ratio_exec_over_plan": 1.0036,
+   "min_separation_3d_m_mission": {
+    "value": 12.78,
+    "t_mis": 37.126,
+    "uavs": [
+     5,
+     6
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 9.96,
+    "t_mis": null,
+    "uavs": [
+     5,
+     6
+    ],
+    "phase": "takeoff"
+   },
+   "tracking_err_m": {
+    "n": 138833,
+    "mean": 2.428,
+    "median": 2.301,
+    "p95": 3.845,
+    "max": 13.823,
+    "min": 0.009
+   },
+   "ekf_err_m": {
+    "n": 138833,
+    "mean": 2.441,
+    "median": 2.318,
+    "p95": 3.846,
+    "max": 5.617,
+    "min": 0.002
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 69,
+    "mean": 2.55,
+    "median": 2.011,
+    "p95": 8.313,
+    "max": 17.516,
+    "min": 0.41
+   },
+   "latency_depart_to_motion_s": {
+    "n": 69,
+    "mean": 1.724,
+    "median": 2.011,
+    "p95": 2.074,
+    "max": 2.124,
+    "min": 0.41
+   },
+   "ack_lag_s": {
+    "n": 69,
+    "mean": -0.034,
+    "median": 0.005,
+    "p95": 0.1,
+    "max": 0.114,
+    "min": -1.097
+   },
+   "motion_lag_s": {
+    "n": 69,
+    "mean": -0.019,
+    "median": 0.275,
+    "p95": 0.341,
+    "max": 0.347,
+    "min": -1.388
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 16,
+   "verifier_checked": 10,
+   "plans_not_dispatched": 2,
+   "verifier_rejections_deconfliction": 0,
+   "do_no_harm_rejections": 2,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 14,
+    "executed": 14,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    98.0,
+    97.15,
+    98.16,
+    99.78,
+    73.83,
+    99.51,
+    97.01,
+    100.7
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": [],
+   "vertical_tracking_m": {
+    "max_below_reference": 3.3,
+    "max_above_reference": 6.4,
+    "min_agl_while_active": 50.0,
+    "cause": "trajectory.transit bounds total climb/descent per leg, not the local vertical rate; over steep terrain the reference exceeds MPC_Z_VEL_MAX_UP/DN and PX4 lags"
+   },
+   "mission_loop_J_note": "J_mission_loop from MissionRunner._integrate uses only the final leg of each UAV (positions before its departure = its start), so it differs from J_planned (full dispatch history, this evaluator)",
+   "min_separation_all_phases_note": "all-phase minimum includes takeoff from 10 m-spaced pads and the end-of-mission RTL/landing by the bridge, which the planner does not verify"
+  },
+  {
+   "flight": "sitl_nh_m1",
+   "env": "nh",
+   "mission": 1,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 1,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "nh"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.998,
+   "horizon_s": 1800.0,
+   "J_planned": 45571.91,
+   "J_executed": 45016.38,
+   "J_mission_loop": 44546.49355616918,
+   "coverage_ratio_exec_over_plan": 0.9878,
+   "min_separation_3d_m_mission": {
+    "value": 13.87,
+    "t_mis": 6.972,
+    "uavs": [
+     3,
+     4
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 9.96,
+    "t_mis": null,
+    "uavs": [
+     3,
+     4
+    ],
+    "phase": "takeoff"
+   },
+   "tracking_err_m": {
+    "n": 135633,
+    "mean": 3.893,
+    "median": 4.758,
+    "p95": 5.348,
+    "max": 7.381,
+    "min": 0.005
+   },
+   "ekf_err_m": {
+    "n": 135633,
+    "mean": 4.071,
+    "median": 4.982,
+    "p95": 5.348,
+    "max": 6.923,
+    "min": 0.004
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 8,
+    "mean": 3.423,
+    "median": 2.008,
+    "p95": 7.924,
+    "max": 8.436,
+    "min": 1.971
+   },
+   "latency_depart_to_motion_s": {
+    "n": 8,
+    "mean": 1.986,
+    "median": 1.971,
+    "p95": 2.046,
+    "max": 2.046,
+    "min": 1.936
+   },
+   "ack_lag_s": {
+    "n": 8,
+    "mean": 0.009,
+    "median": 0.006,
+    "p95": 0.063,
+    "max": 0.063,
+    "min": -0.038
+   },
+   "motion_lag_s": {
+    "n": 8,
+    "mean": 0.276,
+    "median": 0.259,
+    "p95": 0.334,
+    "max": 0.334,
+    "min": 0.236
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 16,
+   "verifier_checked": 9,
+   "plans_not_dispatched": 9,
+   "verifier_rejections_deconfliction": 1,
+   "do_no_harm_rejections": 8,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 29,
+    "executed": 23,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    101.96,
+    102.46,
+    101.87,
+    101.94,
+    100.21,
+    99.63,
+    57.15,
+    100.54
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": [
+    "Failsafe activated",
+    "Preflight Fail: Battery unhealthy"
+   ],
+   "vertical_tracking_m": {
+    "max_below_reference": 2.8,
+    "max_above_reference": 4.5,
+    "min_agl_while_active": 50.0,
+    "cause": "trajectory.transit bounds total climb/descent per leg, not the local vertical rate; over steep terrain the reference exceeds MPC_Z_VEL_MAX_UP/DN and PX4 lags"
+   },
+   "mission_loop_J_note": "J_mission_loop from MissionRunner._integrate uses only the final leg of each UAV (positions before its departure = its start), so it differs from J_planned (full dispatch history, this evaluator)",
+   "min_separation_all_phases_note": "all-phase minimum includes takeoff from 10 m-spaced pads and the end-of-mission RTL/landing by the bridge, which the planner does not verify"
+  },
+  {
+   "flight": "sitl_nh_m2",
+   "env": "nh",
+   "mission": 2,
+   "n_uavs": 8,
+   "scenario": {
+    "idx": 2,
+    "n_uavs": 8,
+    "area_m": 2000.0,
+    "base_seed": 5000,
+    "min_separation_m": 20.0,
+    "terrain_env": "nh"
+   },
+   "clock_speed": 3.0,
+   "real_time_factor": 2.998,
+   "horizon_s": 1800.0,
+   "J_planned": 49182.29,
+   "J_executed": 49271.41,
+   "J_mission_loop": 49227.26972045138,
+   "coverage_ratio_exec_over_plan": 1.0018,
+   "min_separation_3d_m_mission": {
+    "value": 14.14,
+    "t_mis": 0.012,
+    "uavs": [
+     2,
+     3
+    ],
+    "phase": "mission"
+   },
+   "min_separation_ge_10m": true,
+   "min_separation_3d_m_all_phases": {
+    "value": 9.81,
+    "t_mis": 1940.771,
+    "uavs": [
+     1,
+     7
+    ],
+    "phase": "landing"
+   },
+   "tracking_err_m": {
+    "n": 140255,
+    "mean": 3.407,
+    "median": 3.495,
+    "p95": 4.193,
+    "max": 6.329,
+    "min": 0.01
+   },
+   "ekf_err_m": {
+    "n": 140255,
+    "mean": 3.518,
+    "median": 3.498,
+    "p95": 4.194,
+    "max": 6.156,
+    "min": 0.005
+   },
+   "latency_dispatch_to_motion_s": {
+    "n": 32,
+    "mean": 2.562,
+    "median": 2.016,
+    "p95": 5.35,
+    "max": 12.943,
+    "min": 1.725
+   },
+   "latency_depart_to_motion_s": {
+    "n": 32,
+    "mean": 2.0,
+    "median": 1.998,
+    "p95": 2.083,
+    "max": 2.083,
+    "min": 1.725
+   },
+   "ack_lag_s": {
+    "n": 32,
+    "mean": -0.006,
+    "median": -0.015,
+    "p95": 0.052,
+    "max": 0.057,
+    "min": -0.064
+   },
+   "motion_lag_s": {
+    "n": 32,
+    "mean": 0.292,
+    "median": 0.295,
+    "p95": 0.343,
+    "max": 0.353,
+    "min": 0.204
+   },
+   "collisions_airborne": [],
+   "collisions_ground_contact": 16,
+   "verifier_checked": 9,
+   "plans_not_dispatched": 6,
+   "verifier_rejections_deconfliction": 3,
+   "do_no_harm_rejections": 3,
+   "other_rejections": 0,
+   "constraint_violation_samples": {
+    "planned": 20,
+    "executed": 5,
+    "total": 360
+   },
+   "model_energy_wh_per_uav": [
+    98.72,
+    98.57,
+    98.87,
+    99.8,
+    79.52,
+    99.22,
+    99.21,
+    99.12
+   ],
+   "final_status": [
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed",
+    "landed"
+   ],
+   "statustext_warnings": [],
+   "vertical_tracking_m": {
+    "max_below_reference": 4.4,
+    "max_above_reference": 5.5,
+    "min_agl_while_active": 50.0,
+    "cause": "trajectory.transit bounds total climb/descent per leg, not the local vertical rate; over steep terrain the reference exceeds MPC_Z_VEL_MAX_UP/DN and PX4 lags"
+   },
+   "mission_loop_J_note": "J_mission_loop from MissionRunner._integrate uses only the final leg of each UAV (positions before its departure = its start), so it differs from J_planned (full dispatch history, this evaluator)",
+   "min_separation_all_phases_note": "all-phase minimum includes takeoff from 10 m-spaced pads and the end-of-mission RTL/landing by the bridge, which the planner does not verify"
+  }
+ ]
+}
