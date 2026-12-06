@@ -1,20 +1,22 @@
-# Sparse warm-start replanning for multi-UAV search and rescue
+# Coverage-movement trade-offs in multi-UAV replanning for search and rescue
 
 Code, raw results, analysis scripts and preregistrations for the article
 
-> A. M. Khan, A. Nouman and B. Jamil, "Sparse Warm-Start Replanning for Multi-UAV Search and Rescue Under a
-> Coverage-Movement Trade-Off," submitted to IEEE Access, 2026.
+> A. M. Khan, A. Nouman and B. Jamil, "Coverage-Movement Trade-Offs in Multi-UAV Replanning for Search and Rescue,"
+> submitted to IEEE Access, 2026.
 
 A team of UAVs hovers over a search area. When a survivor is reported, a UAV is lost or a no-fly zone is declared, the
-team must be redeployed. The sparse warm start (SWS-R) keeps the current plan, moves positions out of new no-fly
-zones, and relocates one UAV at a time where the coverage gain outweighs the flight distance. The repository also
-holds the 22 replanners it is benchmarked against.
+team must be redeployed, and each redeployment trades coverage against the distance flown. The repository holds the
+replanners compared in the article: warm starts with an evolutionary search, greedy re-placement, reach-limited
+re-placement, Lloyd coverage control, restarts, and warm starts with movement in the objective. One of these,
+"Relocation WS-R" in the article, replaces the search of the warm start by relocating one UAV at a time where the
+coverage gain outweighs a price on the flight distance. Code and result files call it `sws-r`.
 
 ## Contents
 
 | Path | Contents |
 |---|---|
-| `sar_coverage_planner/` | Planner package: scenario and sensing model, solvers, SWS-R (`sparse_ws.py`), baselines, deconfliction, mission loop (`agent/`) |
+| `sar_coverage_planner/` | Planner package: scenario and sensing model, solvers, warm start with priced relocation (`sparse_ws.py`), baselines, deconfliction, mission loop (`agent/`) |
 | `experiments/ras/` | Experiments R1 to R19 and R21 and the analysis (`analyze.py` and `analyze_r*.py`) |
 | `experiments/shared/` | Scenario generator and helpers shared by the experiments |
 | `results/ras/` | Raw result files with their scenario seeds |

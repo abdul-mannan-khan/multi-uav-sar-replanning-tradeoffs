@@ -1138,7 +1138,7 @@ def main():
             analyze_r18.sens(out, newest('r18_sens_2*.jsonl'))
         if newest('r18_tune_2*.jsonl') and newest('r18_test_2*.jsonl'):
             analyze_r18.tuning(out, newest('r18_tune_2*.jsonl'), newest('r18_test_2*.jsonl'))
-    # R19: sparse warm-start replanning (SWS-R). Preregistration: docs/preregistrations/R19_SWSR_PREREGISTRATION.md
+    # R19: WS-R with priced relocation (Relocation WS-R). Preregistration: docs/preregistrations/R19_SWSR_PREREGISTRATION.md
     import analyze_r19
     if analyze_r19.available():
         analyze_r19.replan(out)

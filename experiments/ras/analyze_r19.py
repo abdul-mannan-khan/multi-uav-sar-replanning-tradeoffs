@@ -1,5 +1,5 @@
 """
-Analysis of R19, sparse warm-start replanning (SWS-R); criteria fixed in docs/preregistrations/R19_SWSR_PREREGISTRATION.md
+Analysis of R19, WS-R with priced relocation (Relocation WS-R; "sws-r" in the result files); criteria fixed in docs/preregistrations/R19_SWSR_PREREGISTRATION.md
 before the test runs.
 
 Data
@@ -30,9 +30,9 @@ NAME = {'repair only': 'Repair only', 'de-wsr 4000': 'DE WS-R (4000)',
         'RCG 360': 'Reach-limited greedy, 360\\,m', 'RCG 720': 'Reach-limited greedy, 720\\,m',
         'lloyd 1': 'Lloyd, 1 step', 'lloyd 5': 'Lloyd, 5 steps', 'lloyd conv': 'Lloyd, converged',
         'do nothing': 'Do nothing',
-        'sws-r lam0': 'SWS-R, $\\lambda{=}0$', 'sws-r lam1': 'SWS-R, $\\lambda{=}1$', 'sws-r lam3': 'SWS-R, $\\lambda{=}3$',
-        'sws-r lam10': 'SWS-R, $\\lambda{=}10$', 'sws-r lam30': 'SWS-R, $\\lambda{=}30$',
-        'sws-r lam1 notrack': 'SWS-R, $\\lambda{=}1$, no track rule', 'sws-r lam0 polish': 'SWS-R, $\\lambda{=}0$ + polish',
+        'sws-r lam0': 'Reloc.\\ WS-R, $\\lambda{=}0$', 'sws-r lam1': 'Reloc.\\ WS-R, $\\lambda{=}1$', 'sws-r lam3': 'Reloc.\\ WS-R, $\\lambda{=}3$',
+        'sws-r lam10': 'Reloc.\\ WS-R, $\\lambda{=}10$', 'sws-r lam30': 'Reloc.\\ WS-R, $\\lambda{=}30$',
+        'sws-r lam1 notrack': 'Reloc.\\ WS-R, $\\lambda{=}1$, no track rule', 'sws-r lam0 polish': 'Reloc.\\ WS-R, $\\lambda{=}0$ + polish',
         'static': 'Do nothing', 'cmaes-wsr': 'CMA-ES WS-R', 'RCG-A': 'Reach-limited greedy, adaptive'}
 MAIN = ['repair only', 'de-wsr 4000', 'greedy re-placement + LS', 'RCG 120', 'sws-r lam0', 'sws-r lam1']
 
@@ -119,7 +119,7 @@ def replan(out):
         x, y = _paired(cache[(a, n, inc, k)], cache[(b, n, inc, k)])
         return x - y, wilcoxon(x, y)
 
-    # H1: SWS-R lambda 1 not dominated by any baseline (R18 A2 rule; Holm within the cell)
+    # H1: Relocation WS-R lambda 1 not dominated by any baseline (R18 A2 rule; Holm within the cell)
     h1 = 0
     for n, inc in cells_:
         tests = [(b, k, *contrast(PRIMARY, b, k, n, inc)) for b in base for k in ('pct', 'km')]
@@ -132,7 +132,7 @@ def replan(out):
         h1 += not dom
     out.macro('r19:h1:cells', str(h1), srcs)
 
-    # H2-H4: contrasts of SWS-R lambda 1 against one baseline; Holm over all tests of the hypothesis
+    # H2-H4: contrasts of Relocation WS-R lambda 1 against one baseline; Holm over all tests of the hypothesis
     summary = [r'\begin{tabular}{llrrrr}', r'\toprule',
                r'$N$ & Start & vs.\ greedy + LS & & vs.\ reach-lim.\ 120\,m & vs.\ DE WS-R\\',
                r' & & $\Delta$cov. (pp) & $\Delta$km & $\Delta$cov. (pp) & $\Delta$cov. (pp)\\', r'\midrule']
@@ -175,7 +175,7 @@ def replan(out):
         out.macro(f'r19:{hyp}:cells', str(v), srcs)
     summary += [r'\bottomrule', r'\end{tabular}']
     out.table('tab_r19_tests', '\n'.join(summary) + '\n', srcs,
-              'R19 pre-registered contrasts of SWS-R lambda 1 per N and start (mean paired difference; * = Holm p < 0.05; '
+              'R19 pre-registered contrasts of Relocation WS-R lambda 1 per N and start (mean paired difference; * = Holm p < 0.05; '
               'for greedy + LS coverage * = equivalent within 1 pp by TOST)')
 
     # H6: scheduler rejections at N = 100, exact McNemar on paired plans (pooled over starts)
@@ -205,7 +205,7 @@ def replan(out):
     # ablation: effect of the CMA-ES polish on coverage (largest absolute change of a cell mean)
     out.macro('r19:polish:maxdiff', max(abs(mean('sws-r lam0 polish', nn, inc, 'pct') - mean('sws-r lam0', nn, inc, 'pct'))
                                         for nn in ns for inc in INCS), srcs, '{:.2f}')
-    # ablation: UAVs moved by SWS-R lambda 1
+    # ablation: UAVs moved by Relocation WS-R lambda 1
     for nn in ns:
         mv = [r['moved_uavs'] for r in runs if r['method'] == PRIMARY and r['n_uavs'] == nn and r['incumbent'] == 'greedy+ls']
         out.macro(f'r19:moved:greedypls:N{nn}', float(np.mean(mv)), srcs)
@@ -272,7 +272,7 @@ def missions(out):
             lines.append(NAME.get(m, m) + ' & ' + ' & '.join(cells) + r'\\')
         lines += [r'\bottomrule', r'\end{tabular}']
         out.table('tab_r19_missions' + ('_sec' if label else ''), '\n'.join(lines) + '\n', [src],
-                  '30-min missions with belief update, SWS-R added: detected fraction (%) and team km'
+                  '30-min missions with belief update, Relocation WS-R added: detected fraction (%) and team km'
                   + (' (R13 scenarios)' if label else ' (fresh scenarios)'))
         # H5: detection equivalent (TOST +-1 pp) or higher than greedy + LS, with lower km; Holm over the 3 team sizes
         res = []

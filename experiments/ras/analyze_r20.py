@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parents[2]
 DIR = ROOT / 'results' / 'ras' / 'r20_hil'
 STATES = {'r20': ('plans', 'flights'),        # first state: the mission's own positions (poorly placed team)
           'r20b': ('plans_b', 'flights_b')}    # second state: Greedy + LS deployment, no-fly zone over a UAV
-METHODS = [('sws-r', 'swsr', 'SWS-R (proposed)'), ('de-wsr', 'dewsr', 'DE WS-R'),
+METHODS = [('sws-r', 'swsr', 'Relocation WS-R'), ('de-wsr', 'dewsr', 'DE WS-R'),
            ('greedy+ls', 'greedy', 'Greedy re-placement')]
 MARGIN_M, ARRIVE_M = 7.5, 1.0
 FL = 'flights'
