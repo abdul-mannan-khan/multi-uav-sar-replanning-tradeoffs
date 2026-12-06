@@ -15,7 +15,7 @@ holds the 22 replanners it is benchmarked against.
 | Path | Contents |
 |---|---|
 | `sar_coverage_planner/` | Planner package: scenario and sensing model, solvers, SWS-R (`sparse_ws.py`), baselines, deconfliction, mission loop (`agent/`) |
-| `experiments/ras/` | Experiments R1 to R19 and the analysis (`analyze.py` and `analyze_r*.py`) |
+| `experiments/ras/` | Experiments R1 to R19 and R21 and the analysis (`analyze.py` and `analyze_r*.py`) |
 | `experiments/shared/` | Scenario generator and helpers shared by the experiments |
 | `results/ras/` | Raw result files with their scenario seeds |
 | `sim/airsim/` | PX4 software-in-the-loop flights in AirSim: scripts, settings, logs, terrain maps |
@@ -34,7 +34,7 @@ pip install numpy scipy
 python3 experiments/ras/analyze.py        # run from the repository root; needs about 4 GB of memory
 ```
 
-This reads `results/ras/` and the flight logs and rewrites `paper/access/generated/results_macros.tex` (12,260 values),
+This reads `results/ras/` and the flight logs and rewrites `paper/access/generated/results_macros.tex` (12,363 values),
 the tables and `paper/access/PROVENANCE.md`. The committed files are the output of this command.
 
 ## Re-running experiments
@@ -51,7 +51,7 @@ the flight stack) and `abdulmannan617/airsim-landscape-mountains` (mountain envi
 ## Notes
 
 - `results/ras/superseded/` holds runs that were replaced and are not used by the analysis.
-- The trained policy files of the learned-placement comparison (R4) are not included; its result file is.
+- The trained policy files of the learned-placement comparisons (R4, and R21 with an admissibility mask) are not included; their result files and the R21 learning curves are. R21 needs `stable-baselines3` and `sb3-contrib` 2.9.0.
 - The label "CFDE" in code and result files denotes the two-run differential evolution with re-seeding.
 
 ## License

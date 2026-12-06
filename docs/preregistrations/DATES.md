@@ -13,3 +13,4 @@ lodged with an external registry.
 | ACCESS_R18_PREREGISTRATION.md | Lloyd control, movement in the objective, sensitivity, re-tuning | 635cecd | 2026-11-30T18:22:15+00:00 |
 | R19_SWSR_PREREGISTRATION.md | sparse warm start (SWS-R) on unseen scenarios | b5b968d | 2026-12-01T09:32:54+00:00 |
 | R20_HIL_PREREGISTRATION.md | hardware-in-the-loop comparison (with two dated amendments) | 97880e1 | 2026-12-05T16:02:57+00:00 |
+| R21_MASKED_PPO_PREREGISTRATION.md | PPO placement policy with an admissibility mask (with two dated notes on restarts) | b98ab7a | 2026-12-06T03:59:50+00:00 |

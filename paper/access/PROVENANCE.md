@@ -81,6 +81,8 @@ from one of the files below; no value is typed by hand.
 | `tab_r19_missions_sec.tex` | 30-min missions with belief update, SWS-R added: detected fraction (%) and team km (R13 scenarios) | `results/ras/r19_final_63641057/r19_mission_s1000_20261202_061101.jsonl` |
 | `tab_r20.tex` | R20: replanner plans flown on the Pixhawk 6C in PX4 HITL with AirSim, one flight per replanner (first state, mission positions) | `results/ras/r20_hil/plans/r20_plans.json`, `results/ras/r20_hil/flights/exit/flight.jsonl`, `results/ras/r20_hil/flights/sws-r/flight.jsonl`, `results/ras/r20_hil/flights/de-wsr/flight.jsonl`, `results/ras/r20_hil/flights/greedy+ls/flight.jsonl` |
 | `tab_r20b.tex` | R20: replanner plans flown on the Pixhawk 6C in PX4 HITL with AirSim, one flight per replanner (second state, Greedy + LS deployment) | `results/ras/r20_hil/plans_b/r20_plans.json`, `results/ras/r20_hil/flights_b/exit/flight.jsonl`, `results/ras/r20_hil/flights_b/sws-r/flight.jsonl`, `results/ras/r20_hil/flights_b/de-wsr/flight.jsonl`, `results/ras/r20_hil/flights_b/greedy+ls/flight.jsonl` |
+| `tab_r21_ppo.tex` | PPO placement with and without the admissibility mask against greedy and DE-TS at 1000 evaluations | `results/ras/r21_ppo_masked_20261206_063908.jsonl`, `results/ras/r4_ppo_20260928_212539.jsonl`, `results/ras/r9_initial_20260928_233024.jsonl + results/ras/r9_initial_L2000_20260929_000909.jsonl + results/ras/r11_greedy_20260929_022336.jsonl` |
+| `fig_r21_curves.pdf` | R21 learning curves: validation coverage, mean and min-max band over 5 seeds | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
 
 ## Macros
 
@@ -8231,6 +8233,109 @@ from one of the files below; no value is typed by hand.
 | `r20b:swsr:solve:s` | 4.8 | `['results/ras/r20_hil/plans_b/r20_plans.json', 'results/ras/r20_hil/flights_b/sws-r/flight.jsonl']` |
 | `r20b:swsr:time:min` | 1.0 | `['results/ras/r20_hil/plans_b/r20_plans.json', 'results/ras/r20_hil/flights_b/sws-r/flight.jsonl']` |
 | `r20b:swsr:transit:s` | 18 | `['results/ras/r20_hil/plans_b/r20_plans.json', 'results/ras/r20_hil/flights_b/sws-r/flight.jsonl']` |
+| `r21:actions` | 1600 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:cov:N10` | 56.4 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:cov:N20` | 48.3 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:cov:N5` | 56.1 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:cov:max:N10` | 57.5 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:cov:max:N20` | 48.8 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:cov:max:N5` | 56.6 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:cov:min:N10` | 55.8 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:cov:min:N20` | 47.7 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:cov:min:N5` | 55.8 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:cov:sd:N10` | 0.7 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:cov:sd:N20` | 0.4 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:cov:sd:N5` | 0.4 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:de1000:N10` | 52.4 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:de1000:N20` | 37.7 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:de1000:N5` | 57.8 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:de1000_minus_ppo:N10` | -4.0 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:de1000_minus_ppo:N10:abs` | 4.0 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:de1000_minus_ppo:N10:p` | $<10^{-4}$ | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:de1000_minus_ppo:N10:wins` | 26 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:de1000_minus_ppo:N20` | -10.6 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:de1000_minus_ppo:N20:abs` | 10.6 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:de1000_minus_ppo:N20:p` | $<10^{-4}$ | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:de1000_minus_ppo:N20:wins` | 30 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:de1000_minus_ppo:N5` | +1.7 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:de1000_minus_ppo:N5:abs` | 1.7 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:de1000_minus_ppo:N5:p` | $=0.002$ | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:de1000_minus_ppo:N5:wins` | 10 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:eps` | 0.25 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:eval:M` | 0.5 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:feas:N10` | 100 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:feas:N20` | 100 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:feas:N5` | 100 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:feas:lo:N10` | 97.6 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:feas:lo:N20` | 97.6 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:feas:lo:N5` | 97.6 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:gain_vs_nomask:N10` | +33.1 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:gain_vs_nomask:N10:abs` | 33.1 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:gain_vs_nomask:N20` | +35.9 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:gain_vs_nomask:N20:abs` | 35.9 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:gain_vs_nomask:N5` | +7.1 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:gain_vs_nomask:N5:abs` | 7.1 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:greedy:N10` | 61.7 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:greedy:N20` | 59.8 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:greedy:N5` | 58.4 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:greedy_minus_ppo:N10` | +5.3 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:greedy_minus_ppo:N10:abs` | 5.3 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:greedy_minus_ppo:N10:p` | $<10^{-4}$ | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:greedy_minus_ppo:N10:wins` | 0 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:greedy_minus_ppo:N20` | +11.4 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:greedy_minus_ppo:N20:abs` | 11.4 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:greedy_minus_ppo:N20:p` | $<10^{-4}$ | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:greedy_minus_ppo:N20:wins` | 0 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:greedy_minus_ppo:N5` | +2.3 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:greedy_minus_ppo:N5:abs` | 2.3 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:greedy_minus_ppo:N5:p` | $=0.002$ | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:greedy_minus_ppo:N5:wins` | 11 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:lastgain:N10` | 0.20 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:lastgain:N20` | 0.12 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:lastgain:N5` | 0.11 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:lastgain:rel:N10` | 4 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:lastgain:rel:N20` | 4 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:lastgain:rel:N5` | 3 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:max:M` | 10 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:min:M` | 3 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:n_scen` | 30 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:n_val` | 30 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:nomask:cov:N10` | 23.3 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:nomask:cov:N20` | 12.4 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:nomask:cov:N5` | 49.0 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:nomask:feas:N10` | 62 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:nomask:feas:N20` | 57 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:nomask:feas:N5` | 98 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:ntests` | 6 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:runs:N10` | 150 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:runs:N20` | 150 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:runs:N5` | 150 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:seeds` | 5 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:steps:M:N10` | 3.5 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:steps:M:N20` | 3.0 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:steps:M:N5` | 3.0 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:stop:N10` | the stopping rule | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:stop:N20` | the stopping rule | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:stop:N5` | the stopping rule | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:train:min:N10` | 84 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:train:min:N20` | 79 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:train:min:N5` | 76 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:val:N10` | 5.15 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:val:N20` | 2.94 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:val:N5` | 3.41 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:value:err:N10` | -0.22 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:value:err:N10:abs` | 0.22 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:value:err:N20` | -0.10 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:value:err:N20:abs` | 0.10 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:value:err:N5` | -0.13 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:value:err:N5:abs` | 0.13 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:value:mae:N10` | 0.35 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:value:mae:N20` | 0.20 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:value:mae:N5` | 0.24 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:value:r:N10` | 0.99 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:value:r:N20` | 0.99 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:value:r:N5` | 0.99 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
+| `r21:window:M` | 2 | `results/ras/r21_ppo_masked_20261206_063908.jsonl` |
 | `r3:cf:N20:s0.1:k10:1000` | 66.7 | `results/ras/r3_ablation_20260928_210247.jsonl` |
 | `r3:cf:N20:s0.1:k10:4000` | 85.2 | `results/ras/r3_ablation_20260928_210247.jsonl` |
 | `r3:cf:N20:s0.1:k2:1000` | 69.1 | `results/ras/r3_ablation_20260928_210247.jsonl` |

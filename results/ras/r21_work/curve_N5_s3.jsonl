@@ -1,0 +1,6 @@
+{"n_uavs": 5, "seed": 3, "k": 0, "steps": 500000, "val": 3.3079692142296917, "val_feasible": 1.0, "elapsed_s": 707.9825894832611}
+{"n_uavs": 5, "seed": 3, "k": 1, "steps": 1000000, "val": 3.3385711578132495, "val_feasible": 1.0, "elapsed_s": 1479.6835024356842}
+{"n_uavs": 5, "seed": 3, "k": 2, "steps": 1500000, "val": 3.33772043642574, "val_feasible": 1.0, "elapsed_s": 2257.077579498291}
+{"n_uavs": 5, "seed": 3, "k": 3, "steps": 2000000, "val": 3.389547311657071, "val_feasible": 1.0, "elapsed_s": 3024.952627658844}
+{"n_uavs": 5, "seed": 3, "k": 4, "steps": 2500000, "val": 3.382218557998174, "val_feasible": 1.0, "elapsed_s": 3792.444837331772}
+{"n_uavs": 5, "seed": 3, "k": 5, "steps": 3000000, "val": 3.3866814344405474, "val_feasible": 1.0, "elapsed_s": 4555.36404967308}

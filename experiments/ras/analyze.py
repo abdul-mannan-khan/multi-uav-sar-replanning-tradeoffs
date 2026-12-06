@@ -1147,6 +1147,10 @@ def main():
     import analyze_r20
     if analyze_r20.available():
         analyze_r20.hil(out)
+    # R21: PPO placement with an admissibility mask. Preregistration: docs/preregistrations/R21_MASKED_PPO_PREREGISTRATION.md
+    if newest('r21_ppo_masked_2*.jsonl'):
+        import analyze_r21
+        analyze_r21.masked_ppo(out, newest('r21_ppo_masked_2*.jsonl'), newest('r4_ppo_*.jsonl'), newest('r9_initial_2*.jsonl'))
     out.write()
     print(f'{len(out.macros)} macros, {len(out.prov)} artifacts -> {OUT}')
 
